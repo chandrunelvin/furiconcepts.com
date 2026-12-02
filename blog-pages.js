@@ -16,7 +16,9 @@ import path from 'node:path';
  *     for crawlers. Browsers show the loading logo until the app mounts. A _headers entry makes the host serve .php as HTML.
  *   - old URLs that moved (/about.php, /cavaletti.php, …) get 301 redirects
  *     ahead of the app's catch-all rule in _redirects.
- *   - sitemap.xml lists every page on the www address; robots.txt points to it.
+ *   - sitemap.xml lists every page on the www address; robots.txt points to it
+ *     and names the search and AI crawlers it welcomes; llms.txt sums up the
+ *     site and its pages for AI search engines.
  */
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -52,6 +54,61 @@ function page(shell, seo, body) {
 const summary = (seo) => {
   const description = seo.meta?.find((m) => m.name === 'description')?.content;
   return `<main><h1>${esc(seo.title)}</h1>${description ? `<p>${esc(description)}</p>` : ''}</main>`;
+};
+
+/**
+ * Crawlers named one by one so AI search and assistant tools (ChatGPT,
+ * Claude, Perplexity, Gemini, Copilot, …) know they may read and cite the site.
+ */
+const CRAWLERS = [
+  // search engines
+  'Googlebot', 'Bingbot', 'Slurp', 'DuckDuckBot', 'Baiduspider', 'YandexBot', 'Applebot',
+  // OpenAI (ChatGPT search, browsing, training)
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User',
+  // Anthropic (Claude)
+  'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai',
+  // Google Gemini / AI Overviews, Apple Intelligence
+  'Google-Extended', 'Applebot-Extended',
+  // Perplexity
+  'PerplexityBot', 'Perplexity-User',
+  // Microsoft Copilot, Meta AI, Amazon, Mistral, DuckDuckGo AI, You.com, others
+  'meta-externalagent', 'meta-externalfetcher', 'FacebookBot', 'Amazonbot', 'MistralAI-User',
+  'DuckAssistBot', 'YouBot', 'cohere-ai', 'cohere-training-data-crawler', 'Bytespider',
+  'CCBot', 'Diffbot', 'AI2Bot', 'PhindBot', 'Timpibot', 'ImagesiftBot',
+];
+
+const robotsTxt = (site) => [
+  '# Furniconcepts welcomes search engines and AI assistants.',
+  '# Summary of the site for AI tools: ' + site + '/llms.txt',
+  '',
+  'User-agent: *',
+  'Allow: /',
+  '',
+  ...CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, 'Allow: /', '']),
+  `Sitemap: ${site}/sitemap.xml`,
+  '',
+].join('\n');
+
+const plain = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
+const llmsTxt = (site, home, groups) => {
+  const about = plain(home?.meta?.find((m) => m.name === 'description')?.content);
+  const list = (rows) => rows.map(([route, title, desc]) => {
+    const d = plain(desc);
+    return `- [${plain(title)}](${site}${encodeURI(route)})${d ? `: ${d}` : ''}`;
+  }).join('\n');
+  return [
+    '# Furniconcepts',
+    '',
+    `> ${about || 'Commercial furniture manufacturer and supplier with teams in Dubai, India and Singapore.'}`,
+    '',
+    'Furniconcepts designs, supplies and installs furniture for offices, hotels, restaurants, healthcare, education, airports and auditoriums, with teams in Dubai (UAE), India and Singapore.',
+    '',
+    '## Main pages', '', list(groups.main), '',
+    '## Projects', '', list(groups.projects), '',
+    '## Catalogues', '', list(groups.catalogs), '',
+    '## Blog', '', list(groups.blog), '',
+    `Sitemap: ${site}/sitemap.xml`, '',
+  ].join('\n');
 };
 
 /** Where a route's HTML file goes: .php URLs keep their name, others gain .html. */
@@ -114,6 +171,8 @@ export default function blogPages() {
         if (route.endsWith('.php')) servedAsHtml(route);
       };
       const sitemap = [];
+      // llms.txt: a plain summary of the site for AI search engines
+      const llms = { main: [], projects: [], catalogs: [], blog: [] };
 
       // blog: the old article text and tags
       const content = (slug) => JSON.parse(fs.readFileSync(path.join(root, 'public/blog-content', `${slug}.json`), 'utf8'));
@@ -122,6 +181,7 @@ export default function blogPages() {
         const body = `<main><article><h1>${esc(a.heading ?? a.title)}</h1>${html}</article></main>`;
         write(a.path, page(shell, seoLib.finalizeSeo(seo, a.path), body));
         sitemap.push(a.path);
+        llms.blog.push([a.path, a.title, a.excerpt]);
       }
       const index = content('_index');
       const list = articles.map((a) => `<li><a href="${esc(encodeURI(a.path))}">${esc(a.title)}</a><p>${esc(a.excerpt)}</p></li>`).join('');
@@ -133,7 +193,10 @@ export default function blogPages() {
         const seo = seoLib.staticSeo(route);
         if (!seo) continue;
         write(route, page(shell, seo, summary(seo)));
-        if (route !== '/home-old') sitemap.push(route);
+        if (route === '/home-old') continue;
+        sitemap.push(route);
+        const group = route.startsWith('/projects/') ? 'projects' : route.startsWith('/catalogs/') ? 'catalogs' : 'main';
+        llms[group].push([route, seo.title, seo.meta?.find((m) => m.name === 'description')?.content]);
       }
 
       const headersFile = path.join(dist, '_headers');
@@ -149,7 +212,8 @@ export default function blogPages() {
       const today = new Date().toISOString().slice(0, 10);
       const urls = [...new Set(sitemap)].map((r) => `  <url><loc>${esc(seoLib.SITE + encodeURI(r))}</loc><lastmod>${today}</lastmod></url>`).join('\n');
       fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
-      fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${seoLib.SITE}/sitemap.xml\n`);
+      fs.writeFileSync(path.join(dist, 'robots.txt'), robotsTxt(seoLib.SITE));
+      fs.writeFileSync(path.join(dist, 'llms.txt'), llmsTxt(seoLib.SITE, seoLib.staticSeo('/'), llms));
     },
   };
 }
