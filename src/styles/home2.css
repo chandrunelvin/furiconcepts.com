@@ -3829,6 +3829,10 @@
 /* label, title and filter tabs stacked down the middle */
 .home2 .about-certs .head-row{ flex-direction:column; align-items:center; text-align:center; gap:24px; }
 @media(min-width:901px){ .home2 .about-certs .about-cert-tabs{ margin:0; justify-content:center; } }
+/* below that the tabs are a sideways-scrolling strip: it must span the
+   screen, not grow to its full width around the centre, or its ends hang off
+   both edges where they cannot be reached */
+@media(max-width:900px){ .home2 .about-certs .head-row > .about-cert-tabs{ align-self:stretch; justify-content:flex-start; scroll-padding-inline:24px; } }
 /* the whole certificate in the thumbnail, never cropped */
 .home2 .cert-img{ background:var(--card); border-bottom:1px solid var(--line); aspect-ratio:4/3; padding:12px; }
 .home2 .cert-img img{ object-fit:contain; object-position:center; }
