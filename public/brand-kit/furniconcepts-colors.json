@@ -1,0 +1,30 @@
+{
+  "brand": "Furniconcepts",
+  "colors": {
+    "green": "#23AC88",
+    "grey": "#656A6C",
+    "ink": "#16211C",
+    "forest": "#16332A",
+    "cream": "#FAF9F6",
+    "sand": "#F2EFE9",
+    "line": "#E7E4DD",
+    "green-100": "#E7F8F4",
+    "green-200": "#BFEDE1",
+    "green-300": "#87DEC7",
+    "green-400": "#50CEAD",
+    "green-500": "#23AC88",
+    "green-600": "#1C8C6F",
+    "green-700": "#166A54",
+    "green-800": "#0F4839",
+    "green-900": "#092A22",
+    "grey-100": "#EFF0F0",
+    "grey-200": "#D5D7D7",
+    "grey-300": "#B0B3B5",
+    "grey-400": "#8C9092",
+    "grey-500": "#656A6C",
+    "grey-600": "#515557",
+    "grey-700": "#3E4142",
+    "grey-800": "#2A2C2D",
+    "grey-900": "#191A1A"
+  }
+}

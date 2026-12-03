@@ -44,6 +44,7 @@ export function pageImage(path) {
     '/categories': '/images/projects/al-futtaim-ho-phone-booth/banner.webp',
     '/download-profiles': '/images/about-us/about-hero-bg.webp',
     '/download-profiles/furniconcepts': DEFAULT_IMAGE,
+    '/brand': '/images/projects/furniconcept-lab-showroom/banner.webp',
   };
   if (fixed[path]) return fixed[path];
   const category = getCategoryByPath(path);
@@ -245,6 +246,12 @@ function generated(path) {
   if (catalog) {
     return describe(`${catalog.brand} Catalogue – ${catalog.title} | Furniconcepts`, catalog.intro);
   }
+  if (path === '/brand') {
+    return describe(
+      'Brand Guidelines | Furniconcepts',
+      'The Furniconcepts brand guidelines: logo, symbol, colours, typography, photography and voice. Download the logo files and brand kit.',
+    );
+  }
   if (path === '/home-old') {
     return { title: 'Furniconcepts', meta: [{ name: 'robots', content: 'noindex, follow' }] };
   }
@@ -255,6 +262,7 @@ function generated(path) {
 export function seoRoutes() {
   return [
     ...Object.keys(SEO),
+    '/brand',
     ...PROJECTS.map((p) => `/projects/${p.slug}`),
     ...CATALOGS.map((c) => `/catalogs/${c.slug}`),
   ];
