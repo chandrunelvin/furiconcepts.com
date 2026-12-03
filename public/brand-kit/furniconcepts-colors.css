@@ -1,37 +1,24 @@
-/* Furniconcepts brand colours. https://www.furniconcepts.com/brand */
+/* Furniconcepts colours. Source: Furniconcepts Brand Guidelines 2026, Version 10.0, section 3. */
 :root {
-  /* Core */
-  --fc-green: #23AC88;      /* Furni Green, from the logo */
-  --fc-grey: #656A6C;       /* Furni Grey, from the logo */
-  --fc-ink: #16211C;        /* Ink, body text and dark grounds */
-  --fc-forest: #16332A;     /* Forest, dark brand panels */
-  --fc-cream: #FAF9F6;      /* Cream, page background */
-  --fc-sand: #F2EFE9;       /* Sand, cards and quiet panels */
-  --fc-line: #E7E4DD;       /* Line, rules and borders */
+  /* 3.1 Primary */
+  --fc-teal: #22AD89;        /* RGB 34 173 137  · CMYK 77 7 60 0 */
+  --fc-grey: #656A6C;        /* RGB 101 106 108 · CMYK 61 50 49 18 */
 
-  /* Green ramp */
-  --fc-green-100: #E7F8F4;
-  --fc-green-200: #BFEDE1;
-  --fc-green-300: #87DEC7;
-  --fc-green-400: #50CEAD;
-  --fc-green-500: #23AC88;
-  --fc-green-600: #1C8C6F;
-  --fc-green-700: #166A54;
-  --fc-green-800: #0F4839;
-  --fc-green-900: #092A22;
+  /* 3.2 Secondary & neutral */
+  --fc-white: #FFFFFF;       /* CMYK 0 0 0 0 */
+  --fc-panel-grey: #F4F5F5;  /* RGB 244 245 245 */
+  --fc-light-grey: #E7E8E8;  /* CMYK 14 11 11 0 */
+  --fc-silver: #BDBCBC;      /* CMYK 27 20 20 0 */
+  --fc-mint-tint: #E2F4ED;   /* CMYK 12 0 8 0 */
+  --fc-light-mint: #EEF9F4;  /* CMYK 7 0 4 0 */
 
-  /* Grey ramp */
-  --fc-grey-100: #EFF0F0;
-  --fc-grey-200: #D5D7D7;
-  --fc-grey-300: #B0B3B5;
-  --fc-grey-400: #8C9092;
-  --fc-grey-500: #656A6C;
-  --fc-grey-600: #515557;
-  --fc-grey-700: #3E4142;
-  --fc-grey-800: #2A2C2D;
-  --fc-grey-900: #191A1A;
+  /* Web: primary button hover (7.6) */
+  --fc-grey-dark: #565A5C;
 
-  /* Type */
-  --fc-font-primary: 'Euclid Circular B', 'Montserrat', system-ui, sans-serif;
-  --fc-font-secondary: 'Montserrat', system-ui, sans-serif;
+  /* Functional only, on "don't" markers. Never a brand colour. */
+  --fc-functional-red: #C61E25;
+
+  /* 4.1 Type */
+  --fc-font-primary: 'Euclid Circular B', 'Montserrat', Arial, sans-serif;
+  --fc-font-secondary: 'Montserrat', Arial, sans-serif;
 }
