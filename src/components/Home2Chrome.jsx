@@ -292,7 +292,7 @@ const FOOTER_COLUMNS = [
       { label: 'Blog', path: '/blogs.php' },
       { label: 'Download Profiles', path: '/download-profiles' },
       { label: 'Newsletter', path: '/newsletter.php' },
-      { label: 'Brand Guidelines', path: '/brand' },
+      { label: 'Brand Guidelines', path: '/brand-guidelines' },
       { label: 'Careers', path: '/career.php' },
     ],
   },

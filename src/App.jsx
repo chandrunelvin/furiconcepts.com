@@ -53,8 +53,8 @@ const MOVED = {
   '/outdoor-indoor-umbrella-supplier-singapore.php': '/outdoor-indoor-umbrella-supplier.php',
   // Acoustic Pods is hidden for now; its visitors go to Acoustic Solutions
   '/acoustic-pods.php': '/acoustic-solutions.php',
-  // the brand guidelines live at /brand
-  '/brand-guidelines': '/brand',
+  // the brand guidelines moved from /brand to /brand-guidelines
+  '/brand': '/brand-guidelines',
 };
 
 export default function App() {
@@ -69,7 +69,7 @@ export default function App() {
   // the old certificates page is now a section of About
   if (path === '/certificates.php') return <About section="certificates" />;
   if (path === '/contact') return <Contact />;
-  if (path === '/brand') return <BrandGuidelines />;
+  if (path === '/brand-guidelines') return <BrandGuidelines />;
   if (path === '/categories') return <Categories />;
   if (path === '/download-profiles' || path.startsWith('/download-profiles/')) {
     const [brand, collection] = path.slice('/download-profiles/'.length).split('/');
