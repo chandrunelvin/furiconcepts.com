@@ -619,12 +619,13 @@ const telHref = (n) => `tel:${n.replace(/[^\d+]/g, '')}`;
 /**
  * The Furniconcepts email signature exactly as the team uses it (7.3), as
  * table HTML with inline styles: the only markup Gmail and Outlook keep on
- * paste. Arial, since email clients fall back to it anyway. `base` is where
+ * paste. Euclid Circular B, the brand face, with Arial as the fallback for
+ * email clients and machines that don't have it installed. `base` is where
  * the images load from: the live site when copied, this page in the preview.
  */
 function signatureHtml(f, base) {
   const e = escapeHtml;
-  const font = 'font-family:Arial,Helvetica,sans-serif;';
+  const font = "font-family:'Euclid Circular B',Arial,Helvetica,sans-serif;";
   const phones = [['UAE', f.uae], ['IND', f.ind], ['SGP', f.sgp]].filter(([, n]) => n.trim());
   const phoneRows = phones.map(([label, n]) => `<tr>
 <td style="${font}font-size:14px;color:#265B5B;padding:1px 0;width:40px;">${label}</td>

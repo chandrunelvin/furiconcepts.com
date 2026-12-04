@@ -8,6 +8,11 @@
   --mint:#e2f4ed; --light-mint:#eef9f4; --red:#c61e25;
   background:#fff; color:var(--grey);
 }
+/* One family across the whole guide: Euclid Circular B everywhere. Form
+   fields and buttons don't inherit fonts by default, so they are pulled in
+   too. Only the Montserrat specimen card (.bgx-face.mont) shows the other face. */
+.home2.brand-guide-page,
+.brand-guide-page input,.brand-guide-page button,.brand-guide-page select,.brand-guide-page textarea{ font-family:var(--font-primary); }
 /* .home2 hides sideways overflow with overflow-x:hidden, which makes it a
    scroll container and stops the sticky index from sticking. clip hides the
    same overflow without that side effect. */
@@ -105,7 +110,7 @@
 }
 .brand-guide-page .bgx-dl:hover{ background:var(--grey);color:#fff; }
 .brand-guide-page .bgx-dl-row{ display:flex;flex-wrap:wrap;gap:8px;margin-top:16px; }
-.brand-guide-page .bgx-copy{ font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:inherit;border-bottom:1px dashed transparent; }
+.brand-guide-page .bgx-copy{ font-family:var(--font-primary);font-variant-numeric:tabular-nums;font-size:12.5px;color:inherit;border-bottom:1px dashed transparent; }
 .brand-guide-page .bgx-copy:hover{ border-bottom-color:currentColor; }
 
 /* ---------- chapter openers (Teal divider pages) ---------- */
@@ -296,7 +301,7 @@
 .brand-guide-page .bgx-sig-form .bgx-label{ margin:0 0 4px; }
 .brand-guide-page .bgx-sig-form label{ display:flex;flex-direction:column;gap:5px;font-size:12.5px;font-weight:600; }
 .brand-guide-page .bgx-sig-form input{
-  font:500 14px var(--font-secondary);color:var(--grey);padding:10px 12px;border:1px solid var(--light-grey);background:#fff;border-radius:6px;outline:none;width:100%;
+  font:500 14px var(--font-primary);color:var(--grey);padding:10px 12px;border:1px solid var(--light-grey);background:#fff;border-radius:6px;outline:none;width:100%;
 }
 .brand-guide-page .bgx-sig-form input:focus{ border-color:var(--teal); }
 .brand-guide-page .bgx-sig-form .bgx-small{ margin-top:0;font-size:12.5px; }
