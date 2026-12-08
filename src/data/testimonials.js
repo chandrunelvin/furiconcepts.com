@@ -36,10 +36,7 @@ export const ENTITIES = [
     name: 'FURNICONCEPTS PTE. LTD',
     place: 'Singapore',
     address: '2 Venture Dr, #12-11B, Singapore 608526',
-    phones: [
-      { label: '+65 8235 2565', href: 'tel:+6582352565' },
-      { label: '+65 8093 3197', href: 'tel:+6580933197' },
-    ],
+    phones: [{ label: '+65 8093 3197', href: 'tel:+6580933197' }],
   },
   {
     name: 'Italseat Furniture Factory',

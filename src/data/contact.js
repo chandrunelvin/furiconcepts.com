@@ -99,7 +99,7 @@ export const OFFICES = [
     city: 'SGP – Singapore',
     company: 'FURNICONCEPTS PTE. LTD',
     address: '2 Venture Dr, #12-11B, Singapore 608526',
-    phone: '+65 8235 2565',
+    phone: '+65 8093 3197',
     image: place('singapore'),
     embed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.832692900309!2d103.8441005!3d1.4220879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da1513a3c61c53%3A0xc531a37504eacf19!2sFURNICONCEPTS%20PTE.%20LTD.!5e0!3m2!1sen!2sin!4v1716712744696!5m2!1sen!2sin',
     coords: '1.4220879,103.8441005',
