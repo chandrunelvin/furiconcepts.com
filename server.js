@@ -121,6 +121,17 @@ const app = express();
 app.set('trust proxy', true);
 app.disable('x-powered-by');
 
+// furniconcepts.com → https://www.furniconcepts.com, same path and query.
+// Only the exact bare hostname is redirected, so www can never loop.
+const BARE_HOST = 'furniconcepts.com';
+const CANONICAL = 'https://www.furniconcepts.com';
+app.use((req, res, next) => {
+  if ((req.hostname || '').toLowerCase() === BARE_HOST) {
+    return res.redirect(301, CANONICAL + req.originalUrl);
+  }
+  next();
+});
+
 app.post('/api/forms', express.json({ limit: '50kb' }), upload.single('cv'), async (req, res) => {
   const body = req.body ?? {};
   const type = body.form;
