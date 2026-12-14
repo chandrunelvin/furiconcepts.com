@@ -114,7 +114,7 @@ export function BlogSidebar({ category, onCategory, query, onQuery, onSearch, li
       </div>
 
       <div className="blog-featured">
-        <img src={BLOG_FEATURED.image} alt="" loading="lazy" />
+        <img src={BLOG_FEATURED.image} alt={BLOG_FEATURED.title} loading="lazy" />
         <div className="blog-featured-body">
           <div className="eyebrow">{BLOG_FEATURED.eyebrow}</div>
           <h3>{BLOG_FEATURED.title}</h3>

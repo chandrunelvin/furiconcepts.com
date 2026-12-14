@@ -6,6 +6,8 @@
  * listed by hand that were folded into another page.
  */
 export const REDIRECTS = [
+  // the old blog URL had a space in it
+  ['/telescopic-cinema-seating- manufacturer-dubai-india.php', '/telescopic-cinema-seating-manufacturer-dubai-india.php'],
   ['/Safe-lockers.php', '/brands/safe-lockers'],
   ['/about.php', '/about'],
   ['/audiaitalia-profiles.php', '/download-profiles/audia-italia'],

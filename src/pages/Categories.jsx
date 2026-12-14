@@ -38,7 +38,7 @@ export default function Categories() {
           <div className="categories-grid">
             {TOP_CATEGORIES.map((c) => (
               <Link to={c.path} className="space-card" key={c.path}>
-                <div className="space-thumb"><img src={c.card ?? c.hero} alt="" loading="lazy" /></div>
+                <div className="space-thumb"><img src={c.card ?? c.hero} alt={`${c.name} furniture by Furniconcepts`} loading="lazy" /></div>
                 <div className="coll-label">{c.name} <Arrow /></div>
                 {c.summary && <p className="categories-summary">{c.summary}</p>}
               </Link>

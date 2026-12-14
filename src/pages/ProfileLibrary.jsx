@@ -317,7 +317,7 @@ function FileSection({ brand, files, certs = [], eyebrow, title, back = [ROOT, '
             <article className="blog-card profile-card" key={file.pdf}>
               <a href={file.pdf} target="_blank" rel="noopener" onClick={(e) => view(e, file)}
                  className="blog-card-media profile-media doc-media" tabIndex={-1} aria-hidden="true">
-                <img src={file.cover} alt="" loading="lazy" />
+                <img src={file.cover} alt={`${brand} ${file.title ?? 'catalogue'} cover`} loading="lazy" />
                 <span className="profile-badge">PDF</span>
               </a>
               <div className="blog-card-body">
@@ -383,8 +383,8 @@ function AllBrands() {
               return (
                 <article className="blog-card profile-card" key={p.name}>
                   <Link to={p.path} className="blog-card-media profile-media" tabIndex={-1} aria-hidden="true">
-                    <img src={p.cover} alt="" loading="lazy" />
-                    {logo && <span className="profile-logo"><img src={logo} alt="" /></span>}
+                    <img src={p.cover} alt={`${p.name} catalogue cover`} loading="lazy" />
+                    {logo && <span className="profile-logo"><img src={logo} alt={`${p.name} logo`} /></span>}
                   </Link>
                   <div className="blog-card-body">
                     <span className="blog-tag">{n ? plural(n, 'Catalogue') : 'Brand Page'}</span>
@@ -431,7 +431,7 @@ function FcCollections() {
             {FC_COLLECTIONS.map((c) => (
               <article className="blog-card profile-card" key={c.slug}>
                 <Link to={`${FC}/${c.slug}`} className="blog-card-media profile-media" tabIndex={-1} aria-hidden="true">
-                  <img src={c.cover} alt="" loading="lazy" />
+                  <img src={c.cover} alt={`Furniconcepts ${c.title} catalogue cover`} loading="lazy" />
                 </Link>
                 <div className="blog-card-body">
                   <span className="blog-tag">{plural(c.files.length, 'Catalogue')}</span>

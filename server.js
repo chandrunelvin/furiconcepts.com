@@ -175,7 +175,20 @@ app.use((req, res, next) => {
   next();
 });
 
+// /projects has both dist/projects.html and a dist/projects/ folder: serve the
+// page itself instead of 301-ing to /projects/ (which the sitemap doesn't list)
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+  let rel;
+  try { rel = decodeURIComponent(req.path).replace(/\/+$/, ''); } catch { return next(); }
+  if (!rel || rel.includes('..') || path.extname(rel)) return next();
+  const file = path.join(DIST, `${rel}.html`);
+  if (file.startsWith(DIST + path.sep) && fs.existsSync(file)) return res.sendFile(file);
+  next();
+});
+
 app.use(express.static(DIST, {
+  redirect: false,
   extensions: ['html'],
   setHeaders: (res, file) => {
     // the old .php URLs are built as static HTML pages

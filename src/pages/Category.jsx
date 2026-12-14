@@ -90,14 +90,14 @@ function Cards({ items, style }) {
               <img src={card.image} alt="" className="cat-type-bg" loading="lazy" />
             )}
             {style === 'media' && card.image && (
-              <div className="cat-type-media"><img src={card.image} alt="" loading="lazy" /></div>
+              <div className="cat-type-media"><img src={card.image} alt={card.title || ""} loading="lazy" /></div>
             )}
             {style === 'brands' && logo ? (
               <div className="cat-type-brand"><img src={logo} alt={`${card.title} logo`} loading="lazy" /></div>
             ) : (
               <div className="cat-type-top">
                 <span className="cat-type-num">{pad(i + 1)}</span>
-                {logo && <img src={logo} alt="" className="cat-type-logo" loading="lazy" />}
+                {logo && <img src={logo} alt={`${card.title} logo`} className="cat-type-logo" loading="lazy" />}
               </div>
             )}
             {card.title && <h3>{card.title}</h3>}
@@ -149,7 +149,7 @@ function Tiles({ items }) {
     <div className={`cat-tiles ${asLogos ? 'logos' : ''}`.trim()}>
       {items.map((l, i) => (
         <SmartLink href={l.href} className="cat-tile" key={l.href + l.label} aria-label={asLogos ? l.label : undefined}>
-          {asLogos ? <img src={logos[i]} alt="" loading="lazy" /> : <>{l.label} <Arrow size={14} /></>}
+          {asLogos ? <img src={logos[i]} alt={`${l.label} logo`} loading="lazy" /> : <>{l.label} <Arrow size={14} /></>}
         </SmartLink>
       ))}
     </div>
@@ -398,7 +398,7 @@ function ProjectBand({ blocks, hero }) {
         <div className="cat-project-thumbs">
           {photos.map((src, i) => (
             <Link to={href} className="cat-project-thumb" key={src} tabIndex={-1} aria-hidden="true">
-              <img src={src} alt="" loading="lazy" />
+              <img src={src} alt={`${title}, photo ${i + 1}`} loading="lazy" />
               {i === photos.length - 1 && count > photos.length && (
                 <span className="cat-project-more">+{count - photos.length}</span>
               )}
@@ -500,7 +500,7 @@ export default function Category({ category: c }) {
 
       {/* ---- hero ---- */}
       <section className="blog-hero cat-hero">
-        <div className="blog-hero-media" aria-hidden="true"><img src={c.hero} alt="" /></div>
+        <div className="blog-hero-media" aria-hidden="true"><img src={c.hero} alt={[c.title, c.titleAccent].filter(Boolean).join(' ')} /></div>
         <div className="wrap blog-hero-inner">
           <h1>{c.title}{c.titleAccent && <> <span className="accent">{c.titleAccent}</span></>}</h1>
           {c.summary && <p className="cat-answer">{c.summary}</p>}

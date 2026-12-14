@@ -131,7 +131,7 @@ export default function Catalog({ slug }) {
           <div className="brand-chips">
             {others.map((other) => (
               <Link to={`/catalogs/${other.slug}`} className="brand-chip-link" key={other.slug}>
-                <span className="chip-thumb"><img src={other.cover} alt="" loading="lazy" /></span>
+                <span className="chip-thumb"><img src={other.cover} alt={`${other.brand} ${other.title} catalogue cover`} loading="lazy" /></span>
                 <span className="chip-text">
                   <span className="chip-brand">{other.brand}</span>
                   <span className="chip-title">{other.title}</span>

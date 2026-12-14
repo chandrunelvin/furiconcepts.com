@@ -70,7 +70,7 @@ function Archive({ view }) {
             <article className="blog-card profile-card" key={n.id}>
               <a href={n.pdf} target="_blank" rel="noopener" onClick={(e) => view(e, n)}
                  className="blog-card-media profile-media doc-media" tabIndex={-1} aria-hidden="true">
-                <img src={n.cover} alt="" loading="lazy" />
+                <img src={n.cover} alt={`Furniconcepts newsletter, ${n.month} ${n.year}`} loading="lazy" />
                 <span className="profile-badge">VOL. {String(n.vol).padStart(2, '0')}</span>
               </a>
               <div className="blog-card-body">

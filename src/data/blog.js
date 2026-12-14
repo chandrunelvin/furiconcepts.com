@@ -989,7 +989,7 @@ export const ARTICLES = [
   },
   {
     slug: 'telescopic-cinema-seating-manufacturer-dubai-india',
-    path: '/telescopic-cinema-seating- manufacturer-dubai-india.php',
+    path: '/telescopic-cinema-seating-manufacturer-dubai-india.php',
     category: 'seating-venues',
     date: '2025-08-13',
     title: 'How to Choose the Best Telescopic Cinema Seating Manufacturer in Dubai & India',

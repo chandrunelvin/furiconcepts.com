@@ -245,7 +245,7 @@ function Certificates() {
               {shown.map((c) => (
                 <a href={c.pdf} target="_blank" rel="noopener" onClick={(e) => view(e, c)} className="spot-card cert-card" key={c.pdf}>
                   <div className="spot-img cert-img">
-                    <img src={c.cover} alt="" loading="lazy" />
+                    <img src={c.cover} alt={`${c.title ?? 'Certificate'} certificate`} loading="lazy" />
                   </div>
                   <div className="spot-body">
                     <div className="spot-meta">

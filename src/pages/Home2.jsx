@@ -455,7 +455,7 @@ export default function Home2() {
           </div>
           <div className="crafted-side">
             <Link to="/projects" className="detail-card wood">
-              <img src={common('quality-detail')} alt="" loading="lazy" />
+              <img src={common('quality-detail')} alt="Close-up of quality furniture craftsmanship" loading="lazy" />
               <div className="detail-row">
                 <div>
                   <h4>Quality in Every Detail</h4>
@@ -465,7 +465,7 @@ export default function Home2() {
               </div>
             </Link>
             <Link to="/acoustic-solutions.php" className="detail-card fabric">
-              <img src={common('sustainable')} alt="" loading="lazy" />
+              <img src={common('sustainable')} alt="Sustainable, certified office furniture materials" loading="lazy" />
               <div className="detail-row">
                 <div>
                   <h4>Sustainable for a Greener Tomorrow</h4>
