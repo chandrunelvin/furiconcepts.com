@@ -182,7 +182,7 @@ export const TEAM = [
   },
   {
     name: 'Joel',
-    role: 'Social Media Designer',
+    role: 'Visual Designer',
     src: photo('joel'),
     linkedin: linkedin('joel-chandrasekaram-ja12'),
     bio: [
