@@ -7,7 +7,7 @@
  */
 export const REDIRECTS = [
   // the old blog URL had a space in it
-  ['/telescopic-cinema-seating- manufacturer-dubai-india.php', '/telescopic-cinema-seating-manufacturer-dubai-india.php'],
+  ['/telescopic-cinema-seating- manufacturer-dubai-india.php', '/telescopic-cinema-seating-manufacturer-dubai.php'],
   ['/Safe-lockers.php', '/brands/safe-lockers'],
   ['/about.php', '/about'],
   ['/audiaitalia-profiles.php', '/download-profiles/audia-italia'],
@@ -81,4 +81,23 @@ export const REDIRECTS = [
   ['/worklyf-profiles.php', '/download-profiles/worklyffe'],
   ['/worklyf.php', '/brands/worklyffe'],
   ['/zumbooth.php', '/brands/zumbooth'],
+
+  // Batch 4 Part D: Singapore page moves to furniconcepts.sg
+  ['/office-furniture-supplier-singapore.php', 'https://furniconcepts.sg/categories/office-furniture'],
+
+  // Batch 4 Part B: multi-country pages folded into the UAE page on the same topic
+  ['/sofa-desk-executive-chair-dubai-singapore-india.php', '/office-furniture.php'],
+  ['/hospital-laboratory-furniture-supplier-dubai-india.php', '/hospital-furniture.php'],
+  ['/retractable-auditorium-seating-dubai-india.php', '/telescopic-cinema-seating-manufacturer-dubai.php'],
+  ['/leadcom-furniture-dubai-and-india.php', '/brands/leadcom'],
+  ['/leadcom-nitrocare-forma5-furniture-supplier-india-singapore.php', '/brands/nitrocare'],
+
+  // Batch 4 Part C: turn on ONLY after each India page is indexed (URL Inspection, furniconceptsindia.com Search Console)
+  // ['/office-furniture-supplier-india.php', 'https://www.furniconceptsindia.com/office-furniture.php'],
+  // ['/gebbwork-india.php', 'https://www.furniconceptsindia.com/gebbwork.php'],
+  // ['/musepod-india.php', 'https://www.furniconceptsindia.com/musepod.php'],
+  // ['/top-furniture-brands-india.php', 'https://www.furniconceptsindia.com/top-furniture-brands-india.php'],
+  // ['/furniture-manufacturers-india-guide.php', 'https://www.furniconceptsindia.com/furniture-manufacturers-india-guide.php'],
+  // ['/school-furniture-india-guide.php', 'https://www.furniconceptsindia.com/school-furniture-india-guide.php'],
+  // ['/cinema-seating-manufacturers-india-complete-buying-guide-2026.php', 'https://www.furniconceptsindia.com/cinema-seating-manufacturers-india-complete-buying-guide-2026.php'],
 ];

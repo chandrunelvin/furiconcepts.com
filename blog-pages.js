@@ -31,6 +31,9 @@ function headTags(seo) {
     out.push(`<meta ${key} content="${esc(m.content)}" data-seo>`);
   }
   if (seo.canonical) out.push(`<link rel="canonical" href="${esc(seo.canonical)}" data-seo>`);
+  for (const a of seo.alternates ?? []) {
+    out.push(`<link rel="alternate" hreflang="${esc(a.hreflang)}" href="${esc(a.href)}" data-seo>`);
+  }
   for (const d of seo.jsonld ?? []) {
     const json = (d.__raw ?? JSON.stringify(d)).replace(/<\/script/gi, '<\\/script');
     out.push(`<script type="application/ld+json" data-seo>${json}</script>`);

@@ -147,5 +147,6 @@ export function SmartLink({ href, children, ...rest }) {
   if (/^https?:/.test(href)) {
     return <a href={href} target="_blank" rel="noopener noreferrer" {...rest}>{children}</a>;
   }
+  if (/^(tel|mailto):/.test(href)) return <a href={href} {...rest}>{children}</a>;
   return <Link to={href} {...rest}>{children}</Link>;
 }

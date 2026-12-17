@@ -7,6 +7,7 @@ import { FC_COLLECTIONS } from '../data/fcProfiles.js';
 import { PROFILES } from '../data/profiles.js';
 import { PROJECTS } from '../data/projects.js';
 import { REDIRECTS } from '../data/redirects.js';
+import { hreflangFor } from '../data/hreflang.js';
 import SEO from '../data/seo.json';
 
 /**
@@ -225,7 +226,7 @@ export function finalizeSeo(seo, path, image = pageImage(path)) {
     if (type) type.content = 'article'; else meta.push({ property: 'og:type', content: 'article' });
     if (!has('article:published_time')) meta.push({ property: 'article:published_time', content: article.date });
   }
-  return { title: seo.title, meta, canonical, jsonld };
+  return { title: seo.title, meta, canonical, alternates: hreflangFor(decodeURI(path), canonical), jsonld };
 }
 
 const describe = (title, description, extra = []) => ({

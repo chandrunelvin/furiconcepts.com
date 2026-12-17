@@ -8,6 +8,8 @@
  * JSON-LD) live in /public/blog-content/<slug>.json, which both the article
  * page and the build's per-URL HTML read.
  */
+import { REDIRECTS } from './redirects.js';
+
 const cav = (name) => `/images/cavaletti/${name}`;
 
 export const BLOG_HERO = {
@@ -54,7 +56,7 @@ export const BLOG_AUTHOR = {
  * `path` is the old site URL, kept as is. `heading` is the article's H1 where it
  * differs from the listing title; `hero` is its banner, when it had one.
  */
-export const ARTICLES = [
+const ALL_ARTICLES = [
   {
     slug: 'luxury-salon-furniture-spa-furniture-supplier',
     path: '/luxury-salon-furniture-spa-furniture-supplier.php',
@@ -889,8 +891,8 @@ export const ARTICLES = [
     path: '/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore.php',
     category: 'hospitality-outdoor',
     date: '2025-09-10',
-    title: 'Cruise Ship and Custom Made Furniture Supplier in Dubai, India, and Singapore',
-    heading: 'Cruise Ship Custom‑Made Furniture Supplier',
+    title: 'Cruise Ship & Yacht Furniture Supplier in Dubai',
+    heading: 'Cruise Ship Custom-Made Furniture Supplier in Dubai',
     excerpt: 'Specialized cruise ship furniture that balances luxury with durability. Discover how Furniconcepts supplies marine-grade solutions worldwide...',
     author: 'Furniconcepts',
     image: '/images/blog/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore/card.webp',
@@ -953,9 +955,9 @@ export const ARTICLES = [
     path: '/office-pod-phone-booth-supplier-dubai-singapore-india.php',
     category: 'acoustics-pods',
     date: '2025-08-24',
-    title: 'Office Pod and Phone Booth Supplier in Dubai, Singapore, and India',
-    heading: 'Phone Booth Supplier : Perfect Office Pod Manufacturer in dubai, Singapore, India | furniconcepts',
-    excerpt: 'Discover modern office pods and phone booths designed to enhance workplace privacy and productivity, available across Dubai, Singapore, and India...',
+    title: 'Office Pod & Phone Booth Supplier in Dubai & the UAE',
+    heading: 'Office Pod & Phone Booth Supplier in Dubai & the UAE',
+    excerpt: 'Discover modern office pods and phone booths designed to enhance workplace privacy and productivity, available across Dubai and the UAE...',
     author: 'Furniconcepts',
     image: '/images/blog/office-pod-phone-booth-supplier-dubai-singapore-india/hero.webp',
     hero: '/images/blog/office-pod-phone-booth-supplier-dubai-singapore-india/hero.webp',
@@ -1013,5 +1015,9 @@ export const ARTICLES = [
     words: 1808,
   },
 ];
+
+/** Articles whose URL now 301s elsewhere (data/redirects.js) are left out of the blog, search and sitemap. */
+const MOVED = new Set(REDIRECTS.map(([from]) => from));
+export const ARTICLES = ALL_ARTICLES.filter((a) => !MOVED.has(a.path));
 
 export const getArticleByPath = (path) => ARTICLES.find((a) => a.path === path);

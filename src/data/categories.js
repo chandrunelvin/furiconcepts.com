@@ -20,10 +20,10 @@ export const CATEGORY_PAGES = [
     "hidden": true,
     "name": "Acoustic Pods",
     "hero": "/images/projects/al-futtaim-ho-phone-booth/banner.webp",
-    "title": "Acoustic Pods & Sound Solutions Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Acoustic Pods & Office Phone Booths",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Acoustic Pods & Solutions",
-    "summary": "Musepod and Zumbooth acoustic pods, phone booths and panels, supplied across UAE, IND, SGP.",
+    "summary": "Musepod and Zumbooth acoustic pods, phone booths and panels, supplied in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "Up to 30dB",
@@ -146,6 +146,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Acoustic Pods in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See acoustic pods in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/acoustic-pods.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/acoustic-pods"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -200,13 +234,14 @@ export const CATEGORY_PAGES = [
     "path": "/acoustic-solutions.php",
     "name": "Acoustic Solutions",
     "hero": "/images/projects/al-futtaim-ho-phone-booth/06.webp",
-    "title": "Acoustic Solutions: Silent Pods, Office Phone Booths & Acoustic Panels",
+    "title": "Acoustic Panels & Sound Solutions",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Workspace Acoustics",
-    "summary": "Silent pods, phone booths and acoustic panels for quieter offices, schools and commercial spaces.",
+    "summary": "Acoustic wall and ceiling panels, silent pods and phone booths for quieter offices, meeting rooms and auditoriums in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
-        "value": "3 Regions",
-        "label": "UAE, IND, SGP project support"
+        "value": "Across the UAE",
+        "label": "Dubai, Abu Dhabi, Sharjah and the Northern Emirates"
       },
       {
         "value": "Pods + Panels",
@@ -218,6 +253,48 @@ export const CATEGORY_PAGES = [
       }
     ],
     "sections": [
+      [
+        {
+          "type": "heading",
+          "title": "Where to Buy Acoustic Solutions in the UAE",
+          "body": [
+            [
+              "Need a private booth for calls? See our ",
+              {
+                "label": "office pod and phone booth supplier page",
+                "href": "/office-pod-phone-booth-supplier-dubai-singapore-india.php"
+              },
+              " for sizes, prices and branding options."
+            ],
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See acoustic solutions in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/acoustic-solutions.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/acoustic-pods"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
       [
         {
           "type": "heading",
@@ -275,48 +352,59 @@ export const CATEGORY_PAGES = [
     "name": "Airport Seating",
     "hero": "/images/categories/airport-seating-hero.webp",
     "card": "/images/categories/airport-seating-card.webp",
-    "title": "Airport Seating",
+    "title": "Airport Seating Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Airport Seating",
-    "summary": "Choose your region to explore airport seating supplier pages for UAE, IND, SGP.",
+    "summary": "Beam seating, lounge seating and recliners for airports, metro stations and waiting areas in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "sections": [
       [
         {
-          "type": "heading",
-          "title": "Choose Your Region"
+          "type": "hook",
+          "text": "Travellers sit in a terminal for hours. The seating has to stay comfortable for them and stand up to thousands of people a day."
         },
         {
-          "type": "cards",
-          "items": [
+          "type": "intro",
+          "text": [
+            "We supply beam seating, lounge seating and recliners for airport terminals, metro stations, hospitals and public waiting areas in Dubai, Abu Dhabi, Sharjah and across the UAE, including ",
             {
-              "title": "Dubai",
-              "body": [
-                "Explore airport seating solutions for Dubai terminals, lounges, waiting areas, hospitals, and public infrastructure projects."
-              ],
-              "link": {
-                "label": "View Dubai",
-                "href": "/airport-seating-manufacturer-dubai.php"
-              }
+              "label": "Leadcom",
+              "href": "/brands/leadcom"
             },
-            {
-              "title": "India",
-              "body": [
-                "See airport seating supplier options built for Indian terminals, lounges, waiting zones, hospitals, and commercial public spaces."
-              ],
-              "link": {
-                "label": "View India",
-                "href": "/airport-seating-supplier-india.php"
-              }
-            },
-            {
-              "title": "Singapore",
-              "body": [
-                "Browse premium airport seating content tailored for Singapore terminals, waiting areas, lounges, hospitals, and institutional spaces."
-              ],
-              "link": {
-                "label": "View Singapore",
-                "href": "/airport-seating-supplier-singapore.php"
-              }
-            }
+            " seating that ships from Dubai stock."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Where to Buy Airport Seating in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See airport seating in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/airport-seating.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/airport-seating"
+              },
+              "."
+            ]
           ]
         }
       ]
@@ -327,10 +415,10 @@ export const CATEGORY_PAGES = [
     "name": "Auditorium Seating",
     "hero": "/images/projects/etisalat-hq-auditorium/banner.webp",
     "card": "/images/categories/auditorium-seating-card.webp",
-    "title": "Auditorium Seating Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Auditorium Seating Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Auditorium Seating",
-    "summary": "Fixed, retractable and VIP auditorium seating from Leadcom and Audia Italia, with layout planning and installation across UAE, IND, SGP.",
+    "summary": "Fixed, retractable and VIP auditorium seating from Leadcom and Audia Italia, with layout planning and installation in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "7 Days",
@@ -364,7 +452,7 @@ export const CATEGORY_PAGES = [
               "label": "Audia Italia",
               "href": "/brands/audia-italia"
             },
-            ", we supply and install fixed, retractable and custom auditorium seating across UAE, IND, SGP. We plan the layout in 3D, build to BIFMA standards and handle installation ourselves."
+            ", we supply and install fixed, retractable and custom auditorium seating in Dubai, Abu Dhabi, Sharjah and across the UAE. We plan the layout in 3D, build to BIFMA standards and handle installation ourselves."
           ]
         }
       ],
@@ -445,6 +533,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Auditorium Seating in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See auditorium seating in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/auditorium-seating.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/auditorium"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -480,7 +602,7 @@ export const CATEGORY_PAGES = [
             },
             {
               "q": "Do you work outside the UAE?",
-              "a": "Yes, across UAE, IND, SGP."
+              "a": "Yes. Our India and Singapore teams handle projects there, and this page covers seating for the UAE."
             }
           ]
         }
@@ -503,10 +625,10 @@ export const CATEGORY_PAGES = [
     "path": "/hotel-furniture-manufacturers.php",
     "name": "Hotel Furniture",
     "hero": "/images/projects/le-royal-meridian/banner.webp",
-    "title": "Hotel & Hospitality Furniture Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Hotel & Hospitality Furniture Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Hospitality Furniture",
-    "summary": "Hotel, restaurant and café furniture from SCAB Italy and Worklyffe, plus outdoor umbrellas, across UAE, IND, SGP.",
+    "summary": "Hotel, restaurant and café furniture from SCAB Italy and Worklyffe, plus outdoor umbrellas, in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "Lobby to Poolside",
@@ -530,7 +652,7 @@ export const CATEGORY_PAGES = [
         {
           "type": "intro",
           "text": [
-            "We furnish hotels, resorts and restaurants across UAE, IND, SGP, with ",
+            "We furnish hotels, resorts and restaurants in Dubai, Abu Dhabi, Sharjah and across the UAE, with ",
             {
               "label": "SCAB Italy",
               "href": "/brands/scab-italy"
@@ -629,6 +751,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Hotel Furniture in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See hotel furniture in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/hotel-furniture-manufacturers.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/hotel-furniture"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -676,10 +832,10 @@ export const CATEGORY_PAGES = [
     "name": "Hospital Furniture",
     "hero": "/images/categories/hospital-furniture-hero.webp",
     "card": "/images/categories/hospital-furniture-card.webp",
-    "title": "Healthcare & Hospital Furniture Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Hospital & Healthcare Furniture Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Healthcare Furniture",
-    "summary": "Award-winning Nitrocare hospital beds, ICU beds, stretchers and exam chairs, supplied across UAE, IND, SGP.",
+    "summary": "Award-winning Nitrocare hospital beds, ICU beds, stretchers and exam chairs, supplied in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "60,000m²",
@@ -708,7 +864,7 @@ export const CATEGORY_PAGES = [
               "label": "Nitrocare",
               "href": "/brands/nitrocare"
             },
-            ", an award-winning medical furniture maker with a 60,000m² production facility. We supply hospital beds, stretchers, ICU furniture and exam chairs across UAE, IND, SGP."
+            ", an award-winning medical furniture maker with a 60,000m² production facility. We supply hospital beds, stretchers, ICU furniture and exam chairs in Dubai, Abu Dhabi, Sharjah and across the UAE."
           ]
         }
       ],
@@ -809,6 +965,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Hospital Furniture in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See hospital furniture in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/hospital-furniture.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/hospital"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -864,10 +1054,10 @@ export const CATEGORY_PAGES = [
     "name": "Lounge Seating",
     "hero": "/images/projects/etisalat-hq/banner.webp",
     "card": "/images/categories/lounge-seating-card.webp",
-    "title": "Lounge Seating Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Lounge Seating Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Lounge Seating",
-    "summary": "Lounge chairs, modular sofas and collaborative seating from SCAB Italy and Worklyffe, across UAE, IND, SGP.",
+    "summary": "Lounge chairs, modular sofas and collaborative seating from SCAB Italy and Worklyffe, in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "SCAB Italy",
@@ -891,7 +1081,7 @@ export const CATEGORY_PAGES = [
         {
           "type": "intro",
           "text": [
-            "Lounge chairs, modular sofas and collaborative seating for hotel lobbies, offices, coworking spaces and cafés across UAE, IND, SGP, from ",
+            "Lounge chairs, modular sofas and collaborative seating for hotel lobbies, offices, coworking spaces and cafés in Dubai, Abu Dhabi, Sharjah and across the UAE, from ",
             {
               "label": "SCAB Italy",
               "href": "/brands/scab-italy"
@@ -958,6 +1148,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Lounge Seating in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See lounge seating in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/lounge-seating.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/lounge-seating"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -1001,8 +1225,8 @@ export const CATEGORY_PAGES = [
   {
     "path": "/marine-cruise-ship-furniture.php",
     "name": "Marine & Cruise Ship Furniture",
-    "hero": "/images/blog/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore/hero.webp",
-    "card": "/images/blog/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore/card.webp",
+    "hero": "/images/categories/marine-cruise-ship-furniture-uae-hero.webp",
+    "card": "/images/categories/marine-cruise-ship-furniture-uae-card.webp",
     "title": "Marine Furniture Supplier for Cruise Ships, Yachts and Boats",
     "titleAccent": "in the UAE",
     "eyebrow": "Marine & Cruise Ship",
@@ -1994,10 +2218,10 @@ export const CATEGORY_PAGES = [
     "path": "/office-furniture.php",
     "name": "Office Furniture",
     "hero": "/images/projects/cushman/banner.webp",
-    "title": "Office & Workplace Furniture Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Office Furniture Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Office & Workplace Furniture",
-    "summary": "Desks, ergonomic chairs, meeting furniture and storage from Gebbwork, Cavaletti, Forma5 and more, across UAE, IND, SGP.",
+    "summary": "Desks, ergonomic chairs, meeting furniture and storage from Gebbwork, Cavaletti, Forma5 and more, planned and installed across the UAE.",
     "stats": [
       {
         "value": "10+ Brands",
@@ -2008,8 +2232,8 @@ export const CATEGORY_PAGES = [
         "label": "From a single desk to a full headquarters fit-out"
       },
       {
-        "value": "3 Regions",
-        "label": "UAE, IND, SGP"
+        "value": "Across the UAE",
+        "label": "Dubai, Abu Dhabi, Sharjah and the Northern Emirates"
       }
     ],
     "sections": [
@@ -2020,7 +2244,7 @@ export const CATEGORY_PAGES = [
         },
         {
           "type": "intro",
-          "text": "From a single startup desk to a full headquarters fit-out, we bring together trusted brands for desks, seating, storage and accessories across UAE, IND, SGP."
+          "text": "From a single startup desk to a full headquarters fit-out, we bring together trusted brands for desks, seating, storage and accessories in Dubai, Abu Dhabi, Sharjah and across the UAE."
         }
       ],
       [
@@ -2154,6 +2378,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Office Furniture in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See office furniture in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/office-furniture.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/office-furniture"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -2210,7 +2468,7 @@ export const CATEGORY_PAGES = [
     "hero": "/images/blog/outdoor-umbrellas/hero.webp",
     "title": "Outdoor & Indoor Umbrella Supplier",
     "eyebrow": "Outdoor & Indoor Umbrellas",
-    "summary": "Commercial umbrellas for hotels, restaurants, hospitals and outdoor spaces, supplied and installed across UAE, IND, SGP.",
+    "summary": "Cantilever, centre-pole and Marlin custom umbrellas for hotels, pool decks, restaurants and hospitals, supplied and installed in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "sections": [
       [
         {
@@ -2227,7 +2485,7 @@ export const CATEGORY_PAGES = [
             {
               "title": "UV, Heat & Weather Protection",
               "body": [
-                "Fabrics and frames selected for intense sun in the UAE, heavy rain in India and humidity in Singapore."
+                "Fabrics and frames selected for intense UAE sun, summer heat above 45°C and coastal humidity."
               ],
               "icon": "sparkle"
             },
@@ -2265,17 +2523,51 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Outdoor umbrellas in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See outdoor umbrellas in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/outdoor-indoor-umbrella-supplier.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/outdoor-indoor"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQs",
           "body": [
-            "Quick answers for hospitality, healthcare and commercial umbrella projects in UAE, IND, SGP."
+            "Quick answers for hospitality, healthcare and commercial umbrella projects in Dubai and across the UAE."
           ]
         },
         {
           "type": "faq",
           "items": [
             {
-              "q": "Which umbrella works best for my region?",
-              "a": "In the UAE, choose strong UV protection and heat-ready materials. In India, weather-ready fabrics that handle heat, rain and humidity. In Singapore, cantilever umbrellas are popular because they save space and keep layouts clean."
+              "q": "Which umbrella works best in the UAE?",
+              "a": "Choose strong UV protection and heat-ready fabrics and frames. Cantilever umbrellas are popular on pool decks and terraces because the pole sits to one side and keeps the layout clear."
             },
             {
               "q": "Do you supply umbrellas for hotels, restaurants and hospitals?",
@@ -2286,8 +2578,8 @@ export const CATEGORY_PAGES = [
               "a": "Yes. Umbrellas can be customized in size, colour, canopy fabric, structure and branding to suit each project."
             },
             {
-              "q": "Which countries do you deliver to?",
-              "a": "We supply and install commercial umbrellas across UAE, IND, SGP."
+              "q": "Where in the UAE do you deliver?",
+              "a": "We supply and install commercial umbrellas in Dubai, Abu Dhabi, Sharjah and every other emirate."
             },
             {
               "q": "Do you handle installation?",
@@ -2297,11 +2589,11 @@ export const CATEGORY_PAGES = [
         }
       ]
     ],
-    "titleAccent": "in UAE, IND, SGP",
+    "titleAccent": "in Dubai & the UAE",
     "stats": [
       {
         "value": "Climate Ready",
-        "label": "Built for UAE heat, Indian monsoons and Singapore humidity"
+        "label": "Built for UAE heat, sun and coastal humidity"
       },
       {
         "value": "Hospitality Focus",
@@ -2315,7 +2607,7 @@ export const CATEGORY_PAGES = [
     "cta": {
       "title": "Looking for a Commercial Umbrella Supplier?",
       "body": [
-        "Furniconcepts supplies umbrella systems for hotels, restaurants, hospitals and outdoor commercial spaces across UAE, IND, SGP. Contact us for a project consultation and quotation."
+        "Furniconcepts supplies umbrella systems for hotels, restaurants, hospitals and outdoor commercial spaces in Dubai, Abu Dhabi, Sharjah and across the UAE. Contact us for a project consultation and quotation."
       ],
       "buttons": [
         {
@@ -2330,18 +2622,18 @@ export const CATEGORY_PAGES = [
     "name": "Stadium Seating",
     "hero": "/images/cavaletti/auditorium.jpg",
     "card": "/images/categories/stadium-seating-card.webp",
-    "title": "Stadium Seating Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "Stadium Seating Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Stadium Seating",
-    "summary": "Fixed, bleacher, retractable and VIP stadium seating from Jwesys and Leadcom, across the UAE and India.",
+    "summary": "Fixed, bleacher, retractable and VIP stadium seating from Jwesys and Leadcom, for sports venues in Dubai and across the UAE.",
     "stats": [
       {
         "value": "4 Seating Types",
         "label": "Fixed, bleacher, retractable and VIP"
       },
       {
-        "value": "UAE + India",
-        "label": "Chennai, Bangalore, Hyderabad, Mumbai and Delhi"
+        "value": "Across the UAE",
+        "label": "Dubai, Abu Dhabi, Sharjah and the Northern Emirates"
       }
     ],
     "sections": [
@@ -2363,7 +2655,7 @@ export const CATEGORY_PAGES = [
               "label": "Leadcom",
               "href": "/brands/leadcom"
             },
-            ", we supply fixed, bleacher, retractable and VIP stadium seating across the UAE and Indian cities including Chennai, Bangalore, Hyderabad, Mumbai and Delhi."
+            ", we supply fixed, bleacher, retractable and VIP stadium seating in Dubai, Abu Dhabi, Sharjah and across the UAE."
           ]
         }
       ],
@@ -2424,6 +2716,40 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Where to Buy Stadium Seating in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See stadium seating in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/stadium-seating.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/stadium"
+              },
+              "."
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQ"
         },
         {
@@ -2455,7 +2781,7 @@ export const CATEGORY_PAGES = [
             },
             {
               "q": "Which cities do you serve?",
-              "a": "Chennai, Bangalore, Hyderabad, Mumbai, Delhi and the UAE."
+              "a": "Dubai, Abu Dhabi, Sharjah and every other emirate."
             }
           ]
         }
@@ -2479,10 +2805,10 @@ export const CATEGORY_PAGES = [
     "name": "School Furniture",
     "hero": "/images/projects/philiphines/banner.webp",
     "card": "/images/categories/school-furniture-card.webp",
-    "title": "School & Classroom Furniture Suppliers",
-    "titleAccent": "in UAE, IND, SGP",
+    "title": "School & Classroom Furniture Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Education & School Furniture",
-    "summary": "Classroom chairs, modular desks and training seating for schools and colleges across UAE, IND, SGP.",
+    "summary": "Classroom chairs, modular desks and training seating for schools and colleges in Dubai, Abu Dhabi, Sharjah and across the UAE.",
     "stats": [
       {
         "value": "Rows to Groups",
@@ -2505,7 +2831,7 @@ export const CATEGORY_PAGES = [
         },
         {
           "type": "intro",
-          "text": "We supply classroom desks, chairs and modular furniture for schools, colleges and training institutes across UAE, IND, SGP, designed to be comfortable for students, tough enough for daily use and easy to rearrange."
+          "text": "We supply classroom desks, chairs and modular furniture for schools, colleges and training institutes in Dubai, Abu Dhabi, Sharjah and across the UAE, designed to be comfortable for students, tough enough for daily use and easy to rearrange."
         }
       ],
       [
@@ -2613,6 +2939,40 @@ export const CATEGORY_PAGES = [
               "label": "View the project",
               "href": "/projects/amity-school"
             }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Where to Buy School Furniture in the UAE",
+          "body": [
+            [
+              "Visit or call our Dubai office on ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              ", or ",
+              {
+                "label": "send us your project details",
+                "href": "/contact"
+              },
+              ". We supply and install in Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain."
+            ],
+            [
+              "In India or Singapore? See school furniture in ",
+              {
+                "label": "India",
+                "href": "https://www.furniconceptsindia.com/school-furniture.php"
+              },
+              " or ",
+              {
+                "label": "Singapore",
+                "href": "https://furniconcepts.sg/categories/school"
+              },
+              "."
+            ]
           ]
         }
       ],

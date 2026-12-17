@@ -51,6 +51,14 @@ export function applySeo(seo) {
     link.dataset.seo = '';
     document.head.appendChild(link);
   }
+  for (const alt of seo.alternates ?? []) {
+    const link = document.createElement('link');
+    link.rel = 'alternate';
+    link.hreflang = alt.hreflang;
+    link.href = alt.href;
+    link.dataset.seo = '';
+    document.head.appendChild(link);
+  }
   for (const data of seo.jsonld ?? []) {
     const script = document.createElement('script');
     script.type = 'application/ld+json';

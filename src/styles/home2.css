@@ -3932,7 +3932,7 @@
   }
 }
 
-/* category hero title: exactly two lines on desktop, the name then "in UAE, IND, SGP" */
+/* category hero title: exactly two lines on desktop, the name then "in Dubai & the UAE" */
 @media(min-width:901px){
   .home2 .cat-hero h1{ max-width:none; }
 }
