@@ -164,10 +164,10 @@ export const TEAM = [
     ],
   },
   {
-    name: 'Aliana Samin',
+    name: 'Aliana',
     role: 'Designer / Estimator',
     src: photo('aliana'),
-    linkedin: linkedin('alianasamin'),
+    linkedin: linkedin('aliana'),
     bio: [
       'Aliana is a passionate and detail-oriented Designer and Estimator at Furniconcepts with a background in Engineering, where she combines creativity with precision to deliver functional and thoughtfully designed furniture solutions.',
     ],
