@@ -401,7 +401,10 @@ export function SiteFooter({ newsletter }) {
           ))}
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Furniconcepts. All rights reserved.</span>
+          <span>
+            © {new Date().getFullYear()} Furniconcepts. All rights reserved.
+            {' · '}<Link to="/privacy-policy" className="footer-legal">Privacy Policy</Link>
+          </span>
           <a
             href="#"
             className="back-top-link"

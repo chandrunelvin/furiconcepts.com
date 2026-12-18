@@ -13,6 +13,7 @@ import Home from './pages/Home.jsx';
 import Home2 from './pages/Home2.jsx';
 import Newsletter from './pages/Newsletter.jsx';
 import ProfileLibrary from './pages/ProfileLibrary.jsx';
+import PrivacyPolicy from './pages/PrivacyPolicy.jsx';
 import Projects from './pages/Projects.jsx';
 import { getArticleByPath } from './data/blog.js';
 import { getCategoryByPath } from './data/categories.js';
@@ -69,6 +70,7 @@ export default function App() {
   // the old certificates page is now a section of About
   if (path === '/certificates.php') return <About section="certificates" />;
   if (path === '/contact') return <Contact />;
+  if (path === '/privacy-policy') return <PrivacyPolicy />;
   if (path === '/brand-guidelines') return <BrandGuidelines />;
   if (path === '/categories') return <Categories />;
   if (path === '/download-profiles' || path.startsWith('/download-profiles/')) {

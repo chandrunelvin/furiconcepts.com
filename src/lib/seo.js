@@ -46,6 +46,7 @@ export function pageImage(path) {
     '/download-profiles': '/images/about-us/about-hero-bg.webp',
     '/download-profiles/furniconcepts': DEFAULT_IMAGE,
     '/brand-guidelines': '/images/projects/furniconcept-lab-showroom/banner.webp',
+    '/privacy-policy': '/images/about-us/about-hero-bg.webp',
   };
   if (fixed[path]) return fixed[path];
   const category = getCategoryByPath(path);
@@ -253,6 +254,12 @@ function generated(path) {
       'The Furniconcepts brand guidelines: logo, symbol, colours, typography, photography and voice. Download the logo files and brand kit.',
     );
   }
+  if (path === '/privacy-policy') {
+    return describe(
+      'Privacy Policy | Furniconcepts',
+      'How Furniconcepts collects, uses and protects personal information from our website, enquiry forms, newsletter and career applications.',
+    );
+  }
   if (path === '/home-old') {
     return { title: 'Furniconcepts', meta: [{ name: 'robots', content: 'noindex, follow' }] };
   }
@@ -264,6 +271,7 @@ export function seoRoutes() {
   return [
     ...Object.keys(SEO),
     '/brand-guidelines',
+    '/privacy-policy',
     ...PROJECTS.map((p) => `/projects/${p.slug}`),
     ...CATALOGS.map((c) => `/catalogs/${c.slug}`),
   ];
