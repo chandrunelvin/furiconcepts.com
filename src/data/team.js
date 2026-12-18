@@ -58,6 +58,16 @@ export const TEAM = [
     ],
   },
   {
+    name: 'S Janaki',
+    role: 'Director India',
+    src: photo('janaki'),
+  },
+  {
+    name: 'K.V.G. Kousigan',
+    role: 'Legal Advisor, B.C.A.LL.B (Hons)',
+    src: photo('kousigan'),
+  },
+  {
     name: 'Jeff Anand',
     role: 'CMO',
     src: photo('jeff'),
