@@ -1,11 +1,13 @@
 /**
  * Hreflang sets: the same page for each country, from the "Hreflang sets"
- * sheet of the URL fixes and India plan. Keyed by the furniconcepts.com path;
- * finalizeSeo (lib/seo.js) adds en-AE and x-default for this page itself.
+ * sheet of the URL fixes and India plan. Keyed by the furniconcepts.com path.
+ *
+ * furniconcepts.com is the global site: every page carries hreflang "en" and
+ * x-default for itself, and the pages below also list their country versions.
  *
  * A country is left out while its page does not exist yet. Google only uses a
  * set once every page in it links back, so the India and Singapore pages need
- * the same set (with this site as en-AE and x-default) before it takes effect.
+ * the same set (with this site as en and x-default) before it takes effect.
  *
  * Left out on purpose:
  * - /acoustic-pods.php: hidden here, its visitors go to /acoustic-solutions.php
@@ -48,12 +50,11 @@ export const HREFLANG = {
   '/brands/bestuhl': { 'en-IN': `${IN}/bestuhl.php`, 'en-SG': `${SG}/brands/bestuhl` },
 };
 
-/** The page's full set (en-AE and x-default are the page itself), or none. */
+/** The page's full set: en and x-default are the page itself (the global site), then any country versions. */
 export function hreflangFor(path, canonical) {
-  const others = HREFLANG[path];
-  if (!others) return [];
+  const others = HREFLANG[path] ?? {};
   return [
-    { hreflang: 'en-AE', href: canonical },
+    { hreflang: 'en', href: canonical },
     ...Object.entries(others).map(([hreflang, href]) => ({ hreflang, href })),
     { hreflang: 'x-default', href: canonical },
   ];
