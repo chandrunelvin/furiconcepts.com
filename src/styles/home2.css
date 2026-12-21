@@ -2126,9 +2126,29 @@
 .home2 header:not(.scrolled) nav.main-nav .sub-menu a{ color:var(--ink); }
 .home2 header:not(.scrolled) nav.main-nav .sub-menu a:hover{ color:var(--green); }
 /* brands show as a grid of logo tiles rather than a text list */
-.home2 nav.main-nav .sub-menu:has(.sub-logo){ grid-template-columns:repeat(4,128px);gap:10px;padding:16px; }
+/* 6 columns keep the 24 brands to 4 rows; the height cap lets it scroll on
+   short screens instead of running past the bottom of the window */
+.home2 nav.main-nav .sub-menu:has(.sub-logo){
+  grid-template-columns:repeat(6,112px);gap:10px;padding:16px;
+  max-height:calc(100vh - 140px);overflow-y:auto;overscroll-behavior:contain;
+}
+@media (max-width:1320px){
+  .home2 nav.main-nav .sub-menu:has(.sub-logo){ grid-template-columns:repeat(4,112px); }
+}
+/* the brand panel is wide, so it centres under the whole nav instead of
+   hanging off the Brands link, and can never be wider than the window */
+.home2 nav.main-nav{ position:relative; }
+.home2 nav.main-nav li.has-sub:has(.sub-logo){ position:static; }
+.home2 nav.main-nav .sub-menu:has(.sub-logo){
+  left:50%;max-width:calc(100vw - 32px);
+  transform:translate(-50%,6px);
+}
+.home2 nav.main-nav li.has-sub:hover .sub-menu:has(.sub-logo),
+.home2 nav.main-nav li.has-sub:focus-within .sub-menu:has(.sub-logo){
+  transform:translate(-50%,0);
+}
 .home2 nav.main-nav .sub-menu a.sub-logo{
-  display:flex;align-items:center;justify-content:center;height:68px;padding:10px 12px;
+  display:flex;align-items:center;justify-content:center;height:58px;padding:8px 10px;
   background:#fff;border:1px solid var(--line);
   transition:border-color .15s, box-shadow .15s, transform .15s;
 }
