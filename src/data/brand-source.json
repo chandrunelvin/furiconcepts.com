@@ -4873,6 +4873,130 @@
     },
     "groups": [
       {
+        "title": "Task Chairs",
+        "items": [
+          {
+            "name": "J1 Chair (J1G120L)",
+            "img": "/images/brand-product-images/bestuhl/j1-j1g120l.webp"
+          },
+          {
+            "name": "J2 Chair (J2G120L)",
+            "img": "/images/brand-product-images/bestuhl/j2-j2g120l.webp"
+          },
+          {
+            "name": "J15 Chair (J15G120L)",
+            "img": "/images/brand-product-images/bestuhl/j15-j15g120l.webp"
+          },
+          {
+            "name": "J17 Chair (J17G120L)",
+            "img": "/images/brand-product-images/bestuhl/j17-j17g120l.webp"
+          },
+          {
+            "name": "J18 Chair (J18E110L)",
+            "img": "/images/brand-product-images/bestuhl/j18-j18e110l.webp"
+          },
+          {
+            "name": "J27 Chair (J27E110L)",
+            "img": "/images/brand-product-images/bestuhl/j27-j27e110l.webp"
+          },
+          {
+            "name": "M1 Chair (M1E110L)",
+            "img": "/images/brand-product-images/bestuhl/m1-m1e110l.webp"
+          },
+          {
+            "name": "S10 Chair (S10D100L)",
+            "img": "/images/brand-product-images/bestuhl/s10-s10d100l.webp"
+          },
+          {
+            "name": "S30 Chair (S30G110L)",
+            "img": "/images/brand-product-images/bestuhl/s30-s30g110l.webp"
+          },
+          {
+            "name": "S35 Chair (S35A110L)",
+            "img": "/images/brand-product-images/bestuhl/s35-s35a110l.webp"
+          }
+        ]
+      },
+      {
+        "title": "Multi-use Chairs",
+        "items": [
+          {
+            "name": "E1 Chair (E1A120)",
+            "img": "/images/brand-product-images/bestuhl/e1-e1a120.webp"
+          },
+          {
+            "name": "Honor Chair (B10B170L)",
+            "img": "/images/brand-product-images/bestuhl/honor-b10b170l.webp"
+          },
+          {
+            "name": "Plot 4-Leg Chair",
+            "img": "/images/brand-product-images/bestuhl/plot-4leg.webp"
+          },
+          {
+            "name": "Plot Swivel Chair",
+            "img": "/images/brand-product-images/bestuhl/plot-swivel.webp"
+          },
+          {
+            "name": "U15 Chair (U15F100C)",
+            "img": "/images/brand-product-images/bestuhl/u15-u15f100c.webp"
+          },
+          {
+            "name": "U20 Chair (U20F100G)",
+            "img": "/images/brand-product-images/bestuhl/u20-u20f100g.webp"
+          },
+          {
+            "name": "U40 Chair (U40F100C)",
+            "img": "/images/brand-product-images/bestuhl/u40-u40f100c.webp"
+          },
+          {
+            "name": "U50 Chair (U50F100B)",
+            "img": "/images/brand-product-images/bestuhl/u50-u50f100b.webp"
+          },
+          {
+            "name": "U55 Chair (U55F100B)",
+            "img": "/images/brand-product-images/bestuhl/u55-u55f100b.webp"
+          },
+          {
+            "name": "U80 Chair (U80F400B)",
+            "img": "/images/brand-product-images/bestuhl/u80-u80f400b.webp"
+          },
+          {
+            "name": "U85 Chair (U85F400B)",
+            "img": "/images/brand-product-images/bestuhl/u85-u85f400b.webp"
+          },
+          {
+            "name": "With Chair (W10B400C)",
+            "img": "/images/brand-product-images/bestuhl/with-w10b400c.webp"
+          }
+        ]
+      },
+      {
+        "title": "Lecture Chairs",
+        "items": [
+          {
+            "name": "M-Tablet Lecture Chair (U15F200C)",
+            "img": "/images/brand-product-images/bestuhl/m-tablet-u15f200c.webp"
+          },
+          {
+            "name": "Plot Study Chair",
+            "img": "/images/brand-product-images/bestuhl/plot-study.webp"
+          }
+        ]
+      },
+      {
+        "title": "Lobby Chairs",
+        "items": [
+          {
+            "name": "A-Lane Lobby Chair (L20P012A)",
+            "img": "/images/brand-product-images/bestuhl/a-lane-l20p012a.webp"
+          },
+          {
+            "name": "L10 Lobby Chair (L10L103A)",
+            "img": "/images/brand-product-images/bestuhl/l10-l10l103a.webp"
+          }
+        ]
+      },
+      {
         "title": "P1 Chairs",
         "items": [
           {
