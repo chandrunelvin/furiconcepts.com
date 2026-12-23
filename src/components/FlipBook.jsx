@@ -30,7 +30,7 @@ function blankPage(w, h) {
   return c.toDataURL('image/jpeg', 0.6);
 }
 
-export default function FlipBook({ src, title, onFail }) {
+export default function FlipBook({ src, title, onFail, onPage }) {
   const stage = useRef(null);
   const holder = useRef(null);
   const [page, setPage] = useState(0);
@@ -164,7 +164,7 @@ export default function FlipBook({ src, title, onFail }) {
         // it also writes minWidth onto the element as a CSS minimum; drop that
         // so the book can still shrink if the window does
         mount.style.minWidth = '0px';
-        book.on('flip', (e) => { setPage(e.data); prioritise(e.data); });
+        book.on('flip', (e) => { setPage(e.data); prioritise(e.data); onPage?.(e.data); });
         book.loadFromHTML(pages);
         setLoading(false);
         prioritise(0);

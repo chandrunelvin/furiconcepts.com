@@ -244,9 +244,29 @@ function HelpBand() {
  * whole, scaled to the window. If a PDF can't be drawn as a book, the viewer
  * falls back to the browser's own PDF frame.
  */
+/** The WhatsApp number the site's other "WhatsApp Us" links use. */
+const WHATSAPP_NUMBER = '971503782215';
+
+/** A WhatsApp chat pre-filled with the catalogue and the page being read, so
+    the team knows exactly what the client is asking about. */
+const catalogueWhatsApp = (file, page) =>
+  `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=` +
+  encodeURIComponent(
+    `Hi Furniconcepts, I'm looking at the "${file.title}" catalogue` +
+    (page > 0 ? ` (page ${page + 1})` : '') +
+    ` and would like more details.\n${window.location.origin}${window.location.pathname}`,
+  );
+
+const WhatsAppIcon = () => (
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+    <path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.16-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.06.89.9-2.98-.2-.31a8.2 8.2 0 1 1 6.86 3.73Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.56 11 11 0 0 0 4.2 3.7c1.56.68 2.18.74 2.96.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z" />
+  </svg>
+);
+
 export function PdfViewer({ file, onClose, fit = false, onDownload }) {
   const isImage = /\.(jpe?g|png|webp|gif)$/i.test(file.pdf);
   const [plain, setPlain] = useState(fit);
+  const [page, setPage] = useState(0);
   const toPlain = useCallback(() => setPlain(true), []);
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') onClose(); };
@@ -264,6 +284,10 @@ export function PdfViewer({ file, onClose, fit = false, onDownload }) {
       <div className="pdf-viewer-panel">
         <div className="pdf-viewer-bar">
           <div className="pdf-viewer-title">{file.title}</div>
+          <a href={catalogueWhatsApp(file, page)} target="_blank" rel="noopener noreferrer"
+             className="pdf-viewer-whatsapp" aria-label={`Ask about ${file.title} on WhatsApp`}>
+            <WhatsAppIcon /> <span>WhatsApp</span>
+          </a>
           <a href={file.pdf} download className="btn-primary"
              onClick={onDownload && ((e) => { e.preventDefault(); onDownload(file); })}>
             Download <DownloadIcon size={14} />
@@ -280,7 +304,7 @@ export function PdfViewer({ file, onClose, fit = false, onDownload }) {
             ? <iframe src={fit ? `${file.pdf}#view=Fit` : file.pdf} title={file.title} />
             : (
               <Suspense fallback={<div className="flipbook"><div className="flipbook-loading" role="status">Opening catalogue…</div></div>}>
-                <FlipBook src={file.pdf} title={file.title} onFail={toPlain} />
+                <FlipBook src={file.pdf} title={file.title} onFail={toPlain} onPage={setPage} />
               </Suspense>
             )}
       </div>

@@ -1206,6 +1206,12 @@
 }
 .home2 .pdf-viewer-title{ flex:1;min-width:0;font-size:16px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
 .home2 .pdf-viewer-bar .btn-primary{ padding:10px 18px;font-size:13px; }
+/* asks about the open catalogue on WhatsApp, next to Download */
+.home2 .pdf-viewer-whatsapp{
+  display:inline-flex;align-items:center;gap:8px;flex:none;padding:10px 18px;border-radius:999px;
+  background:#25d366;color:#fff;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s;
+}
+.home2 .pdf-viewer-whatsapp:hover{ background:#1ebe5b; }
 .home2 .pdf-viewer-close{
   width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;
   border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;
@@ -1219,6 +1225,11 @@
   .home2 .pdf-viewer-bar{ padding:10px 10px 10px 16px;gap:10px; }
   .home2 .pdf-viewer-title{ font-size:14px; }
   .home2 .pdf-viewer-bar .btn-primary{ padding:9px 14px; }
+  .home2 .pdf-viewer-whatsapp{ padding:9px 12px; }
+}
+@media(max-width:520px){
+  /* on small phones the WhatsApp button shows its icon only */
+  .home2 .pdf-viewer-whatsapp span{ display:none; }
 }
 /* the short form a visitor fills before a catalogue downloads; it sits above the PDF viewer */
 .home2 .download-gate{ z-index:210; }
