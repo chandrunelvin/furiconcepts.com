@@ -4896,6 +4896,10 @@
             "img": "/images/brand-product-images/bestuhl/j18-j18e110l.webp"
           },
           {
+            "name": "J19 Chair (J19G110L)",
+            "img": "/images/brand-product-images/bestuhl/j19-j19g110l.webp"
+          },
+          {
             "name": "J27 Chair (J27E110L)",
             "img": "/images/brand-product-images/bestuhl/j27-j27e110l.webp"
           },
@@ -4904,8 +4908,20 @@
             "img": "/images/brand-product-images/bestuhl/m1-m1e110l.webp"
           },
           {
+            "name": "Radius Chair (RAD180L)",
+            "img": "/images/brand-product-images/bestuhl/radius-rad180l.webp"
+          },
+          {
             "name": "S10 Chair (S10D100L)",
             "img": "/images/brand-product-images/bestuhl/s10-s10d100l.webp"
+          },
+          {
+            "name": "S29 Chair (S29B110L)",
+            "img": "/images/brand-product-images/bestuhl/s29-s29b110l.webp"
+          },
+          {
+            "name": "S29M Chair (S29M110L)",
+            "img": "/images/brand-product-images/bestuhl/s29m-s29m110l.webp"
           },
           {
             "name": "S30 Chair (S30G110L)",
@@ -4914,6 +4930,10 @@
           {
             "name": "S35 Chair (S35A110L)",
             "img": "/images/brand-product-images/bestuhl/s35-s35a110l.webp"
+          },
+          {
+            "name": "S40 Chair (S40B110L)",
+            "img": "/images/brand-product-images/bestuhl/s40-s40b110l.webp"
           }
         ]
       },
@@ -4923,6 +4943,10 @@
           {
             "name": "E1 Chair (E1A120)",
             "img": "/images/brand-product-images/bestuhl/e1-e1a120.webp"
+          },
+          {
+            "name": "E20 Chair (E20E110)",
+            "img": "/images/brand-product-images/bestuhl/e20-e20e110.webp"
           },
           {
             "name": "Honor Chair (B10B170L)",
@@ -4941,8 +4965,16 @@
             "img": "/images/brand-product-images/bestuhl/u15-u15f100c.webp"
           },
           {
+            "name": "U17 Chair (U17B110C)",
+            "img": "/images/brand-product-images/bestuhl/u17-u17b110c.webp"
+          },
+          {
             "name": "U20 Chair (U20F100G)",
             "img": "/images/brand-product-images/bestuhl/u20-u20f100g.webp"
+          },
+          {
+            "name": "U30 Chair (U30B410C)",
+            "img": "/images/brand-product-images/bestuhl/u30-u30b410c.webp"
           },
           {
             "name": "U40 Chair (U40F100C)",
@@ -4967,6 +4999,82 @@
           {
             "name": "With Chair (W10B400C)",
             "img": "/images/brand-product-images/bestuhl/with-w10b400c.webp"
+          }
+        ]
+      },
+      {
+        "title": "Workstations",
+        "items": [
+          {
+            "name": "Invento Workstation",
+            "img": "/images/brand-product-images/bestuhl/invento.webp"
+          },
+          {
+            "name": "Invento Light Workstation",
+            "img": "/images/brand-product-images/bestuhl/invento-light.webp"
+          },
+          {
+            "name": "T1 Desk",
+            "img": "/images/brand-product-images/bestuhl/t1-desk.webp"
+          },
+          {
+            "name": "Flin Workstation",
+            "img": "/images/brand-product-images/bestuhl/flin.webp"
+          },
+          {
+            "name": "Invento Desk Panel",
+            "img": "/images/brand-product-images/bestuhl/invento-panel.webp"
+          }
+        ]
+      },
+      {
+        "title": "Meeting Tables",
+        "items": [
+          {
+            "name": "Philo Meeting Table",
+            "img": "/images/brand-product-images/bestuhl/philo.webp"
+          },
+          {
+            "name": "Invento Convo Table",
+            "img": "/images/brand-product-images/bestuhl/invento-convo.webp"
+          },
+          {
+            "name": "Vello Table",
+            "img": "/images/brand-product-images/bestuhl/vello.webp"
+          }
+        ]
+      },
+      {
+        "title": "Storage & Lockers",
+        "items": [
+          {
+            "name": "Heywork Cabinet",
+            "img": "/images/brand-product-images/bestuhl/heywork-cabinet.webp"
+          },
+          {
+            "name": "T-Cabinet",
+            "img": "/images/brand-product-images/bestuhl/t-cabinet.webp"
+          },
+          {
+            "name": "Join Locker",
+            "img": "/images/brand-product-images/bestuhl/join.webp"
+          }
+        ]
+      },
+      {
+        "title": "Library & Learning",
+        "items": [
+          {
+            "name": "Libro Library Shelving",
+            "img": "/images/brand-product-images/bestuhl/libro-shelving.webp"
+          },
+          {
+            "name": "Lay Lecture Desk",
+            "img": "/images/brand-product-images/bestuhl/lay.webp"
+          },
+          {
+            "name": "Vent Lounge Booth",
+            "img": "/images/brand-product-images/bestuhl/vent.webp"
           }
         ]
       },
