@@ -28,7 +28,6 @@ export const FC_COLLECTIONS = [
       { title: 'Furniconcepts Sofa Brochure', cover: '/images/profiles/covers/furniconcepts/furniconcepts-sofa-brochure-3-0.webp', pdf: '/pdfs/furniconcepts/furniconcepts-sofa-brochure-3-0.pdf' },
       { title: 'Furniconcepts Office Sofa & Soft Public Seating', cover: '/images/profiles/covers/furniconcepts/office-sofa-public-seating.webp', pdf: '/pdfs/furniconcepts/office-sofa-public-seating.pdf' },
       { title: 'Furniconcepts Folding Sofa Bed Profile', cover: '/images/profiles/covers/furniconcepts/furniconcepts-folding-sofa-catalogue.webp', pdf: '/pdfs/furniconcepts/furniconcepts-folding-sofa-catalogue.pdf' },
-      { title: 'Furniconcepts Cane Modular Sofa', cover: '/images/profiles/covers/furniconcepts/furniconcepts-cane-modular-sofa.webp', pdf: '/pdfs/furniconcepts/furniconcepts-cane-modular-sofa.pdf' },
     ],
   },
   {
