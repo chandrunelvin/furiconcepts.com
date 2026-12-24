@@ -81,6 +81,20 @@ const STATS = [
 const spot = (name) => `/images/spotlight/${name}`;
 const SPOTLIGHT = [
   {
+    source: 'Oneindia Malayalam', tag: 'In The Press', date: 'Nov 2026',
+    href: 'https://malayalam.oneindia.com/partner-content/what-to-consider-when-choosing-furniture-for-hospitals-insights-from-furni-concepts-experience-605341.html',
+    src: spot('oneindia-malayalam.jpg'),
+    title: 'What to Consider When Choosing Furniture for Hospitals: Insights from Furniconcepts’ Experience',
+    text: 'A Malayalam feature on choosing hospital furniture, from exam tables and patient beds to seating for staff and visitors, drawn from Furniconcepts’ healthcare projects.',
+  },
+  {
+    source: 'Oneindia Bengali', tag: 'In The Press', date: 'Nov 2026',
+    href: 'https://bengali.oneindia.com/partner-content/furniconcepts-acoustic-pods-private-space-open-offices-kodesk-bengali-012-310231.html',
+    src: spot('oneindia-bengali.jpg'),
+    title: 'Every Open Office Needs a Quiet Room: The Furniconcepts Experience',
+    text: 'A Bengali feature on how Furniconcepts uses acoustic pods to create quiet, private space inside open-plan offices such as KoDesk.',
+  },
+  {
     source: 'Daksha Telugu', tag: 'In The Press', date: 'Nov 2026',
     href: 'https://dakshatelugu.com/furniconcepts-karporet-diggajalaku-sari-jodi-ga-jad-tu-e-pharni-kansepts',
     src: spot('daksha-telugu.jpg'),
