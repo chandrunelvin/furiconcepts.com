@@ -260,6 +260,9 @@ function generated(path) {
       'How Furniconcepts collects, uses and protects personal information from our website, enquiry forms, newsletter and career applications.',
     );
   }
+  if (path === '/thank-you') {
+    return { title: 'Thank You | Furniconcepts', meta: [{ name: 'description', content: 'Your enquiry has been sent to the Furniconcepts team.' }, { name: 'robots', content: 'noindex, follow' }] };
+  }
   if (path === '/home-old') {
     return { title: 'Furniconcepts', meta: [{ name: 'robots', content: 'noindex, follow' }] };
   }
@@ -272,6 +275,7 @@ export function seoRoutes() {
     ...Object.keys(SEO),
     '/brand-guidelines',
     '/privacy-policy',
+    '/thank-you',
     ...PROJECTS.map((p) => `/projects/${p.slug}`),
     ...CATALOGS.map((c) => `/catalogs/${c.slug}`),
   ];

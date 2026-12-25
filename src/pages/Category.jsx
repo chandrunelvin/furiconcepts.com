@@ -1,14 +1,16 @@
-import { useMemo } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import { Icon } from '../components/BlogParts.jsx';
 import BrandIcon from '../components/BrandIcons.jsx';
 import FaqSection from '../components/FaqSection.jsx';
 import ProductExplorer from '../components/ProductExplorer.jsx';
 import { Arrow, SiteFooter, SiteHeader, brandLogo } from '../components/Home2Chrome.jsx';
 import { getCategoryByPath } from '../data/categories.js';
+import { CONTACT_METHODS, COUNTRIES } from '../data/contact.js';
 import { categoryProducts } from '../data/categoryProducts.js';
 import { getProject } from '../data/projects.js';
+import { HONEYPOT, sendForm } from '../lib/forms.js';
 import { useReveal } from '../lib/reveal.js';
-import { Link, SmartLink } from '../router.jsx';
+import { Link, SmartLink, navigate } from '../router.jsx';
 import '../styles/home2.css';
 
 /** Blocks that fade up as they arrive; siblings in a group cascade. */
@@ -27,7 +29,7 @@ const REVEAL_GROUPS = [
   '.cat-guide-band .vision-body > *',
   '.cat-feature, .cat-pillar, .cat-pillars-head > *',
   '.cat-delivery-apps > *, .cat-steps li',
-  '.cat-buy-copy > *, .cat-buy-card',
+  '.cat-buy-copy > *, .cat-buy-form',
   '.about-cta-copy > *',
   '.newsletter-media, .newsletter-body',
   'footer .footer-brand, footer .footer-col, footer .footer-bottom',
@@ -426,9 +428,9 @@ const linksOf = (para) => (Array.isArray(para) ? para.filter((p) => typeof p ===
 const textOf = (para) => (Array.isArray(para) ? para.filter((p) => typeof p === 'string').join('') : para);
 
 /**
- * "Where to Buy ... in the UAE": the Dubai office's phone and contact link as
- * buttons, the emirates as pills, the India and Singapore pages as links.
- * Any other paragraph in the block is kept as text above the buttons.
+ * "Where to Buy ... in the UAE": the Dubai office's phone as a button, the
+ * emirates as pills, the India and Singapore pages as links, all beside an
+ * enquiry form. Any other paragraph in the block is kept as text above them.
  */
 const whereToBuyOf = (blocks) => {
   const h = blocks.length === 1 && blocks[0].type === 'heading' ? blocks[0] : null;
@@ -440,14 +442,72 @@ const whereToBuyOf = (blocks) => {
   return {
     title: h.title,
     phone: linksOf(office).find((l) => l.href.startsWith('tel:')),
-    contact: linksOf(office).find((l) => !l.href.startsWith('tel:')),
     emirates: places ? places.split(/,\s*|\s+and\s+/).filter(Boolean) : [],
     regions: linksOf(regions),
     notes: h.body.filter((p) => p !== office && p !== regions),
   };
 };
 
-function WhereToBuyBand({ w }) {
+/** The same band for a category whose content has no "Where to Buy" block. */
+const defaultWhereToBuy = (name) => ({
+  title: `Where to Buy ${name} in the UAE`,
+  phone: { label: '+971 4 257 9447', href: 'tel:+97142579447' },
+  emirates: ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Ras Al Khaimah', 'Fujairah', 'Umm Al Quwain'],
+  regions: [],
+  notes: [],
+});
+
+const OFFICE_HOURS = CONTACT_METHODS.find((m) => m.icon === 'phone')?.note;
+
+/** Project enquiry, emailed as a contact form; a sent one opens /thank-you. */
+function EnquiryForm({ name }) {
+  // 'idle' | 'sending' | 'error'
+  const [status, setStatus] = useState('idle');
+
+  const submit = (e) => {
+    e.preventDefault();
+    const fields = Object.fromEntries(new FormData(e.currentTarget));
+    setStatus('sending');
+    sendForm('contact', { ...fields, subject: `${name} enquiry` })
+      .then(() => navigate('/thank-you'))
+      .catch(() => setStatus('error'));
+  };
+
+  return (
+    <div className="cat-buy-form" id="enquiry">
+      <img className="cat-buy-bg" src="/images/about-us/bg-create.webp" alt="" aria-hidden="true" loading="lazy" />
+      <h3>Send Your Project Details</h3>
+      <p className="cat-buy-form-intro">Share a few details and we will reply with options and a quote.</p>
+      <form className="contact-form" onSubmit={submit}>
+        <input {...HONEYPOT} />
+        <div className="field-row">
+          <input type="text" name="name" placeholder="Your Name *" required autoComplete="name" aria-label="Your name" />
+          <input type="email" name="email" placeholder="Email Address *" required autoComplete="email" aria-label="Email address" />
+        </div>
+        <div className="field-row">
+          <select name="country" required defaultValue="" aria-label="Select country">
+            <option value="" disabled>Select Country *</option>
+            {COUNTRIES.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
+          <input type="tel" name="phone" placeholder="Phone Number *" required autoComplete="tel" aria-label="Phone number" />
+        </div>
+        <input type="text" name="company" placeholder="Company Name" autoComplete="organization" aria-label="Company name" />
+        <textarea name="message" rows="5" placeholder="Tell us about your project *" required aria-label="Your project details" />
+        <button type="submit" className="btn-primary" disabled={status === 'sending'}>
+          {status === 'sending' ? 'Sending…' : 'Send Project Details'} <Arrow size={14} />
+        </button>
+        {status === 'error' && (
+          <p className="contact-sent contact-error" role="alert">
+            Sorry, your message could not be sent. Please try again, or email us at{' '}
+            <a href="mailto:letstalk@furniconcepts.com">letstalk@furniconcepts.com</a>.
+          </p>
+        )}
+      </form>
+    </div>
+  );
+}
+
+function WhereToBuyBand({ w, name }) {
   return (
     <section className="section cat-buy">
       <div className="wrap cat-buy-inner">
@@ -456,27 +516,29 @@ function WhereToBuyBand({ w }) {
           <h2>{w.title}</h2>
           <p>Visit or call our Dubai office, or send us your project details and our team will come back to you with options and a quote.</p>
           <Paras items={w.notes} />
-          <div className="cat-buy-actions">
-            <Link to={w.contact?.href ?? '/contact'} className="btn-primary">Send Your Project Details <Arrow size={14} /></Link>
-            {w.phone && <a href={w.phone.href} className="btn-ghost"><PhoneIcon />{w.phone.label}</a>}
+          <a href={w.phone.href} className="cat-buy-call">
+            <span className="cat-buy-call-icon"><PhoneIcon /></span>
+            <span>
+              <span className="cat-buy-call-number">{w.phone.label}</span>
+              <span className="cat-buy-call-note">{OFFICE_HOURS}</span>
+            </span>
+          </a>
+          <div className="cat-buy-area">
+            <div className="cat-buy-label">We supply and install across the UAE</div>
+            <ul className="cat-buy-emirates">
+              {w.emirates.map((e) => <li key={e}><PinIcon />{e}</li>)}
+            </ul>
           </div>
-        </div>
-        <div className="cat-buy-card">
-          <div className="cat-buy-card-label">We supply and install across the UAE</div>
-          <ul className="cat-buy-emirates">
-            {w.emirates.map((e) => <li key={e}><PinIcon />{e}</li>)}
-          </ul>
           {w.regions.length > 0 && (
             <div className="cat-buy-regions">
               <span>In India or Singapore?</span>
-              <div>
-                {w.regions.map((r) => (
-                  <SmartLink href={r.href} className="link-arrow" key={r.href}>{r.label} <Arrow size={14} /></SmartLink>
-                ))}
-              </div>
+              {w.regions.map((r) => (
+                <SmartLink href={r.href} className="link-arrow" key={r.href}>{r.label} <Arrow size={14} /></SmartLink>
+              ))}
             </div>
           )}
         </div>
+        <EnquiryForm name={name} />
       </div>
     </section>
   );
@@ -490,7 +552,7 @@ function Section({ blocks, alt, eyebrow, name, hero }) {
   const guide = guideOf(blocks);
   if (guide) return <GuideBand guide={guide} />;
   const where = whereToBuyOf(blocks);
-  if (where) return <WhereToBuyBand w={where} />;
+  if (where) return <WhereToBuyBand w={where} name={name} />;
   if (blocks.some((b) => b.type === 'cards' && b.style === 'pillars')) return <PillarBand blocks={blocks} />;
   const cols = blocks.length === 1 && blocks[0].type === 'columns' ? blocks[0].columns : null;
   if (cols?.some((c) => c.some((b) => b.type === 'stats'))) return <DeliveryBand columns={cols} image={blocks[0].image ?? hero} />;
@@ -567,6 +629,11 @@ export default function Category({ category: c }) {
   const products = useMemo(() => categoryProducts(c.path, c.name), [c]);
   const opensOnIntro = c.sections[0]?.some((b) => b.type === 'hook');
   const sections = c.sections.filter((sec, i) => !isHidden(sec, i, opensOnIntro));
+  const hasWhereToBuy = sections.some(whereToBuyOf);
+  // pages without a "Where to Buy" block get the same band just above their FAQ
+  const faqAt = sections.findIndex((sec) => sec.some((b) => b.type === 'faq'));
+  const addAt = hasWhereToBuy ? -1 : faqAt < 0 ? sections.length : faqAt;
+  const addedBand = <WhereToBuyBand w={defaultWhereToBuy(c.name)} name={c.name} />;
 
   return (
     <div className="home2 profiles-page category-page">
@@ -591,8 +658,12 @@ export default function Category({ category: c }) {
       {/* the product range opens every page, right after the key numbers */}
       {products && <ProductExplorer products={products} />}
       {sections.map((blocks, i) => (
-        <Section blocks={blocks} alt={i % 2 === 1} eyebrow={c.eyebrow} name={c.name} hero={c.hero} key={i} />
+        <Fragment key={i}>
+          {i === addAt && addedBand}
+          <Section blocks={blocks} alt={i % 2 === 1} eyebrow={c.eyebrow} name={c.name} hero={c.hero} />
+        </Fragment>
       ))}
+      {addAt === sections.length && addedBand}
 
       {/* ---- closing cta ---- hidden on every category page for now (SHOW_CLOSING_CTA) */}
       {SHOW_CLOSING_CTA && (

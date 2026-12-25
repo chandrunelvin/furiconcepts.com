@@ -15,6 +15,7 @@ import Newsletter from './pages/Newsletter.jsx';
 import ProfileLibrary from './pages/ProfileLibrary.jsx';
 import PrivacyPolicy from './pages/PrivacyPolicy.jsx';
 import Projects from './pages/Projects.jsx';
+import ThankYou from './pages/ThankYou.jsx';
 import { getArticleByPath } from './data/blog.js';
 import { getCategoryByPath } from './data/categories.js';
 import { applySeo, loadBlogContent } from './lib/head.js';
@@ -70,6 +71,7 @@ export default function App() {
   // the old certificates page is now a section of About
   if (path === '/certificates.php') return <About section="certificates" />;
   if (path === '/contact') return <Contact />;
+  if (path === '/thank-you') return <ThankYou />;
   if (path === '/privacy-policy') return <PrivacyPolicy />;
   if (path === '/brand-guidelines') return <BrandGuidelines />;
   if (path === '/categories') return <Categories />;

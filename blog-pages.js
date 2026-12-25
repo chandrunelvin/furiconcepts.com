@@ -196,7 +196,7 @@ export default function blogPages() {
         const seo = seoLib.staticSeo(route);
         if (!seo) continue;
         write(route, page(shell, seo, summary(seo)));
-        if (route === '/home-old') continue;
+        if (route === '/home-old' || route === '/thank-you') continue; // noindex pages
         sitemap.push(route);
         const group = route.startsWith('/projects/') ? 'projects' : route.startsWith('/catalogs/') ? 'catalogs' : 'main';
         llms[group].push([route, seo.title, seo.meta?.find((m) => m.name === 'description')?.content]);
