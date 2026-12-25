@@ -3523,6 +3523,38 @@
   .home2 .cat-delivery-steps{ padding:26px 20px; }
 }
 
+/* ---- where to buy: office contact beside the emirates served ---- */
+.home2 .cat-buy{ background:#fff;border-block:1px solid var(--line); }
+.home2 .cat-buy-inner{ display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:center; }
+.home2 .cat-buy-copy h2{ font-size:clamp(25px,2.8vw,35px);font-weight:600;letter-spacing:-.5px;line-height:1.15;max-width:22ch; }
+.home2 .cat-buy-copy p{ margin-top:16px;font-size:15px;color:var(--ink-soft);line-height:1.7;max-width:52ch; }
+.home2 .cat-buy-copy p a{ color:var(--green);font-weight:600; }
+.home2 .cat-buy-actions{ display:flex;flex-wrap:wrap;gap:12px;margin-top:30px; }
+.home2 .cat-buy-actions .btn-ghost{ padding:14px 24px; }
+.home2 .cat-buy-card{ background:var(--green-darker);color:#fff;padding:40px; }
+.home2 .cat-buy-card-label{ font-size:13px;letter-spacing:2px;color:#7fd3ac;font-weight:600;text-transform:uppercase;margin-bottom:22px; }
+.home2 .cat-buy-emirates{ display:flex;flex-wrap:wrap;gap:10px; }
+.home2 .cat-buy-emirates li{
+  display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:32px;font-size:14px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);
+}
+.home2 .cat-buy-emirates svg{ color:#7fd3ac; }
+.home2 .cat-buy-regions{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;
+  margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);
+  font-size:14.5px;color:rgba(255,255,255,.76);
+}
+.home2 .cat-buy-regions > div{ display:flex;gap:22px; }
+.home2 .cat-buy-regions .link-arrow{ color:#fff; }
+.home2 .cat-buy-regions .link-arrow:hover{ color:#7fd3ac; }
+@media(max-width:1000px){
+  .home2 .cat-buy-inner{ grid-template-columns:minmax(0,1fr);gap:40px; }
+}
+@media(max-width:560px){
+  .home2 .cat-buy-card{ padding:28px 22px; }
+  .home2 .cat-buy-actions > *{ flex:1 1 100%;justify-content:center; }
+}
+
 /* ---- link tiles ---- */
 .home2 .cat-tiles{ display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px; }
 .home2 .cat-tile{

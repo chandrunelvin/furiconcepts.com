@@ -27,6 +27,7 @@ const REVEAL_GROUPS = [
   '.cat-guide-band .vision-body > *',
   '.cat-feature, .cat-pillar, .cat-pillars-head > *',
   '.cat-delivery-apps > *, .cat-steps li',
+  '.cat-buy-copy > *, .cat-buy-card',
   '.about-cta-copy > *',
   '.newsletter-media, .newsletter-body',
   'footer .footer-brand, footer .footer-col, footer .footer-bottom',
@@ -410,6 +411,77 @@ function ProjectBand({ blocks, hero }) {
   );
 }
 
+const PhoneIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M5 4h3.5l1.8 4.6-2.4 1.5a11.5 11.5 0 006 6l1.5-2.4L20 15.5V19a1.5 1.5 0 01-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 015 4z" />
+  </svg>
+);
+const PinIcon = () => (
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" />
+  </svg>
+);
+
+const linksOf = (para) => (Array.isArray(para) ? para.filter((p) => typeof p === 'object') : []);
+const textOf = (para) => (Array.isArray(para) ? para.filter((p) => typeof p === 'string').join('') : para);
+
+/**
+ * "Where to Buy ... in the UAE": the Dubai office's phone and contact link as
+ * buttons, the emirates as pills, the India and Singapore pages as links.
+ * Any other paragraph in the block is kept as text above the buttons.
+ */
+const whereToBuyOf = (blocks) => {
+  const h = blocks.length === 1 && blocks[0].type === 'heading' ? blocks[0] : null;
+  if (!h || !/^Where to Buy/i.test(h.title) || !h.body) return null;
+  const office = h.body.find((p) => linksOf(p).some((l) => l.href.startsWith('tel:')));
+  const regions = h.body.find((p) => /^In India or Singapore/.test(textOf(p)));
+  if (!office) return null;
+  const places = textOf(office).match(/install in ([^.]+)\./)?.[1];
+  return {
+    title: h.title,
+    phone: linksOf(office).find((l) => l.href.startsWith('tel:')),
+    contact: linksOf(office).find((l) => !l.href.startsWith('tel:')),
+    emirates: places ? places.split(/,\s*|\s+and\s+/).filter(Boolean) : [],
+    regions: linksOf(regions),
+    notes: h.body.filter((p) => p !== office && p !== regions),
+  };
+};
+
+function WhereToBuyBand({ w }) {
+  return (
+    <section className="section cat-buy">
+      <div className="wrap cat-buy-inner">
+        <div className="cat-buy-copy">
+          <div className="eyebrow">Our Dubai Office</div>
+          <h2>{w.title}</h2>
+          <p>Visit or call our Dubai office, or send us your project details and our team will come back to you with options and a quote.</p>
+          <Paras items={w.notes} />
+          <div className="cat-buy-actions">
+            <Link to={w.contact?.href ?? '/contact'} className="btn-primary">Send Your Project Details <Arrow size={14} /></Link>
+            {w.phone && <a href={w.phone.href} className="btn-ghost"><PhoneIcon />{w.phone.label}</a>}
+          </div>
+        </div>
+        <div className="cat-buy-card">
+          <div className="cat-buy-card-label">We supply and install across the UAE</div>
+          <ul className="cat-buy-emirates">
+            {w.emirates.map((e) => <li key={e}><PinIcon />{e}</li>)}
+          </ul>
+          {w.regions.length > 0 && (
+            <div className="cat-buy-regions">
+              <span>In India or Singapore?</span>
+              <div>
+                {w.regions.map((r) => (
+                  <SmartLink href={r.href} className="link-arrow" key={r.href}>{r.label} <Arrow size={14} /></SmartLink>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /** Picks a layout from what a section holds; most just stack their blocks. */
 function Section({ blocks, alt, eyebrow, name, hero }) {
   const types = blocks.map((b) => b.type);
@@ -417,6 +489,8 @@ function Section({ blocks, alt, eyebrow, name, hero }) {
 
   const guide = guideOf(blocks);
   if (guide) return <GuideBand guide={guide} />;
+  const where = whereToBuyOf(blocks);
+  if (where) return <WhereToBuyBand w={where} />;
   if (blocks.some((b) => b.type === 'cards' && b.style === 'pillars')) return <PillarBand blocks={blocks} />;
   const cols = blocks.length === 1 && blocks[0].type === 'columns' ? blocks[0].columns : null;
   if (cols?.some((c) => c.some((b) => b.type === 'stats'))) return <DeliveryBand columns={cols} image={blocks[0].image ?? hero} />;
