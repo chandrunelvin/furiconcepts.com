@@ -28,6 +28,7 @@ export const CLIENTS = [
   { src: logo('koj-interiors-logo.jpg'), name: "KOJ Interiors" },
   { src: logo('lafarge-cement-logo.png'), name: "Lafarge" },
   { src: logo('marriott.png'), name: "Marriott" },
+  { src: logo('ihg-hotels-resorts.png'), name: "IHG Hotels & Resorts" },
   { src: logo('holiday-inn.png'), name: "Holiday Inn" },
   { src: logo('oasis-enterprises-logo.jpg'), name: "Oasis Enterprises" },
   { src: logo('sheraton-full-lockup-1.png'), name: "Sheraton" },
