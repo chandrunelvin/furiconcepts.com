@@ -324,7 +324,54 @@
     "content": "Beam seating, lounge seating and recliners for airports, metro stations and waiting areas in Dubai, Abu Dhabi and across the UAE."
    }
   ],
-  "jsonld": []
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What types of airport seating do you supply?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Beam seating, lounge seating and recliners."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where in an airport is seating used?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "In departure lounges, boarding gates, baggage halls, transit areas and VIP lounges."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is airport seating made from?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mostly metal frames with hard-wearing seats that are easy to clean. The exact materials depend on the model."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can airport seating be customised?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. We plan the seat type, number of seats and layout around your terminal."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you have airport seating in stock in Dubai?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes, we have Leadcom seating that ships from Dubai stock. Contact us to check the model and quantity you need."
+      }
+     }
+    ]
+   }
+  ]
  },
  "/auditorium-seating.php": {
   "live": "/auditorium-seating.php",

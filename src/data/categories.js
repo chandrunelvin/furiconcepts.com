@@ -407,6 +407,125 @@ export const CATEGORY_PAGES = [
             ]
           ]
         }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Seating for Every Part of the Terminal",
+          "body": [
+            "Each area of a terminal is used differently, so each one needs its own kind of seat."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Departures and Gates",
+              "body": [
+                "Beam seating in neat rows that takes constant use and keeps walkways clear."
+              ],
+              "icon": "people"
+            },
+            {
+              "title": "Airport Lounges",
+              "body": [
+                "Lounge chairs, modular sofas and recliners for VIP and business class areas."
+              ],
+              "icon": "sofa"
+            },
+            {
+              "title": "Arrivals and Transit",
+              "body": [
+                "Simple, strong seating for baggage halls and shorter waits."
+              ],
+              "icon": "clock"
+            },
+            {
+              "title": "Other Terminals",
+              "body": [
+                "The same seating works in metro, train, bus and ferry terminals."
+              ],
+              "icon": "globe"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "heading",
+                "title": "How to Choose Airport Seating"
+              },
+              {
+                "type": "panel",
+                "blocks": [
+                  {
+                    "type": "checklist",
+                    "items": [
+                      "Busy terminal? Choose metal frames and hard-wearing seats.",
+                      "Long waits? Look for shaped seats with good back support.",
+                      "Layout likely to change? Modular rows can be rearranged.",
+                      "Cleaning day and night? Pick smooth surfaces that wipe down fast.",
+                      "Premium lounge? Add recliners and soft seating."
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "title": "Built For Busy Waiting Areas"
+              },
+              {
+                "type": "tags",
+                "items": [
+                  "Airport terminals",
+                  "VIP and business class lounges",
+                  "Metro and train stations",
+                  "Bus stations",
+                  "Ferry terminals",
+                  "Hospitals and public waiting areas"
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "FAQ"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What types of airport seating do you supply?",
+              "a": "Beam seating, lounge seating and recliners."
+            },
+            {
+              "q": "Where in an airport is seating used?",
+              "a": "In departure lounges, boarding gates, baggage halls, transit areas and VIP lounges."
+            },
+            {
+              "q": "What is airport seating made from?",
+              "a": "Mostly metal frames with hard-wearing seats that are easy to clean. The exact materials depend on the model."
+            },
+            {
+              "q": "Can airport seating be customised?",
+              "a": "Yes. We plan the seat type, number of seats and layout around your terminal."
+            },
+            {
+              "q": "Do you have airport seating in stock in Dubai?",
+              "a": "Yes, we have Leadcom seating that ships from Dubai stock. Contact us to check the model and quantity you need."
+            }
+          ]
+        }
       ]
     ]
   },
@@ -939,6 +1058,49 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Furniture for Every Hospital Area",
+          "body": [
+            "Beds are only the start. We help you furnish the rooms around them too."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Patient Rooms",
+              "body": [
+                "Hospital beds, bedside cabinets, overbed tables and patient chairs that are easy to clean."
+              ],
+              "icon": "person"
+            },
+            {
+              "title": "Consultation Rooms",
+              "body": [
+                "Examination tables, doctors' desks, chairs and storage that keep appointments moving."
+              ],
+              "icon": "posture"
+            },
+            {
+              "title": "Waiting Areas",
+              "body": [
+                "Comfortable, hard-wearing seats for patients and visitors."
+              ],
+              "icon": "chair"
+            },
+            {
+              "title": "Nurse Stations and Storage",
+              "body": [
+                "Nurse stations, carts and supply cabinets that keep everything within reach."
+              ],
+              "icon": "box"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: HealthHub",
           "body": [
             "Healthcare furniture supplied and installed by Furniconcepts."
@@ -959,6 +1121,51 @@ export const CATEGORY_PAGES = [
               "label": "View the project",
               "href": "/projects/healthhub"
             }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "heading",
+                "title": "How to Choose Hospital Furniture"
+              },
+              {
+                "type": "panel",
+                "blocks": [
+                  {
+                    "type": "checklist",
+                    "items": [
+                      "Cleaned many times a day? Choose smooth surfaces that wipe down easily.",
+                      "Staff on long shifts? Look for ergonomic nurse stations and chairs.",
+                      "In use day and night? Pick strong frames made for constant use.",
+                      "Patients staying longer? Adjustable beds help them rest.",
+                      "Planning a new ward? Start with how patients move through it."
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "title": "Built For Healthcare Spaces"
+              },
+              {
+                "type": "tags",
+                "items": [
+                  "Hospitals",
+                  "Clinics",
+                  "Diagnostic centres",
+                  "Medical laboratories",
+                  "Rehabilitation centres",
+                  "Specialist care centres"
+                ]
+              }
+            ]
           ]
         }
       ],
@@ -1142,6 +1349,94 @@ export const CATEGORY_PAGES = [
               "label": "Worklyffe",
               "href": "/brands/worklyffe"
             }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Everything Your Lounge Needs",
+          "body": [
+            "A good lounge is more than one sofa. Bring the whole space together with pieces that match."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Lounge Chairs",
+              "body": [
+                "Comfortable chairs for reception rooms, quiet corners and executive lounges."
+              ],
+              "icon": "chair"
+            },
+            {
+              "title": "Lounge Sofas",
+              "body": [
+                "Reception, corner and modular sofas for lobbies and shared spaces."
+              ],
+              "icon": "sofa"
+            },
+            {
+              "title": "Waiting Area Seating",
+              "body": [
+                "Welcoming seats for guests, made for busy public areas."
+              ],
+              "icon": "people"
+            },
+            {
+              "title": "Coffee and Side Tables",
+              "body": [
+                "Tables that finish the setting and give guests a place for a cup or a laptop."
+              ],
+              "icon": "grid"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "heading",
+                "title": "How to Choose Lounge Seating"
+              },
+              {
+                "type": "panel",
+                "blocks": [
+                  {
+                    "type": "checklist",
+                    "items": [
+                      "Guests staying a while? Look for good back support and soft cushions.",
+                      "Busy lobby? Choose strong frames and tough fabric.",
+                      "Space changes often? Modular pieces are easy to move around.",
+                      "Awkward corner? A corner or curved sofa makes use of it.",
+                      "Want it to feel like your brand? Match the fabric and colours to your interior."
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "title": "Built For Welcoming Spaces"
+              },
+              {
+                "type": "tags",
+                "items": [
+                  "Hotel lobbies",
+                  "Office receptions",
+                  "Airport lounges",
+                  "Clinics and medical centres",
+                  "Coworking spaces",
+                  "Cafés and restaurants"
+                ]
+              }
+            ]
           ]
         }
       ],
@@ -2352,6 +2647,49 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Furniture for Every Part of the Office",
+          "body": [
+            "From the front door to the last filing cabinet, we can furnish the whole workplace."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Reception",
+              "body": [
+                "Reception desks, visitor chairs and lounge seating that give guests a good first impression."
+              ],
+              "icon": "sofa"
+            },
+            {
+              "title": "Open Work Areas",
+              "body": [
+                "Modular workstations and shared bench desks that fit your floor plan."
+              ],
+              "icon": "people"
+            },
+            {
+              "title": "Offices and Meeting Rooms",
+              "body": [
+                "Executive desks and chairs, meeting tables and comfortable meeting seats."
+              ],
+              "icon": "crown"
+            },
+            {
+              "title": "Filing and Storage",
+              "body": [
+                "Filing cabinets, cupboards, mobile pedestals and lockers that keep the office tidy."
+              ],
+              "icon": "box"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: Open Text",
           "body": [
             "Office furniture supplied and installed by Furniconcepts."
@@ -2372,6 +2710,51 @@ export const CATEGORY_PAGES = [
               "label": "View the project",
               "href": "/projects/open-text"
             }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "heading",
+                "title": "How to Choose Office Furniture"
+              },
+              {
+                "type": "panel",
+                "blocks": [
+                  {
+                    "type": "checklist",
+                    "items": [
+                      "Long hours at a desk? Choose adjustable lumbar support.",
+                      "Prefer a cooler seat? Mesh backs let air through.",
+                      "Team still growing? Modular workstations are easy to add to.",
+                      "Want people to move more? Height-adjustable desks let them sit or stand.",
+                      "Short on floor space? Bench desks and mobile pedestals use less of it."
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "title": "Built For Every Workplace"
+              },
+              {
+                "type": "tags",
+                "items": [
+                  "Corporate offices",
+                  "Coworking spaces",
+                  "Government offices",
+                  "Schools and universities",
+                  "Training centres",
+                  "Commercial buildings"
+                ]
+              }
+            ]
           ]
         }
       ],
@@ -2710,6 +3093,94 @@ export const CATEGORY_PAGES = [
               "label": "Leadcom",
               "href": "/brands/leadcom"
             }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What Good Stadium Seating Needs",
+          "body": [
+            "Thousands of people use these seats in a single event. These four things keep them comfortable and safe."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Clear Views",
+              "body": [
+                "We plan the rows so everyone can see the pitch, court or stage, and crowds can move in and out easily."
+              ],
+              "icon": "audience"
+            },
+            {
+              "title": "Strong Build",
+              "body": [
+                "Tough seats on metal frames, made for big crowds and constant use."
+              ],
+              "icon": "gear"
+            },
+            {
+              "title": "Easy to Clean",
+              "body": [
+                "Smooth surfaces that clean quickly between one event and the next."
+              ],
+              "icon": "sparkle"
+            },
+            {
+              "title": "Your Team Colours",
+              "body": [
+                "Choose seat colours or branding to match your team or venue."
+              ],
+              "icon": "gem"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "heading",
+                "title": "How to Choose Stadium Seating"
+              },
+              {
+                "type": "panel",
+                "blocks": [
+                  {
+                    "type": "checklist",
+                    "items": [
+                      "Permanent stand? Fixed seats give every fan their own place.",
+                      "Narrow rows? Folding seats leave more room to pass.",
+                      "Need the most capacity? Bench seating fits more people in each row.",
+                      "Floor used for other events? Retractable stands fold away.",
+                      "Planning a premium area? VIP seats add comfort and legroom."
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "title": "Built For Sports and Event Venues"
+              },
+              {
+                "type": "tags",
+                "items": [
+                  "Football and cricket grounds",
+                  "Basketball courts and sports halls",
+                  "Indoor arenas",
+                  "Concert halls",
+                  "Schools and training grounds",
+                  "Multipurpose event venues"
+                ]
+              }
+            ]
           ]
         }
       ],
