@@ -3,9 +3,11 @@
  * in the same order. Images are local copies in /public/images/projects/<slug>;
  * `media[0]` is the banner the projects slider shows; videos carry a poster frame.
  */
+import { REDIRECTS } from './redirects.js';
+
 const img = (slug, name) => `/images/projects/${slug}/${name}.webp`;
 
-export const PROJECTS = [
+const ALL_PROJECTS = [
   {
     slug: 'cushman',
     title: 'X works Interiors',
@@ -1101,6 +1103,10 @@ const LOGOS = {
   // redrawn from the KoDesk reception wall sign; kodesk.in's own logo files are broken
   kodesk: project('kodesk.png'),
 };
+/** Projects whose URL now 301s elsewhere (data/redirects.js) are left out of the slider, search and sitemap. */
+const MOVED = new Set(REDIRECTS.map(([from]) => from));
+export const PROJECTS = ALL_PROJECTS.filter((p) => !MOVED.has(`/projects/${p.slug}`));
+
 PROJECTS.forEach((p) => { if (LOGOS[p.slug]) p.logo = LOGOS[p.slug]; });
 
 export const getProject = (slug) => PROJECTS.find((p) => p.slug === slug);

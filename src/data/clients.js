@@ -20,6 +20,7 @@ export const CLIENTS = [
   { src: logo('moonkids-lemeridien-logo-1.jpg'), name: "Le M\u00e9ridien" },
   { src: logo('staybridge-suites-logo-svg.png'), name: "Staybridge Suites" },
   { src: logo('university-of-sharjah-logo.png'), name: "University of Sharjah" },
+  { src: logo('university-of-kalba.webp'), name: "University of Kalba" },
   { src: logo('al-nabooda-automobiles-llc-logo.jpg'), name: "Al Nabooda Automobiles" },
   { src: logo('arabian-automobiles-logo-en-3072x1728.jpg'), name: "Arabian Automobiles" },
   { src: logo('dubai-courts.png'), name: "Dubai Courts" },

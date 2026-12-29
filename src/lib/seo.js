@@ -74,7 +74,7 @@ function newUrl(url, image) {
   if (IMAGE_FILE.test(path)) return absolute(image);
   const trimmed = path.length > 1 ? path.replace(/\/+$/, '') : path;
   const target = OLD_TO_NEW.get(path) ?? OLD_TO_NEW.get(trimmed) ?? OLD_TO_NEW.get(`${trimmed}.php`) ?? trimmed;
-  return SITE + encodeURI(target);
+  return absolute(target); // some old pages now live on the India or Singapore site
 }
 
 /** Rewrites every old-site URL inside copied JSON-LD. */
@@ -235,6 +235,15 @@ const describe = (title, description, extra = []) => ({
   meta: [{ name: 'description', content: description }, { name: 'robots', content: 'index, follow' }, ...extra],
 });
 
+/** Second addresses the app also answers; their tags name the main address as canonical. */
+export const ALIASES = { '/blog': '/blogs.php', '/careers': '/career.php', '/newsletter': '/newsletter.php' };
+
+/** Any address that is not a page. */
+export const NOT_FOUND_SEO = {
+  title: 'Page Not Found | Furniconcepts',
+  meta: [{ name: 'description', content: 'This page does not exist or has moved.' }, { name: 'robots', content: 'noindex, follow' }],
+};
+
 /** Tags for pages the old site had no page for, written from their content. */
 function generated(path) {
   const project = PROJECTS.find((p) => p.slug === slugAfter(path, '/projects/'));
@@ -247,6 +256,12 @@ function generated(path) {
   const catalog = CATALOGS.find((c) => c.slug === slugAfter(path, '/catalogs/'));
   if (catalog) {
     return describe(`${catalog.brand} Catalogue – ${catalog.title} | Furniconcepts`, catalog.intro);
+  }
+  if (path === '/categories') {
+    return describe(
+      'Furniture Categories | Furniconcepts',
+      'Browse Furniconcepts furniture by category: office, hospital, school, hotel, airport, auditorium, stadium, lounge and outdoor furniture.',
+    );
   }
   if (path === '/brand-guidelines') {
     return describe(
@@ -273,9 +288,11 @@ function generated(path) {
 export function seoRoutes() {
   return [
     ...Object.keys(SEO),
+    '/categories',
     '/brand-guidelines',
     '/privacy-policy',
     '/thank-you',
+    '/home-old',
     ...PROJECTS.map((p) => `/projects/${p.slug}`),
     ...CATALOGS.map((c) => `/catalogs/${c.slug}`),
   ];
@@ -290,8 +307,9 @@ export function staticSeo(path) {
 }
 
 /** Any page's finished tags; blog pages load theirs from public/blog-content. */
-export async function seoFor(path, loadBlogContent) {
-  if (path === '/blogs.php' || path === '/blog') {
+export async function seoFor(requested, loadBlogContent) {
+  const path = ALIASES[requested] ?? requested;
+  if (path === '/blogs.php') {
     const { seo } = await loadBlogContent('_index');
     return finalizeSeo(seo, '/blogs.php');
   }
@@ -300,6 +318,6 @@ export async function seoFor(path, loadBlogContent) {
     const { seo } = await loadBlogContent(article.slug);
     return finalizeSeo(seo, article.path);
   }
-  return staticSeo(path);
+  return staticSeo(path) ?? NOT_FOUND_SEO;
 }
 

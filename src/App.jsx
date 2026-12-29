@@ -12,12 +12,14 @@ import Contact from './pages/Contact.jsx';
 import Home from './pages/Home.jsx';
 import Home2 from './pages/Home2.jsx';
 import Newsletter from './pages/Newsletter.jsx';
+import NotFound from './pages/NotFound.jsx';
 import ProfileLibrary from './pages/ProfileLibrary.jsx';
 import PrivacyPolicy from './pages/PrivacyPolicy.jsx';
 import Projects from './pages/Projects.jsx';
 import ThankYou from './pages/ThankYou.jsx';
 import { getArticleByPath } from './data/blog.js';
 import { getCategoryByPath } from './data/categories.js';
+import { REDIRECTS } from './data/redirects.js';
 import { applySeo, loadBlogContent } from './lib/head.js';
 import { usePath } from './router.jsx';
 
@@ -37,6 +39,7 @@ function trackPageView(path) {
 /** Each page's title, description, canonical and social tags (lib/seo.js, loaded on demand). */
 function useRouteSeo(path) {
   useEffect(() => {
+    if (/^https?:/.test(path)) return undefined; // leaving for another site
     let live = true;
     import('./lib/seo.js')
       .then((m) => m.seoFor(path, loadBlogContent))
@@ -47,25 +50,29 @@ function useRouteSeo(path) {
   }, [path]);
 }
 
-/** Old addresses that now live on another page; visitors are sent to the new one. */
+/**
+ * Old addresses that now live on another page; visitors are sent to the new
+ * one. The server 301s these too, but clicks inside the app never reach it.
+ */
 const MOVED = {
-  // the Dubai, India and Singapore umbrella pages were merged into one page
-  '/outdoor-indoor-umbrella-supplier-dubai.php': '/outdoor-indoor-umbrella-supplier.php',
-  '/outdoor-indoor-umbrella-supplier-india.php': '/outdoor-indoor-umbrella-supplier.php',
-  '/outdoor-indoor-umbrella-supplier-singapore.php': '/outdoor-indoor-umbrella-supplier.php',
+  ...Object.fromEntries(REDIRECTS),
   // Acoustic Pods is hidden for now; its visitors go to Acoustic Solutions
   '/acoustic-pods.php': '/acoustic-solutions.php',
-  // the brand guidelines moved from /brand to /brand-guidelines
-  '/brand': '/brand-guidelines',
 };
 
 export default function App() {
   const requested = usePath();
   const path = MOVED[requested] ?? requested;
   useEffect(() => {
-    if (MOVED[requested]) window.history.replaceState({}, '', MOVED[requested]);
+    const to = MOVED[requested];
+    if (!to) return;
+    // the India and Singapore pages live on their own sites
+    if (/^https?:/.test(to)) window.location.replace(to);
+    else window.history.replaceState({}, '', to + window.location.search + window.location.hash);
   }, [requested]);
   useRouteSeo(path);
+  if (/^https?:/.test(path)) return null;
+  if (path === '/') return <Home2 />;
   if (path === '/home-old') return <Home />;
   if (path === '/about') return <About />;
   // the old certificates page is now a section of About
@@ -93,5 +100,5 @@ export default function App() {
   }
   if (path.startsWith('/brands/')) return <Brand key={path} slug={path.slice('/brands/'.length)} />;
   if (path.startsWith('/catalogs/')) return <Catalog key={path} slug={path.slice('/catalogs/'.length)} />;
-  return <Home2 />;
+  return <NotFound />;
 }

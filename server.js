@@ -2,8 +2,8 @@
  * The website's Node server, for Hostinger / cPanel "Node.js app" hosting.
  *
  * - Serves the built site from dist/ (run `npm run build` first), keeping the
- *   old .php URLs as HTML pages, the 301 redirects in dist/_redirects, and the
- *   app shell for every other path.
+ *   old .php URLs as HTML pages and the 301 redirects and 410s in
+ *   dist/_redirects. Any address that is not a page gets a real 404.
  * - POST /api/forms receives every website form and emails it with Nodemailer
  *   over the SMTP account set in .env, to everyone listed in MAIL_TO.
  *
@@ -121,12 +121,45 @@ const app = express();
 app.set('trust proxy', true);
 app.disable('x-powered-by');
 
-// furniconcepts.com → https://www.furniconcepts.com, same path and query.
-// Only the exact bare hostname is redirected, so www can never loop.
 const BARE_HOST = 'furniconcepts.com';
 const CANONICAL = 'https://www.furniconcepts.com';
+const isBare = (req) => (req.hostname || '').toLowerCase() === BARE_HOST;
+
+/** The 301s and 410s the build writes to dist/_redirects (Netlify format: from to code). */
+const REDIRECTS = new Map();
+const GONE = new Set();
+try {
+  for (const line of fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').split('\n')) {
+    const [from, to, code] = line.trim().split(/\s+/);
+    if (!from || from.startsWith('#')) continue;
+    if (code === '301') REDIRECTS.set(from, to);
+    if (code === '410') GONE.add(from);
+  }
+} catch { /* no build yet */ }
+
+// Old Cavaletti product addresses: the product name is dropped with the query
+const CAVALETTI_PRODUCT = /^(Start|StartPlus|stretch|Float|Flip)$/i;
+
+// Old addresses go straight to their new page in one 301, from the bare domain
+// too, keeping any query (ad and campaign tags).
 app.use((req, res, next) => {
-  if ((req.hostname || '').toLowerCase() === BARE_HOST) {
+  if (GONE.has(req.path)) return res.status(410).type('text').send('This page is gone.');
+  if (req.path === '/product-details.php' && [req.query.product].flat().some((p) => CAVALETTI_PRODUCT.test(p))) {
+    return res.redirect(301, `${isBare(req) ? CANONICAL : ''}/brands/cavaletti`);
+  }
+  let plain = req.path;
+  try { plain = decodeURI(req.path); } catch { /* malformed address: 404 below */ }
+  const to = [req.path, plain, plain.replace(/\/+$/, '')].map((p) => REDIRECTS.get(p)).find(Boolean);
+  if (!to) return next();
+  const at = req.originalUrl.indexOf('?');
+  const query = at < 0 ? '' : req.originalUrl.slice(at);
+  res.redirect(301, (to.startsWith('/') && isBare(req) ? CANONICAL : '') + to + query);
+});
+
+// furniconcepts.com → https://www.furniconcepts.com, same path and query.
+// Only the exact bare hostname is redirected, so www can never loop.
+app.use((req, res, next) => {
+  if (isBare(req)) {
     return res.redirect(301, CANONICAL + req.originalUrl);
   }
   next();
@@ -160,30 +193,18 @@ app.use('/api', (req, res) => res.status(404).json({ ok: false, error: 'Not foun
 
 /* ---------- the website ---------- */
 
-/** The 301s the build writes to dist/_redirects (Netlify format: from to 301). */
-const REDIRECTS = new Map();
-try {
-  for (const line of fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').split('\n')) {
-    const [from, to, code] = line.trim().split(/\s+/);
-    if (from && !from.startsWith('#') && code === '301') REDIRECTS.set(from, to);
-  }
-} catch { /* no build yet */ }
-
-app.use((req, res, next) => {
-  const to = REDIRECTS.get(req.path) ?? REDIRECTS.get(decodeURI(req.path));
-  if (to) return res.redirect(301, to);
-  next();
-});
-
 // /projects has both dist/projects.html and a dist/projects/ folder: serve the
 // page itself instead of 301-ing to /projects/ (which the sitemap doesn't list)
 app.use((req, res, next) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return next();
   let rel;
   try { rel = decodeURIComponent(req.path).replace(/\/+$/, ''); } catch { return next(); }
-  if (!rel || rel.includes('..') || path.extname(rel)) return next();
-  const file = path.join(DIST, `${rel}.html`);
-  if (file.startsWith(DIST + path.sep) && fs.existsSync(file)) return res.sendFile(file);
+  if (!rel || rel.includes('..')) return next();
+  // .php pages are files of that name; they come here only with a slash on the end
+  const php = rel.endsWith('.php') && req.path.endsWith('/');
+  if (path.extname(rel) && !php) return next();
+  const file = path.join(DIST, php ? rel : `${rel}.html`);
+  if (file.startsWith(DIST + path.sep) && fs.existsSync(file)) return res.type('html').sendFile(file);
   next();
 });
 
@@ -196,8 +217,8 @@ app.use(express.static(DIST, {
   },
 }));
 
-// every other path is a page of the app
-app.get('*', (req, res) => res.sendFile(path.join(DIST, 'index.html')));
+// every page has its own file in dist/, so anything else does not exist
+app.get('*', (req, res) => res.status(404).sendFile(path.join(DIST, '404.html')));
 
 // a numeric port listens on every network interface so the host's proxy can reach it;
 // some panels pass a socket path in PORT instead, which is used as given

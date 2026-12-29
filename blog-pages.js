@@ -16,6 +16,7 @@ import path from 'node:path';
  *     for crawlers. Browsers show the loading logo until the app mounts. A _headers entry makes the host serve .php as HTML.
  *   - old URLs that moved (/about.php, /cavaletti.php, …) get 301 redirects
  *     ahead of the app's catch-all rule in _redirects.
+ *   - addresses that are not pages get 404.html (server.js sends it with a 404).
  *   - sitemap.xml lists every page on the www address; robots.txt points to it
  *     and names the search and AI crawlers it welcomes; llms.txt sums up the
  *     site and its pages for AI search engines.
@@ -153,10 +154,10 @@ export default function blogPages() {
       // through a bare Vite server rather than plain Node
       const { createServer } = await import('vite');
       const server = await createServer({ root, configFile: false, logLevel: 'error', server: { middlewareMode: true }, appType: 'custom' });
-      let seoLib; let redirects; let articles;
+      let seoLib; let redirects; let gone; let articles;
       try {
         seoLib = await server.ssrLoadModule('/src/lib/seo.js');
-        ({ REDIRECTS: redirects } = await server.ssrLoadModule('/src/data/redirects.js'));
+        ({ REDIRECTS: redirects, GONE: gone } = await server.ssrLoadModule('/src/data/redirects.js'));
         ({ ARTICLES: articles } = await server.ssrLoadModule('/src/data/blog.js'));
       } finally {
         await server.close();
@@ -197,10 +198,18 @@ export default function blogPages() {
         if (!seo) continue;
         write(route, page(shell, seo, summary(seo)));
         if (route === '/home-old' || route === '/thank-you') continue; // noindex pages
+        if (route === '/categories') continue; // a real page, but not on the agreed sitemap
         sitemap.push(route);
         const group = route.startsWith('/projects/') ? 'projects' : route.startsWith('/catalogs/') ? 'catalogs' : 'main';
         llms[group].push([route, seo.title, seo.meta?.find((m) => m.name === 'description')?.content]);
       }
+
+      // second addresses of a page: the same HTML, canonical to the main address
+      for (const [alias, route] of Object.entries(seoLib.ALIASES)) {
+        fs.copyFileSync(path.join(dist, fileFor(route)), path.join(dist, fileFor(alias)));
+      }
+      // sent with status 404 for every address that is not a page
+      fs.writeFileSync(path.join(dist, '404.html'), page(shell, seoLib.NOT_FOUND_SEO, summary(seoLib.NOT_FOUND_SEO)));
 
       const headersFile = path.join(dist, '_headers');
       const existing = fs.existsSync(headersFile) ? `${fs.readFileSync(headersFile, 'utf8').trimEnd()}\n\n` : '';
@@ -209,7 +218,8 @@ export default function blogPages() {
       // moved pages redirect before the app's catch-all rule
       const redirectsFile = path.join(dist, '_redirects');
       const rules = fs.existsSync(redirectsFile) ? fs.readFileSync(redirectsFile, 'utf8') : '/*  /index.html  200\n';
-      const moved = redirects.map(([from, to]) => `${encodeURI(from)}  ${encodeURI(to)}  301`).join('\n');
+      const moved = redirects.map(([from, to]) => `${encodeURI(from)}  ${encodeURI(to)}  301`)
+        .concat(gone.map((from) => `${encodeURI(from)}  /404.html  410`)).join('\n');
       fs.writeFileSync(redirectsFile, `# old furniconcepts.com URLs that moved\n${moved}\n\n${rules}`);
 
       const today = new Date().toISOString().slice(0, 10);
