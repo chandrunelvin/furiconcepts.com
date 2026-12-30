@@ -11,10 +11,10 @@
  * Turn on only when the new pages open on the India and Singapore sites too.
  */
 export const CARPETS_LIVE = false;
-export const COUNTRY_PAGES_LIVE = false;
+export const COUNTRY_PAGES_LIVE = true;
 
 /**
  * BRAND_PAGES_LIVE: adds the India and Singapore tags to the brand pages and
  * Espattio. Turn on only when those pages are live on all three sites.
  */
-export const BRAND_PAGES_LIVE = false;
+export const BRAND_PAGES_LIVE = true;
