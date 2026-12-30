@@ -51,7 +51,7 @@ function page(shell, seo, body) {
   html = html.replace('</head>', `${headTags(seo)}\n</head>`);
   // readable content for crawlers and visitors without JavaScript; browsers
   // running the app never draw it (no flash of unstyled text), they see the
-  // loading logo until React replaces everything inside #root
+  // loading screen until the app is ready (main.jsx removes it)
   return html.replace('<div id="root">', `<div id="root"><noscript>${body}</noscript>`);
 }
 
