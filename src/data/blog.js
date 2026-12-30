@@ -190,11 +190,11 @@ const ALL_ARTICLES = [
     category: 'storage-racking',
     date: '2026-03-24',
     title: 'Warehouse Racking & Shelving Systems in Dubai (Complete 2026 Guide)',
-    excerpt: 'Explore warehouse racking, shelving, pricing, and industrial storage solutions across Dubai, India, and Singapore.',
+    excerpt: 'Explore warehouse racking, shelving, pricing, and industrial storage solutions in Dubai and across the UAE.',
     author: 'Furniconcepts',
     image: '/images/blog/warehouse-racking-shelving-systems-dubai/card.webp',
     hero: '/images/blog/warehouse-racking-shelving-systems-dubai/hero.webp',
-    words: 621,
+    words: 330,
   },
   {
     slug: 'warehouse-shelving-vs-racking-pricing',

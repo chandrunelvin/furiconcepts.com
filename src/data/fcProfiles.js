@@ -8,7 +8,7 @@ export const FC_COLLECTIONS = [
     slug: 'company-profile',
     title: 'Furniconcepts Profile',
     desc: 'Company, corporate & furniture profiles and core catalogs.',
-    cover: '/images/profiles/furniconcepts/hotel-catalog.webp',
+    cover: '/images/projects/furniconcept-lab-showroom/banner.webp',
     files: [
       { title: 'Furniconcepts Brand Profile', cover: '/images/profiles/covers/furniconcepts/furniconcepts-brand-profile-main.jpg', pdf: '/pdfs/furniconcepts/furniconcepts-brand-profile-main.pdf' },
       { title: 'Furniconcepts Furniture Brochure', cover: '/images/profiles/covers/furniconcepts/furniconcepts-indian-brochure-lastest.jpg', pdf: '/pdfs/furniconcepts/furniconcepts-indian-brochure-lastest.pdf' },
@@ -157,6 +157,8 @@ export const FC_COLLECTIONS = [
     cover: '/images/profiles/furniconcepts/omt.webp',
     files: [
       { title: 'Height Adjustable Desk Furniture', cover: '/images/profiles/covers/furniconcepts/height-adjustable-desk.webp', pdf: '/pdfs/furniconcepts/height-adjustable-desk.pdf' },
+      { title: 'Lifting Desk Catalogue', cover: '/images/profiles/covers/furniconcepts/furniconcepts-lifting-desk-catalogue.webp', pdf: '/pdfs/furniconcepts/furniconcepts-lifting-desk-catalogue.pdf' },
+      { title: 'Height Adjustable Lifting System Catalogue', cover: '/images/profiles/covers/furniconcepts/furniconcepts-height-adjustable-lifting-system.webp', pdf: '/pdfs/furniconcepts/furniconcepts-height-adjustable-lifting-system.pdf' },
     ],
   },
   {
@@ -204,6 +206,15 @@ export const FC_COLLECTIONS = [
     cover: '/images/profiles/furniconcepts/racking-pic.webp',
     files: [
       { title: 'Furniconcepts Racking and Shelving Catalog', cover: '/images/profiles/covers/furniconcepts/furniconcepts-vhg-catalogue.webp', pdf: '/pdfs/furniconcepts/furniconcepts-vhg-catalogue.pdf' },
+    ],
+  },
+  {
+    slug: 'smart-film',
+    title: 'Smart Film',
+    desc: 'Filmbase switchable privacy film and display film for glass.',
+    cover: '/images/profiles/covers/furniconcepts/filmbase-smart-film-catalogue.webp',
+    files: [
+      { title: 'Filmbase Smart Film Catalogue', cover: '/images/profiles/covers/furniconcepts/filmbase-smart-film-catalogue.webp', pdf: '/pdfs/furniconcepts/filmbase-smart-film-catalogue.pdf' },
     ],
   },
   {

@@ -3503,6 +3503,39 @@
    }
   ]
  },
+ "/download-profiles/furniconcepts/smart-film": {
+  "title": "Smart Film Catalogues | Furniconcepts Profiles",
+  "meta": [
+   {
+    "name": "description",
+    "content": "Download the Filmbase smart film catalogue (1 PDF). Switchable privacy film and display film for glass, supplied by Furniconcepts in Dubai and across the UAE."
+   },
+   {
+    "property": "og:type",
+    "content": "website"
+   },
+   {
+    "property": "og:title",
+    "content": "Smart Film Catalogues | Furniconcepts Profiles"
+   },
+   {
+    "property": "og:description",
+    "content": "Download the Filmbase smart film catalogue (1 PDF). Switchable privacy film and display film for glass, supplied by Furniconcepts in Dubai and across the UAE."
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Smart Film Catalogues | Furniconcepts Profiles"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Download the Filmbase smart film catalogue (1 PDF). Switchable privacy film and display film for glass, supplied by Furniconcepts in Dubai and across the UAE."
+   }
+  ]
+ },
  "/download-profiles/furniconcepts/light-and-floor": {
   "live": "/fc-light-and-floor.php",
   "title": "Light & Floor Catalogues | Furniconcepts Profiles",

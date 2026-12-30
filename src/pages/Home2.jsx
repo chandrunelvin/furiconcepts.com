@@ -46,11 +46,11 @@ const DOWNLOADS = PROFILES.map((p) => {
 const CARD_IMAGES = new Set([
   'cavaletti', 'gebbwork', 'leadcom', 'forma5', 'broad-power', 'musepod', 'zumbooth', 'libero-italy', 'nitrocare',
   'jwesys', 'audia-italia', 'scab-italy', 'markant', 'worklyffe', 'parin', 'bestuhl', 'merryfair', 'safe-lockers',
-  'penworkers', 'versalink',
+  'penworkers', 'versalink', 'teachmint', 'konektra', 'cms-electracom', 'phoenix', 'omt', 'dogus',
 ]);
 
 /** The partner brands, in the Brands menu order, each shown by its lead product. */
-const BRAND_CARDS = BRAND_MENU.filter((m) => m.showInPartnerCollection !== false).map((m) => {
+const BRAND_CARDS = BRAND_MENU.map((m) => {
   const slug = m.path.split('/').pop();
   const brand = getBrand(slug);
   const src = CARD_IMAGES.has(slug) ? `/images/brand-cards/${slug}.webp` : brand?.products.items[0]?.image;
@@ -59,7 +59,7 @@ const BRAND_CARDS = BRAND_MENU.filter((m) => m.showInPartnerCollection !== false
 
 /** The same logo with its empty margin cropped off (see /images/brand-logo/trim). */
 function trimmedLogo(src) {
-  if (!src) return src;
+  if (!src || src.endsWith('.svg')) return src; // vector logos have no empty margin to crop
   const file = src.split('/').pop().replace(/\.\w+$/, '.png');
   return `/images/brand-logo/trim/${file}`;
 }

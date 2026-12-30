@@ -40,12 +40,12 @@ export const BRAND_MENU = [
   { label: 'Bestuhl', path: '/brands/bestuhl', logo: logo('bestuhl-logo.webp') },
   { label: 'Merryfair', path: '/brands/merryfair', logo: logo('merryfair_logo.png') },
   { label: 'Safe Lockers', path: '/brands/safe-lockers', logo: logo('vssafebox-safe-lockers-logo.png') },
-  { label: 'Teachmint', path: '/brands/teachmint', logo: logo('teachmint.svg'), showInPartnerCollection: false },
-  { label: 'Konektra', path: '/brands/konektra', logo: logo('konektra.svg'), showInPartnerCollection: false },
-  { label: 'CMS Electracom', path: '/brands/cms-electracom', logo: logo('cms-electracom.png'), showInPartnerCollection: false },
-  { label: 'Phoenix', path: '/brands/phoenix', logo: logo('phoenix-logo.png'), showInPartnerCollection: false },
-  { label: 'OMT', path: '/brands/omt', logo: logo('omt-logo.png'), showInPartnerCollection: false },
-  { label: 'Doğuş', path: '/brands/dogus', logo: logo('dogus-logo.png'), showInPartnerCollection: false },
+  { label: 'Teachmint', path: '/brands/teachmint', logo: logo('teachmint.svg') },
+  { label: 'Konektra', path: '/brands/konektra', logo: logo('konektra.svg') },
+  { label: 'CMS Electracom', path: '/brands/cms-electracom', logo: logo('cms-electracom.png') },
+  { label: 'Phoenix', path: '/brands/phoenix', logo: logo('phoenix-logo.png') },
+  { label: 'OMT', path: '/brands/omt', logo: logo('omt-logo.png') },
+  { label: 'Doğuş', path: '/brands/dogus', logo: logo('dogus-logo.png') },
 ];
 
 /** A brand's logo by name; spacing and case are ignored ("Gebb Work" = "Gebbwork"). */
