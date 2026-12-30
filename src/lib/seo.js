@@ -8,6 +8,7 @@ import { PROFILES } from '../data/profiles.js';
 import { PROJECTS } from '../data/projects.js';
 import { REDIRECTS } from '../data/redirects.js';
 import { hreflangFor } from '../data/hreflang.js';
+import { CARPETS_LIVE } from '../data/launch.js';
 import SEO from '../data/seo.json';
 
 /**
@@ -287,7 +288,7 @@ function generated(path) {
 /** Every page with tags of its own: the build writes a static HTML file for each. */
 export function seoRoutes() {
   return [
-    ...Object.keys(SEO),
+    ...Object.keys(SEO).filter((p) => CARPETS_LIVE || p !== '/carpets.php'),
     '/categories',
     '/brand-guidelines',
     '/privacy-policy',
@@ -300,6 +301,7 @@ export function seoRoutes() {
 
 /** A non-blog page's finished tags, or null when it has none of its own. */
 export function staticSeo(path) {
+  if (path === '/carpets.php' && !CARPETS_LIVE) return null;
   const seo = SEO[path] ?? generated(path);
   if (!seo) return null;
   // the retired home page still points search engines at the real one

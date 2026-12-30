@@ -1,3 +1,5 @@
+import { CARPETS_LIVE } from './launch.js';
+
 /**
  * Category landing pages, carried over from the old site's category pages
  * (furniconcepts.com/acoustic-pods.php, /office-furniture.php, ...) and served
@@ -17,10 +19,9 @@
 export const CATEGORY_PAGES = [
   {
     "path": "/acoustic-pods.php",
-    "hidden": true,
     "name": "Acoustic Pods",
     "hero": "/images/projects/al-futtaim-ho-phone-booth/banner.webp",
-    "title": "Acoustic Pods & Office Phone Booths",
+    "title": "Acoustic Pods",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Acoustic Pods & Solutions",
     "summary": "Musepod and Zumbooth acoustic pods, phone booths and panels, supplied in Dubai, Abu Dhabi, Sharjah and across the UAE.",
@@ -253,6 +254,65 @@ export const CATEGORY_PAGES = [
       }
     ],
     "sections": [
+      [
+        {
+          "type": "heading",
+          "title": "Acoustic Wall Panels and Ceiling Systems",
+          "body": [
+            "Glass-heavy offices and open-plan floors in Dubai often echo. Wall panels reduce echo and make speech clearer. Ceiling tiles, baffles and clouds absorb sound from above. Most rooms need both."
+          ]
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Fabric panels",
+              "body": [
+                "The most common choice, with many colours."
+              ],
+              "icon": "grid"
+            },
+            {
+              "title": "PET felt panels",
+              "body": [
+                "An eco-friendly option with a modern look."
+              ],
+              "icon": "leaf"
+            },
+            {
+              "title": "Wooden panels",
+              "body": [
+                "A premium finish for lobbies, boardrooms and auditoriums."
+              ],
+              "icon": "gem"
+            },
+            {
+              "title": "Foam panels",
+              "body": [
+                "A budget choice for rooms where looks matter less."
+              ],
+              "icon": "box"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": [
+            "Looking for a private space for calls? See our ",
+            {
+              "label": "acoustic pods",
+              "href": "/acoustic-pods.php"
+            },
+            " and ",
+            {
+              "label": "office phone booths",
+              "href": "/office-pod-phone-booth-supplier-dubai-singapore-india.php"
+            },
+            "."
+          ]
+        }
+      ],
       [
         {
           "type": "heading",
@@ -493,6 +553,15 @@ export const CATEGORY_PAGES = [
                 ]
               }
             ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Terminal Furniture for Airports, Metro and Bus Stations",
+          "body": [
+            "We supply terminal furniture for departure gates, arrivals halls, metro stations and bus stations: beam seating, lounge seating and recliners. Send us the terminal layout and the number of seats, and we will reply with options and a quote."
           ]
         }
       ],
@@ -945,6 +1014,122 @@ export const CATEGORY_PAGES = [
         }
       ]
     }
+  },
+  {
+    "path": "/cafe-furniture.php",
+    "name": "Cafe Furniture",
+    "hero": "/images/categories/cafe-furniture-hero.webp",
+    "card": "/images/categories/cafe-furniture-card.webp",
+    "title": "Cafe Furniture Supplier",
+    "titleAccent": "in Dubai & the UAE",
+    "eyebrow": "Cafe Furniture",
+    "summary": "Furniconcepts supplies cafe furniture in Dubai, Abu Dhabi, Sharjah and across the UAE. Choose chairs, bar stools and tables from Scab Italy and Worklyffe, for indoor seating and for the terrace.",
+    "sections": [
+      [
+        {
+          "type": "heading",
+          "title": "What we supply"
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Cafe chairs and armchairs",
+              "body": [
+                "Brezza, Hug, Koala, Mentha and more from Scab Italy."
+              ],
+              "icon": "chair"
+            },
+            {
+              "title": "Bar stools",
+              "body": [
+                "Scab Italy stools in two heights, for counters and high tables."
+              ],
+              "icon": "stool"
+            },
+            {
+              "title": "Cafe tables and bases",
+              "body": [
+                "Fixed and folding tables, plus table bases, from Scab Italy."
+              ],
+              "icon": "grid"
+            },
+            {
+              "title": "Sofas and booth-style seating",
+              "body": [
+                "Sofas and soft seats from Scab Italy and Worklyffe."
+              ],
+              "icon": "sofa"
+            },
+            {
+              "title": "Outdoor chairs and tables",
+              "body": [
+                "Seats and tables for the terrace. We confirm the right model for your spot."
+              ],
+              "icon": "leaf"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Cafes in the UAE work inside and out",
+          "body": [
+            "Outdoor seats must stand up to sun and humidity, and indoor seats must be quick to clean between guests. Send us your floor plan and number of covers. Our Dubai team will suggest a mix of tables for two, tables for four and bar seating.",
+            [
+              "Call our Dubai office: ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              "."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Hotel furniture",
+              "href": "/hotel-furniture-manufacturers.php"
+            },
+            {
+              "label": "Outdoor umbrellas",
+              "href": "/outdoor-indoor-umbrella-supplier.php"
+            },
+            {
+              "label": "Scab Italy furniture",
+              "href": "/brands/scab-italy"
+            },
+            {
+              "label": "How to choose restaurant furniture",
+              "href": "/how-to-choose-restaurant-furniture.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "FAQ"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can I use the same chairs inside and outside?",
+              "a": "Many Scab Italy models are made for both. Tell us where the chairs will stand, and we will confirm the right model."
+            },
+            {
+              "q": "Do you supply one cafe or a chain?",
+              "a": "Both. For several branches, we keep the same models and finishes on file for the next opening."
+            }
+          ]
+        }
+      ]
+    ]
   },
   {
     "path": "/hospital-furniture.php",
@@ -1587,11 +1772,7 @@ export const CATEGORY_PAGES = [
               "title": "Cruise Ship Furniture",
               "body": [
                 "Deck seating, dining and bar furniture, public-area pieces and custom shade for passenger vessels. Pieces are specified area by area from your deck plans and the standards your class society requires."
-              ],
-              "link": {
-                "label": "Read: Cruise Ship Furniture",
-                "href": "/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore.php"
-              }
+              ]
             },
             {
               "title": "Custom Umbrellas and Shade",
@@ -1905,7 +2086,7 @@ export const CATEGORY_PAGES = [
     "path": "/military-defence-furniture.php",
     "name": "Military & Defence Furniture",
     "hero": "/images/projects/etisalat-hq-auditorium/banner.webp",
-    "title": "Military and Defence Furniture Supplier",
+    "title": "Military, Army and Defence Furniture Supplier",
     "titleAccent": "in the UAE",
     "eyebrow": "Military & Defence",
     "summary": "Defence furniture is built for continuous use, strict specifications and secure sites. Furniconcepts supplies control room workstations, ergonomic seating, briefing hall seating and secure storage in the UAE.",
@@ -2014,8 +2195,16 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "Control and Operations Rooms",
+          "title": "Military Control Room Furniture",
           "body": [
+            [
+              "For control rooms outside defence, such as security, traffic or trading rooms, see our ",
+              {
+                "label": "control room furniture page",
+                "href": "/control-room-monitoring-furniture.php"
+              },
+              "."
+            ],
             "Control rooms, command centres and operations rooms are the most demanding workstation environments. Operators watch several screens for long periods, often in dim light, and mistakes cost more than in a normal office. This is what we look at when we plan a control room workstation."
           ]
         },
@@ -2906,6 +3095,59 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Which Umbrella Suits Your Space?"
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Centre-pole umbrellas",
+              "body": [
+                "Shade for single tables on terraces and in restaurants."
+              ],
+              "icon": "globe"
+            },
+            {
+              "title": "Cantilever umbrellas",
+              "body": [
+                "The pole stands at the side, so nothing blocks the seats. Popular by pools."
+              ],
+              "icon": "sparkle"
+            },
+            {
+              "title": "Large commercial umbrellas",
+              "body": [
+                "Cover courtyards, rooftops and beach areas with fewer poles."
+              ],
+              "icon": "people"
+            },
+            {
+              "title": "Wall-mounted umbrellas",
+              "body": [
+                "Save floor space on narrow terraces and walkways."
+              ],
+              "icon": "box"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Cantilever or centre-pole: compare",
+              "href": "/cantilever-vs-center-pole-umbrellas.php"
+            },
+            {
+              "label": "Commercial umbrella pricing guide",
+              "href": "/commercial-umbrella-pricing-guide.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Where to Buy Outdoor umbrellas in the UAE",
           "body": [
             [
@@ -3416,6 +3658,15 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Furniture for Educational Institutions",
+          "body": [
+            "We supply educational institution furniture for schools, colleges, universities and training institutes across the UAE: classroom chairs, student desks, lecture seating and training tables. Tell us the number of rooms and students, and we will plan the layout with you."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Where to Buy School Furniture in the UAE",
           "body": [
             [
@@ -3503,7 +3754,7 @@ export const CATEGORY_PAGES = [
     "title": "Telescopic Cinema Seating Manufacturer",
     "titleAccent": "in Dubai",
     "eyebrow": "Telescopic",
-    "summary": "Retractable seating for cinemas, auditoriums and multi-purpose venues, supplied and installed across the UAE and India.",
+    "summary": "Retractable seating for cinemas, auditoriums and multi-purpose venues, supplied and installed across the UAE.",
     "stats": [
       {
         "value": "30+",
@@ -3669,6 +3920,53 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Fixed or Telescopic Seating: Which Do You Need?"
+        },
+        {
+          "type": "cards",
+          "style": "features",
+          "items": [
+            {
+              "title": "Fixed seating",
+              "body": [
+                "Choose fixed seating if the room is used the same way every day, such as a cinema or lecture theatre."
+              ],
+              "icon": "chair"
+            },
+            {
+              "title": "Telescopic (retractable) seating",
+              "body": [
+                "Choose telescopic seating if the hall also hosts sports, exams, exhibitions or events. The rows fold back against the wall and the floor is free again."
+              ],
+              "icon": "audience"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Some venues use both."
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to Tell Us for a Quote"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Room size and ceiling height",
+            "The number of seats",
+            "The floor type",
+            "The seat finish (plastic, wood or fabric)",
+            "Manual or motorised operation",
+            "Your opening date"
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "FAQs",
           "body": [
             "Quick answers about retractable seating systems, customization, timelines, and ongoing support."
@@ -3690,8 +3988,8 @@ export const CATEGORY_PAGES = [
               "a": "Yes. AMC and maintenance support are available to help preserve long-term performance and smooth operation."
             },
             {
-              "q": "What is the delivery timeline in the UAE and India?",
-              "a": "Typical production takes 40-45 days. UAE delivery is generally 15-18 days, and India delivery is typically 7-10 days, depending on project scope."
+              "q": "What is the delivery timeline in the UAE?",
+              "a": "Typical production takes 40-45 days. UAE delivery is generally 15-18 days, depending on project scope."
             }
           ]
         }
@@ -3713,6 +4011,86 @@ export const CATEGORY_PAGES = [
         }
       ]
     }
+  },
+  {
+    "path": "/carpets.php",
+    "hidden": !CARPETS_LIVE,
+    "name": "Carpets",
+    "hero": "/images/projects/etisalat-hq/banner.webp",
+    "title": "Commercial Carpet Supplier",
+    "titleAccent": "in Dubai & the UAE",
+    "eyebrow": "Carpets",
+    "summary": "Furniconcepts supplies and installs commercial carpets in Dubai, Abu Dhabi, Sharjah and across the UAE. We work on offices, hotels, auditoriums and showrooms, and can plan the carpet together with the furniture.",
+    "sections": [
+      [
+        {
+          "type": "heading",
+          "title": "What we supply"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Carpets for offices and meeting rooms",
+            "Carpets for hotels, lobbies and corridors",
+            "Carpets for auditoriums, cinemas and prayer rooms",
+            "Measuring, supply and installation"
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "One team for floor and furniture",
+          "body": [
+            "When the carpet and the furniture come from one supplier, the colours match and the work follows one schedule. Send us your floor area, the use of the room and your move-in date. Our Dubai team will visit, measure and quote.",
+            [
+              "Call our Dubai office: ",
+              {
+                "label": "+971 4 257 9447",
+                "href": "tel:+97142579447"
+              },
+              "."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Office furniture",
+              "href": "/office-furniture.php"
+            },
+            {
+              "label": "Hotel furniture",
+              "href": "/hotel-furniture-manufacturers.php"
+            },
+            {
+              "label": "Auditorium seating",
+              "href": "/auditorium-seating.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "FAQ"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do you install the carpet?",
+              "a": "Yes. We measure, supply and install."
+            },
+            {
+              "q": "Can you replace a carpet in a working office?",
+              "a": "Tell us which areas are in use. We will plan the work floor by floor or outside working hours."
+            }
+          ]
+        }
+      ]
+    ]
   }
 ];
 

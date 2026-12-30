@@ -1,3 +1,5 @@
+import { COUNTRY_PAGES_LIVE } from './launch.js';
+
 /**
  * Old furniconcepts.com URLs and the pages that replace them. The build turns
  * these into 301 redirects (dist/_redirects), and SEO tags copied from the old
@@ -107,7 +109,7 @@ export const REDIRECTS = [
   ['/telescopic-seating-supplier-dubai.html', '/telescopic-cinema-seating-manufacturer-dubai.php'],
   ['/cinema-seating-supplier-dubai.html', '/telescopic-cinema-seating-manufacturer-dubai.php'],
   ['/furniconcepts-profiles.php', '/download-profiles/furniconcepts'],
-  ['/libera-furniture-dubai.php', '/libero-furniture-dubai.php'],
+  ['/libera-furniture-dubai.php', '/brands/libero-italy'],
   ['/espattio.php', '/espattio-furniture-dubai.php'],
   ['/furniture-manufacturer-dubai.html', '/furniture-manufacturer-dubai-guide.php'],
   ['/brands.php', '/download-profiles'],
@@ -208,10 +210,36 @@ export const REDIRECTS = [
   ['/hotel-furniture-manufacturers-singapore.php', 'https://furniconcepts.sg/categories/hotel-furniture'],
   ['/acoustic-solutions-singapore.php', 'https://furniconcepts.sg/categories/acoustic-pods'],
   ['/fair-asia-events.php', 'https://furniconcepts.sg/about'],
-  ['/outdoor-indoor-umbrella-supplier-singapore.php', 'https://furniconcepts.sg/categories/outdoor-indoor'],
+  ['/outdoor-indoor-umbrella-supplier-singapore.php', COUNTRY_PAGES_LIVE ? 'https://furniconcepts.sg/categories/umbrellas' : 'https://furniconcepts.sg/categories/outdoor-indoor'],
   ['/best-furniture-brands-singapore.php', 'https://furniconcepts.sg/brands'],
   ['/furniture-supplier-singapore-guide.php', 'https://furniconcepts.sg/categories/office-furniture'],
   ['/school-furniture-singapore-guide.php', 'https://furniconcepts.sg/categories/school'],
+
+  // 30 December 2026: articles merged into the one page kept for each keyword.
+  // Their text stays in public/blog-content until at least the end of January 2027.
+  ['/acoustic-office-solutions.php', '/acoustic-pods.php'],
+  ['/acoustic-wall-panels-ceiling-solutions.php', '/acoustic-solutions.php'],
+  ['/telescopic-cinema-seating-manufacturer-dubai-india.php', '/telescopic-cinema-seating-manufacturer-dubai.php'],
+  ['/airport-transport-furniture.php', '/airport-seating.php'],
+  ['/outdoor-umbrellas.php', '/outdoor-indoor-umbrella-supplier.php'],
+  ['/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore.php', '/marine-cruise-ship-furniture.php'],
+  ['/storage-industrial-solutions.php', '/warehouse-racking-shelving-systems-dubai.php'],
+  ['/espattio-merryfair-bestuhl-zumbooth-libera-furnitures.php', '/top-furniture-brands-dubai.php'],
+  ['/audia-italia-dubai.php', '/brands/audia-italia'],
+  ['/bestuhl-furniture-dubai.php', '/brands/bestuhl'],
+  ['/broad-power-dubai.php', '/brands/broad-power'],
+  ['/cavaletti-furniture-dubai.php', '/brands/cavaletti'],
+  ['/forma-5-furniture-dubai.php', '/brands/forma5'],
+  ['/gebbwork-dubai.php', '/brands/gebbwork'],
+  ['/jwesys-furniture-dubai.php', '/brands/jwesys'],
+  ['/libero-furniture-dubai.php', '/brands/libero-italy'],
+  ['/markant-furniture-dubai.php', '/brands/markant'],
+  ['/merryfair-furniture-dubai.php', '/brands/merryfair'],
+  ['/musepod-dubai.php', '/brands/musepod'],
+  ['/nitrocare-furniture-dubai.php', '/brands/nitrocare'],
+  ['/scab-furniture-dubai.php', '/brands/scab-italy'],
+  ['/worklyffe-dubai-office-chairs.php', '/brands/worklyffe'],
+  ['/zumbooth-furniture-dubai.php', '/brands/zumbooth'],
 ];
 
 /** Number addresses that were never real pages: answered 410 so Google drops them. */

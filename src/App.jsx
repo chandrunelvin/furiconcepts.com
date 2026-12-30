@@ -54,11 +54,7 @@ function useRouteSeo(path) {
  * Old addresses that now live on another page; visitors are sent to the new
  * one. The server 301s these too, but clicks inside the app never reach it.
  */
-const MOVED = {
-  ...Object.fromEntries(REDIRECTS),
-  // Acoustic Pods is hidden for now; its visitors go to Acoustic Solutions
-  '/acoustic-pods.php': '/acoustic-solutions.php',
-};
+const MOVED = Object.fromEntries(REDIRECTS);
 
 export default function App() {
   const requested = usePath();

@@ -38,6 +38,10 @@ const SOURCES = {
     ['scab-italy', ['chairs-and-armchairs', 'barstools', 'sofas-and-lounge', 'tables-and-bases', 'coffee-tables-and-accessories']],
     ['safe-lockers', ['hotel-and-home-safes'], /hotel/i],
   ],
+  '/cafe-furniture.php': [
+    ['scab-italy', ['chairs-and-armchairs', 'barstools', 'tables-and-bases', 'sofas-and-lounge']],
+    ['worklyffe', ['lounge-seating'], null, { 'lounge-seating': 'Sofas & Lounge' }],
+  ],
   '/hospital-furniture.php': [
     ['nitrocare', ['hospital-furniture', 'attendant-and-care-seating', 'carts-and-mobility']],
     ['parin', ['healthcare-furniture']],

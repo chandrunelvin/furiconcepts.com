@@ -4011,6 +4011,7 @@
 .home2 .brand-planning-head h2{ font-size:clamp(26px,3vw,40px);line-height:1.15; }
 .home2 .brand-planning-head p{ font-size:15px;color:var(--ink-soft);line-height:1.7;margin-top:12px; }
 .home2 .brand-planning-grid{ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px; }
+@media (min-width:1101px){ .home2 .brand-planning-grid:has(> :nth-child(3):last-child){ grid-template-columns:repeat(3,minmax(0,1fr)); } }
 .home2 .brand-planning-card{
   display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:28px 26px;
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);

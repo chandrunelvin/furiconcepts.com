@@ -44,6 +44,8 @@ export const BRAND_MENU = [
   { label: 'Konektra', path: '/brands/konektra', logo: logo('konektra.svg'), showInPartnerCollection: false },
   { label: 'CMS Electracom', path: '/brands/cms-electracom', logo: logo('cms-electracom.png'), showInPartnerCollection: false },
   { label: 'Phoenix', path: '/brands/phoenix', logo: logo('phoenix-logo.png'), showInPartnerCollection: false },
+  { label: 'OMT', path: '/brands/omt', logo: logo('omt-logo.png'), showInPartnerCollection: false },
+  { label: 'Doğuş', path: '/brands/dogus', logo: logo('dogus-logo.png'), showInPartnerCollection: false },
 ];
 
 /** A brand's logo by name; spacing and case are ignored ("Gebb Work" = "Gebbwork"). */
