@@ -77,6 +77,7 @@ export function useSeo(seo) {
 }
 
 const cache = new Map();
+const loaded = new Map(); // the same, once it is in
 
 /** The old site's body and SEO tags for one blog page (or `_index` for the list). */
 export function loadBlogContent(slug) {
@@ -84,7 +85,12 @@ export function loadBlogContent(slug) {
     cache.set(slug, fetch(`/blog-content/${slug}.json`).then((r) => {
       if (!r.ok) throw new Error(`blog content ${slug}: ${r.status}`);
       return r.json();
-    }).catch((e) => { cache.delete(slug); throw e; }));
+    }).then((data) => { loaded.set(slug, data); return data; }).catch((e) => { cache.delete(slug); throw e; }));
   }
   return cache.get(slug);
 }
+
+/** The content of a page whose text is already here, or null: read before again, or set by the build. */
+export const peekBlogContent = (slug) => loaded.get(slug) ?? null;
+/** The build puts a post's text in place before it renders the post to HTML (blog-pages.js). */
+export const setBlogContent = (slug, data) => loaded.set(slug, data);

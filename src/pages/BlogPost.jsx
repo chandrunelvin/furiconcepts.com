@@ -4,7 +4,7 @@ import {
 } from '../components/BlogParts.jsx';
 import { Arrow, SiteFooter, SiteHeader } from '../components/Home2Chrome.jsx';
 import { ARTICLES, BLOG_AUTHOR, BLOG_NEWSLETTER } from '../data/blog.js';
-import { loadBlogContent } from '../lib/head.js';
+import { loadBlogContent, peekBlogContent } from '../lib/head.js';
 import { useReveal } from '../lib/reveal.js';
 import { Link, navigate } from '../router.jsx';
 import '../styles/home2.css';
@@ -54,7 +54,7 @@ function onBodyClick(e) {
 }
 
 export default function BlogPost({ article }) {
-  const [content, setContent] = useState(null);
+  const [content, setContent] = useState(() => (article ? peekBlogContent(article.slug) : null));
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (!article) return;

@@ -11,7 +11,8 @@ import { prefersReducedMotion } from '../lib/scroll.js';
 import { Link } from '../router.jsx';
 import '../styles/home2.css';
 
-const PER_PAGE = 9;
+// the HTML written at build time links to every article; visitors get pages
+const PER_PAGE = import.meta.env.SSR ? ARTICLES.length : 9;
 
 /* Blocks that fade up as they scroll into view, in document order. Siblings
    inside one selector cascade off the .reveal:nth-child delays. */
