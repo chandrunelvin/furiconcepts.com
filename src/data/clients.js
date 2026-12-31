@@ -12,6 +12,8 @@ export const CLIENTS = [
   { src: logo('american-university-of-sharjah-emblem.png'), name: "American University of Sharjah" },
   { src: logo('adidas.png'), name: "Adidas" },
   { src: logo('enerfac.png'), name: "Enerfac" },
+  { src: logo('chowking.jpg'), name: "Chowking" },
+  { src: logo('food-central.png'), name: "Food Central" },
   { src: logo('amity-university-logo.png'), name: "Amity University" },
   { src: logo('eurogulf-logo-e1675325442232-3.png'), name: "Eurogulf" },
   { src: logo('grosvenor-house-a-luxury-collection-hote.png'), name: "Grosvenor House Dubai" },
