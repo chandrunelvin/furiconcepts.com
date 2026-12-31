@@ -8,8 +8,12 @@
  * Leadcom's auditorium seats can read as stand seating on the stadium page.
  * Only products that truly belong to the category are listed.
  * Groups that share a name across brands merge into one tab.
+ *
+ * An entry may also be a group from catalogueProducts.js, or [group, tab name]
+ * to file it under another tab.
  */
 import { BRANDS } from './brands.js';
+import { JWESYS_BENCHES, JWESYS_TELESCOPIC, LEADCOM_STADIUM, LEADCOM_TELESCOPIC, UMBRELLAS } from './catalogueProducts.js';
 
 const SOURCES = {
   '/acoustic-pods.php': [
@@ -19,6 +23,8 @@ const SOURCES = {
     ['markant', ['focus-and-privacy'], /pod|calma|skyhub/i],
   ],
   '/acoustic-solutions.php': [
+    // the page is about panels, so they come before the pods
+    ['versalink', ['acoustic-panels-and-boards'], /ceiling|echo|hanging|mood/i, { 'acoustic-panels-and-boards': 'Acoustic Panels' }],
     ['musepod', ['mp-series', 'me-series', 'pods'], null, { 'mp-series': 'Pods', 'me-series': 'Pods' }],
     ['zumbooth', ['booths']],
     ['leadcom', ['acoustic-pods-and-cabins']],
@@ -26,7 +32,7 @@ const SOURCES = {
   ],
   '/airport-seating.php': [
     ['leadcom', ['public-and-waiting-seating']],
-    ['merryfair', ['row-and-beam-seating']],
+    ['merryfair', ['beam-seating']],
     ['parin', ['public-seating']],
   ],
   '/auditorium-seating.php': [
@@ -34,7 +40,7 @@ const SOURCES = {
     ['audia-italia', ['auditorium-seating']],
   ],
   '/hotel-furniture-manufacturers.php': [
-    ['libero-italy', ['armchairs', 'sofas', 'stools', 'poufs-and-benches', 'lounge-and-storage']],
+    ['libero-italy', ['armchairs', 'sofas', 'stools', 'poufs-and-benches']],
     ['scab-italy', ['chairs-and-armchairs', 'barstools', 'sofas-and-lounge', 'tables-and-bases', 'coffee-tables-and-accessories']],
     ['safe-lockers', ['hotel-and-home-safes'], /hotel/i],
   ],
@@ -43,7 +49,7 @@ const SOURCES = {
     ['worklyffe', ['lounge-seating'], null, { 'lounge-seating': 'Sofas & Lounge' }],
   ],
   '/hospital-furniture.php': [
-    ['nitrocare', ['hospital-furniture', 'attendant-and-care-seating', 'carts-and-mobility']],
+    ['nitrocare', ['hospital-beds-and-baby-cots', 'examination-and-treatment', 'attendant-chairs-and-sofa-beds', 'medical-stools', 'carts-and-mobility']],
     ['parin', ['healthcare-furniture']],
   ],
   '/lounge-seating.php': [
@@ -66,26 +72,45 @@ const SOURCES = {
     ['nitrocare', ['hospital-beds-and-baby-cots', 'examination-and-treatment']],
   ],
   '/office-furniture.php': [
-    ['cavaletti', ['office', 'task', 'executive', 'visitor', 'collaborative']],
-    ['merryfair', ['task-chairs', 'executive-chairs', 'signature-chairs', 'contemporary-chairs', 'system-furniture', 'desking-elements']],
+    ['cavaletti', ['task', 'executive', 'visitor']],
+    ['merryfair', ['task-chairs', 'executive-chairs', 'visitor-and-stacking-chairs', 'workstations', 'desks-and-tables'], null, {
+      workstations: 'Desks & Workstations',
+      'desks-and-tables': 'Desks & Workstations',
+    }],
     ['gebbwork', ['management-desks', 'executive-desks', 'directors-tables', 'meeting-tables', 'front-desks'], null, {
       'management-desks': 'Executive Desks',
       'directors-tables': 'Executive Desks',
     }],
-    ['forma5', ['desks-and-workspace', 'seating']],
-    ['markant', ['chairs', 'tables', 'desks', 'storage-and-accessories']],
-    ['leadcom', ['workstations-and-tables']],
-    ['worklyffe', ['conference-tables']],
-    ['broad-power', ['power-and-data-modules', 'monitor-arms-and-accessories']],
+    ['forma5', ['desks-and-workstations', 'meeting-and-training-tables', 'storage', 'task-chairs', 'executive-chairs'], null, {
+      'meeting-and-training-tables': 'Meeting Tables',
+    }],
+    ['markant', ['executive-chairs', 'meeting-and-visitor-chairs', 'tables', 'desks', 'storage-and-accessories'], null, {
+      'meeting-and-visitor-chairs': 'Visitor & Stacking Chairs',
+      tables: 'Meeting Tables',
+      desks: 'Desks & Workstations',
+      'storage-and-accessories': 'Storage',
+    }],
+    ['leadcom', ['workstations-and-tables'], null, { 'workstations-and-tables': 'Desks & Workstations' }],
+    ['worklyffe', ['conference-tables'], null, { 'conference-tables': 'Meeting Tables' }],
+    ['broad-power', ['power-and-data-modules', 'monitor-arms', 'cable-management'], null, {
+      'monitor-arms': 'Monitor Arms & Cables',
+      'cable-management': 'Monitor Arms & Cables',
+    }],
   ],
+  // stadium seats and benches first, then VIP boxes and the concourse
   '/stadium-seating.php': [
-    ['merryfair', ['arena-and-stadium-seating']],
+    [LEADCOM_STADIUM],
+    ['penworkers', ['stadium-seating'], null, { 'stadium-seating': 'Stadium Seats' }],
+    ['merryfair', ['auditorium-and-stadium-seating'], /stadium/i, { 'auditorium-and-stadium-seating': 'Stadium Seats' }],
+    [JWESYS_BENCHES],
+    [LEADCOM_TELESCOPIC, 'Benches & Retractable Stands'],
+    [JWESYS_TELESCOPIC, 'Benches & Retractable Stands'],
     ['leadcom', ['auditorium-seating', 'vip-cinema-recliners', 'public-and-waiting-seating'], null, {
-      'auditorium-seating': 'Fixed & VIP Stand Seating',
+      'auditorium-seating': 'VIP Stand Seating',
       'vip-cinema-recliners': 'VIP Box & Lounge Recliners',
       'public-and-waiting-seating': 'Concourse & Beam Seating',
     }],
-    ['merryfair', ['row-and-beam-seating'], null, { 'row-and-beam-seating': 'Concourse & Beam Seating' }],
+    ['merryfair', ['beam-seating'], null, { 'beam-seating': 'Concourse & Beam Seating' }],
     ['parin', ['public-seating'], null, { 'public-seating': 'Concourse & Beam Seating' }],
   ],
   '/school-furniture.php': [
@@ -95,15 +120,21 @@ const SOURCES = {
     ['parin', ['educational-furniture']],
   ],
   '/telescopic-cinema-seating-manufacturer-dubai.php': [
+    [JWESYS_TELESCOPIC],
+    [JWESYS_BENCHES, 'Telescopic Seating'],
+    [LEADCOM_TELESCOPIC],
     ['leadcom', ['auditorium-seating', 'vip-cinema-recliners']],
     ['audia-italia', ['auditorium-seating']],
   ],
+  '/outdoor-indoor-umbrella-supplier.php': UMBRELLAS.map((group) => [group]),
 };
 
 /**
  * The acoustic pod pages sort every pod by how many people it seats instead of
  * by brand group. First matching rule wins; anything unmatched is a single pod.
+ * Acoustic panels are not pods and keep their own tab, in front.
  */
+const PANELS = 'acoustic-panels';
 const POD_PAGES = new Set(['/acoustic-pods.php', '/acoustic-solutions.php']);
 const POD_SIZES = [
   { key: 'single-pods', label: 'Single Pods', icon: 'person' },
@@ -127,6 +158,18 @@ export function categoryProducts(path, name) {
   const tabs = new Map();
   const items = [];
   for (const [slug, groups, only, names = {}] of sources) {
+    if (typeof slug === 'object') {
+      // a catalogue group: [group, tab name?]
+      const group = slug;
+      const label = groups ?? group.label;
+      const tab = slugify(label);
+      const brand = BRANDS[group.slug];
+      if (!tabs.has(tab)) tabs.set(tab, { key: tab, label, icon: group.icon });
+      for (const p of group.items) {
+        items.push({ ...p, category: tab, type: label, brand: brand?.name ?? group.brand, origin: brand?.origin });
+      }
+      continue;
+    }
     const brand = BRANDS[slug];
     if (!brand) continue;
     const { categories, items: all } = brand.products;
@@ -153,12 +196,13 @@ export function categoryProducts(path, name) {
   let categories = [...tabs.values()];
   if (POD_PAGES.has(path)) {
     for (const item of items) {
+      if (item.category === PANELS) continue;
       const size = podSize(item.name);
       item.category = size.key;
       item.type = size.label;
     }
-    categories = POD_SIZES.filter((t) => items.some((i) => i.category === t.key));
-    const order = POD_SIZES.map((t) => t.key);
+    categories = [tabs.get(PANELS), ...POD_SIZES].filter((t) => t && items.some((i) => i.category === t.key));
+    const order = [PANELS, ...POD_SIZES.map((t) => t.key)];
     items.sort((a, b) => order.indexOf(a.category) - order.indexOf(b.category));
   }
 

@@ -1,13 +1,16 @@
 import { useState } from 'react';
 import { useParallax } from '../lib/parallax.js';
 
-/** Default length for the site's compact FAQ sections. */
-const MAX_FAQS = 5;
+/** Questions listed at first; a longer list gets a button that shows the rest. */
+const MAX_FAQS = 6;
 
 /**
  * The FAQ band shared by the brand and category pages: copy on the left over a
  * drifting photo, questions on the right that open one at a time.
  * `items` are {q, a}; an answer may be a string or rich content.
+ *
+ * Every question and answer is always in the HTML and only CSS hides it, so
+ * search engines and AI assistants, which never click, can read them all.
  */
 export default function FaqSection({
   eyebrow = 'FAQ',
@@ -18,6 +21,7 @@ export default function FaqSection({
   limit = MAX_FAQS,
 }) {
   const [open, setOpen] = useState(null);
+  const [showAll, setShowAll] = useState(false);
   const layer = useParallax(0.2);
 
   return (
@@ -36,8 +40,11 @@ export default function FaqSection({
           {intro && <p>{intro}</p>}
         </div>
         <div className="brand-faq-list">
-          {items.slice(0, limit).map((item, i) => (
-            <div className={`brand-faq-item ${open === i ? 'open' : ''}`.trim()} key={item.q}>
+          {items.map((item, i) => (
+            <div
+              className={`brand-faq-item ${open === i ? 'open' : ''} ${i >= limit && !showAll ? 'is-extra' : ''}`.replace(/\s+/g, ' ').trim()}
+              key={item.q}
+            >
               <button
                 type="button"
                 aria-expanded={open === i}
@@ -49,9 +56,14 @@ export default function FaqSection({
                   <path d="M12 8v8M8 12h8" className="plus-bar" />
                 </svg>
               </button>
-              {open === i && <p>{item.a}</p>}
+              <p>{item.a}</p>
             </div>
           ))}
+          {items.length > limit && !showAll && (
+            <button type="button" className="brand-faq-more" onClick={() => setShowAll(true)}>
+              Show all {items.length} questions
+            </button>
+          )}
         </div>
       </div>
     </section>

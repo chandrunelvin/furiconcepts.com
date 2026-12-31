@@ -30,7 +30,8 @@ export default function ProductExplorer({ products, brand, category: outerCatego
   const setCategory = onCategory ?? setInnerCategory;
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState('featured');
-  const [showAll, setShowAll] = useState(false);
+  // the HTML written at build time carries every product; visitors get two rows
+  const [showAll, setShowAll] = useState(import.meta.env.SSR);
   const [enquiry, setEnquiry] = useState(null);
   const urlSynced = useRef(false);
   const [narrow, setNarrow] = useState(false);
@@ -224,7 +225,7 @@ export default function ProductExplorer({ products, brand, category: outerCatego
             <div className="brand-grid">
               {shown.map((p) => (
                 <button type="button" className="brand-card" key={p.id} title={p.name} onClick={() => setEnquiry(p)}>
-                  <span className="brand-card-media">
+                  <span className={`brand-card-media ${p.photo ? 'is-photo' : ''}`.trim()}>
                     <img src={p.image} alt={`${p.name} — ${p.type}`} loading="lazy" />
                   </span>
                   <span className="brand-card-label">

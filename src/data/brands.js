@@ -232,36 +232,24 @@ export const BRANDS = {
       image: '/images/cavaletti/faq-bg.webp',
       items: [
         {
-          q: 'Where can I buy Cavaletti office chairs in Dubai, India, Singapore, and Oman?',
-          a: 'You can purchase genuine Cavaletti office chairs through FurniConcepts, a trusted supplier delivering across Dubai, India, Singapore, and Oman with full project support.',
+          q: 'Which Cavaletti chair is best for long working hours?',
+          a: 'Idea, Aura and the flagship Vélo are designed for all-day comfort, with strong back support and adjustable mechanisms.',
         },
         {
-          q: 'What are the benefits of Cavaletti ergonomic chairs?',
-          a: 'Cavaletti chairs are designed with advanced ergonomic features such as lumbar support, adjustable height, and tilt mechanisms. These help improve posture, reduce back pain, and increase productivity.',
+          q: 'How long is the Cavaletti warranty?',
+          a: 'Six years against manufacturing defects, across all lines.',
         },
         {
-          q: 'Are Cavaletti chairs suitable for corporate offices?',
-          a: 'Yes, Cavaletti chairs are ideal for corporate offices, coworking spaces, conference rooms, and executive environments due to their durability and modern design.',
+          q: 'Can I choose my own fabric and colour?',
+          a: 'Yes. Upholstery, colours and configurations can be customised to suit your office.',
         },
         {
-          q: 'Does FurniConcepts provide bulk orders for office furniture?',
-          a: 'Yes, FurniConcepts specializes in bulk supply of Cavaletti furniture for corporate offices, educational institutions, and commercial projects.',
+          q: 'What\'s the difference between Directive and Operative chairs?',
+          a: 'Directive chairs are built for leadership offices; Operative chairs are for everyday desk work.',
         },
         {
-          q: 'Can I customize Cavaletti chairs?',
-          a: 'Yes, Cavaletti chairs can be customized with different upholstery materials, colors, and configurations based on your workspace requirements.',
-        },
-        {
-          q: 'What types of Cavaletti seating solutions are available?',
-          a: 'Cavaletti offers ergonomic task chairs, executive chairs, lounge seating, training chairs, and collaborative seating systems.',
-        },
-        {
-          q: 'Do you provide installation services?',
-          a: 'Yes, FurniConcepts provides end-to-end services including space planning, delivery, installation, and after-sales support.',
-        },
-        {
-          q: 'Why choose FurniConcepts for Cavaletti furniture?',
-          a: 'FurniConcepts is a trusted multi-brand supplier offering genuine products, expert consultation, competitive pricing, and reliable service across multiple countries.',
+          q: 'How do I know a Cavaletti chair is genuine?',
+          a: 'Buy from an authorised dealer and ask for the product certificates. We provide them on request.',
         },
       ],
     },

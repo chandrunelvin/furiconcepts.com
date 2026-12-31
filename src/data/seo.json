@@ -50,7 +50,7 @@
   "meta": [
    {
     "name": "description",
-    "content": "Furniconcepts provides premium office furniture including ergonomic seating, desks & workstations across Dubai, India & Singapore."
+    "content": "Furniconcepts supplies and installs furniture for offices, schools, hospitals, hotels and auditoriums in Dubai and across the UAE. Since 1995."
    },
    {
     "property": "og:title",
@@ -58,7 +58,7 @@
    },
    {
     "property": "og:description",
-    "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
+    "content": "Furniconcepts supplies and installs furniture for offices, schools, hospitals, hotels and auditoriums in Dubai and across the UAE. Since 1995."
    },
    {
     "property": "og:type",
@@ -172,52 +172,6 @@
       "item": "https://furniconcepts.com/acoustic-pods.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Musepod or Zumbooth?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Musepod leads on sustainable materials and flexible sizes. Zumbooth leads on smart sensors and certified air quality."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How much noise do pods block?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Musepod blocks up to 30dB."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Are they eco-certified?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Zumbooth is GREENGUARD certified, and Musepod uses FSC-certified boards."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Pod or panel?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "A pod gives full privacy. Panels reduce noise across the room at a lower cost."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do pods have ventilation?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Zumbooth has sensor-controlled ventilation."
-      }
-     }
-    ]
    }
   ]
  },
@@ -266,54 +220,7 @@
     "content": "Acoustic wall and ceiling panels for offices, meeting rooms and auditoriums in Dubai and across the UAE. Planning, supply and installation."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What is an acoustic pod?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "An acoustic pod is a sound-insulated enclosure used for focused work, calls, or meetings inside larger shared spaces."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Are office phone booths soundproof?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Office phone booths reduce external noise significantly and improve privacy, though performance depends on the booth design and acoustic specification."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What is the cost of acoustic pods in Dubai?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Pricing depends on the pod's size, finish and features. Contact us for a quotation for your project."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do acoustic panels reduce noise?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, acoustic panels reduce echo and improve sound quality, but they do not provide the same enclosed privacy as pods or booths."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Which is better: pods or panels?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Pods are better for privacy and enclosed work, while panels are better for broader ambient noise control and speech clarity."
-      }
-     }
-    ]
-   }
-  ]
+  "jsonld": []
  },
  "/airport-seating.php": {
   "live": "/airport-seating.php",
@@ -324,54 +231,7 @@
     "content": "Beam seating, lounge seating and recliners for airports, metro stations and waiting areas in Dubai, Abu Dhabi and across the UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What types of airport seating do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Beam seating, lounge seating and recliners."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Where in an airport is seating used?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "In departure lounges, boarding gates, baggage halls, transit areas and VIP lounges."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What is airport seating made from?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Mostly metal frames with hard-wearing seats that are easy to clean. The exact materials depend on the model."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can airport seating be customised?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We plan the seat type, number of seats and layout around your terminal."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you have airport seating in stock in Dubai?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, we have Leadcom seating that ships from Dubai stock. Contact us to check the model and quantity you need."
-      }
-     }
-    ]
-   }
-  ]
+  "jsonld": []
  },
  "/auditorium-seating.php": {
   "live": "/auditorium-seating.php",
@@ -441,52 +301,6 @@
       "item": "https://www.furniconcepts.com/auditorium-seating.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Fixed or retractable, which do I need?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fixed seating gives you maximum capacity and durability. Retractable seating lets one room do many jobs, with a more involved installation."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What is telescopic seating?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Seating mounted on platforms that fold and stack against a wall, turning a seated hall into open floor space."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What seat pitch do you use?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "22 inches centre to centre, to get the most seats within legal spacing."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How long does it take?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Retractable systems take 40–45 days, or 15–18 days for premium UAE projects."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you supply seating for an opening date?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Dubai warehouse stock supports 7-day delivery."
-      }
-     }
-    ]
    }
   ]
  },
@@ -553,52 +367,6 @@
       "position": 3,
       "name": "Audia Italia",
       "item": "https://www.furniconcepts.com/audiaitalia.php"
-     }
-    ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Which Audia Italia collection is best for a university lecture hall?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Ateneo was designed for academic auditoriums. If the hall also hosts events, Antea gives you more seat options within the same look."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can the seating follow curved rows or fit into corners?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. The Vesta collection includes corner (Angolare) and recessed (Pozzetto) versions for irregular layouts."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is Audia Italia seating fire-resistant?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. The upholstery materials are fire-resistant, which helps venues meet safety requirements."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Will I see the layout before placing an order?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We prepare a 3D layout plan so you can review spacing and sightlines first."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you install the seating?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Our team manages delivery, installation and after-sales service."
-      }
      }
     ]
    }
@@ -672,51 +440,6 @@
         "position": 3,
         "name": "Bestuhl",
         "item": "https://www.furniconcepts.com/bestuhl.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Is the Bestuhl J17 good for back pain?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "The J17 is designed to support good posture over long hours, with adjustable seat depth, lockable recline and a breathable mesh back. For medical advice, please speak to a health professional."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What's the difference between the J1 and J17?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "The J17 adds three lockable recline positions, 3-way adjustable armrests and seat-depth adjustment."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What warranty comes with Bestuhl chairs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Three years against defects, plus a 30-day free return policy."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I use a Bestuhl chair at home?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The J1 and J17 are built for both home and office use."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Bestuhl make meeting room furniture?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The F.A.T10 conference and lecture table is its award-winning option."
-        }
        }
       ]
      }
@@ -793,52 +516,6 @@
       "item": "https://www.furniconcepts.com/broad-power.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Can one monitor arm hold two screens?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Broad Power offers single, dual and multi-monitor arms."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Will a monitor arm fit my desk?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Most desk edges are covered by the clamp or grommet mount options. Share your desk details and we'll confirm the right fit."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How do I stop cables tangling on a sit-stand desk?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "A height-adjustable Cable Spine moves with the desk and keeps cables neatly bundled."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you add power sockets to our meeting table?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Broad Power's desk power modules add power and data points directly into tables."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you handle large office rollouts?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We manage bulk orders, delivery and installation for full floors."
-      }
-     }
-    ]
    }
   ]
  },
@@ -912,51 +589,6 @@
         "item": "https://www.furniconcepts.com/cavaletti.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Cavaletti chair is best for long working hours?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Idea, Aura and the flagship Vélo are designed for all-day comfort, with strong back support and adjustable mechanisms."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "How long is the Cavaletti warranty?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Six years against manufacturing defects, across all lines."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I choose my own fabric and colour?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Upholstery, colours and configurations can be customised to suit your office."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What's the difference between Directive and Operative chairs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Directive chairs are built for leadership offices; Operative chairs are for everyday desk work."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "How do I know a Cavaletti chair is genuine?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Buy from an authorised dealer and ask for the product certificates. We provide them on request."
-        }
-       }
-      ]
      }
     ]
    }
@@ -1026,51 +658,6 @@
         "position": 3,
         "name": "Forma5",
         "item": "https://www.furniconcepts.com/forma5.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Does Forma5 make height-adjustable desks?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The MUVIT table is height-adjustable and pairs with the MUVIT Trolley and MUVIT Seat."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Which Forma5 chair is best for everyday desk work?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Touch, Skala and F25 are popular ergonomic choices for long working days."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I furnish a whole office with Forma5?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The range covers workstations, executive desks, meeting rooms, reception, storage and lounge areas."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Forma5 furniture eco-friendly?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Forma5 uses environmentally friendly materials across its chairs and desks."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you offer layout planning for Forma5 projects?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. We help plan the space, then handle delivery, installation and after-sales support."
-        }
        }
       ]
      }
@@ -1148,51 +735,6 @@
         "item": "https://www.furniconcepts.com/gebbwork.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Do Gebbwork meeting tables have built-in power?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Depending on size, they include one to five outlet boxes with metal covers."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can Gebbwork furnish our reception area?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The range includes high, low, angular and accessible counters, plus sideboards and lockable cabinets."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Which leg styles are available on executive desks?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Trestle, wood, frame foot and beam foot, each with a left or right credenza."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Furniconcepts an authorised Gebbwork dealer?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Our dealership certificate is available on request."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can we match furniture across several office locations?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Choosing one Gebbwork collection keeps every site consistent."
-        }
-       }
-      ]
      }
     ]
    }
@@ -1266,51 +808,6 @@
         "position": 3,
         "name": "Jwesys",
         "item": "https://www.furniconcepts.com/jwesys.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "What is telescopic seating?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Telescopic seating is tiered seating that retracts into a compact stack against a wall, turning a seated hall into open floor space."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Jwesys suitable for indoor stadiums?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Its retractable systems are built on steel frames for high-capacity, space-saving stands."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can we choose the seat colour and fabric?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Jwesys offers multiple upholstery materials, colours and seat styles."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Jwesys make hostel furniture?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, including beds, bunk beds, wardrobes, study desks and storage."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you maintain the seating after installation?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. After-sales service and maintenance are part of our support."
-        }
        }
       ]
      }
@@ -1388,51 +885,6 @@
         "item": "https://www.furniconcepts.com/leadcom.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "What seat pitch do Leadcom auditorium chairs use?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "A 22-inch centre-to-centre pitch, which helps you fit the maximum number of seats within legal spacing."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What is a Zero Wall cinema recliner?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "A recliner that doesn't need extra clearance behind it, such as the Gavino LS-816 and Galaxy LS-813C, so you can fit more rows."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "How quickly can Leadcom seating reach a UAE site?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "From our Dubai warehouse stock, delivery can be as fast as 7 days."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you have auditorium chairs with writing tablets?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, including Arcadia Elite Wood LS-20602W, Metropolis Plus LS-7603A-301 and Hampton LS-620T."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Leadcom seating available in Singapore?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, directly through our Singapore office."
-        }
-       }
-      ]
      }
     ]
    }
@@ -1506,51 +958,6 @@
         "position": 3,
         "name": "Libero Italy",
         "item": "https://www.furniconcepts.com/libero.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Libero Italy chair suits a CEO's office?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "High-back executive models such as Gatto HB, Udine HB, Viola High Back or High King."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can Libero Italy furniture be made to size?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Finishes, dimensions and configurations can be customised for your project."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Libero Italy suitable for hotel lobbies?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Lounge armchairs like Paris and Nora, and sofas like Verona and Virginia, suit lobbies and lounges."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you have benches for waiting areas?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, including the Apollo, Firenze, Prisma and Q9 benches."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I buy Libero Italy for my home?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Many pieces work equally well in homes and offices."
-        }
        }
       ]
      }
@@ -1628,51 +1035,6 @@
         "item": "https://www.furniconcepts.com/markant.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Do Markant sit-stand desks remember my preferred height?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Matrix and MOx desks have programmable height presets and silent motors."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What sizes does the Matrix PRO desk come in?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Widths from 120 to 200 cm at 80 cm deep, plus Corner, Duo and Wing versions."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Which Markant pod is best for private calls?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Skyhub pods come in 2, 4 and 6-person sizes; the 2-person version suits calls and one-to-ones."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What is the Zinn Smart Chair?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Markant's ergonomic chair that adjusts itself to your body weight and movement."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can Markant furniture reduce office noise?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Calma panels, Privacy Benches and acoustic 2-Store cabinets all help absorb sound."
-        }
-       }
-      ]
      }
     ]
    }
@@ -1746,51 +1108,6 @@
         "position": 3,
         "name": "Merryfair",
         "item": "https://www.furniconcepts.com/merryfair.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Merryfair chairs are the flagship models?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Wau, Zenit, Rookee and Aire."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is there a Merryfair chair for 24-hour operations?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The 24/Seven category is designed for round-the-clock use."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Merryfair make desks as well as chairs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, along with storage and system furniture."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Where is Merryfair furniture made?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "At Merryfair's own manufacturing facility in Malaysia."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Merryfair have gaming chairs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Gaming is one of its twelve seating categories."
-        }
        }
       ]
      }
@@ -1868,51 +1185,6 @@
         "item": "https://www.furniconcepts.com/musepod.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "How much noise does a Musepod block?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Up to 30dB, enough to keep calls private in a busy open office."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do I need building permission or construction work?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "No. Musepod pods are freestanding and plug-and-play."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is there ventilation inside the pod?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Dual air circulation keeps fresh air moving, and lighting switches on when you enter."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Which Musepod suits a small team meeting?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "The Quartet seats four; the Ensemble is larger and can include a Media Wall."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can we move the pods later?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The modular design allows pods to be reconfigured or relocated."
-        }
-       }
-      ]
      }
     ]
    }
@@ -1986,51 +1258,6 @@
         "position": 3,
         "name": "Nitrocare",
         "item": "https://www.furniconcepts.com/nitrocare.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Nitrocare bed is suitable for an ICU?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "The NITRO HB 8140, a height-adjustable bed with Trendelenburg positioning and CPR emergency release."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you supply hospital beds for home care?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The NITRO HB 7240 is a four-motor bed designed for home care."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is there seating for family members staying overnight?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Attendant chairs like the NCRF-1000 recline, and the Domino and Aria sofa beds convert for sleeping."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Nitrocare make dialysis chairs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, along with chemotherapy chairs and the NHS-870 dialysis stretcher."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Nitrocare furniture easy to keep clean?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. It uses antibacterial coatings and steel components designed for easy cleaning."
-        }
        }
       ]
      }
@@ -2108,51 +1335,6 @@
         "item": "https://www.furniconcepts.com/parin.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Is Parin furniture certified for hospitals?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Parin products carry CE, USFDA and ISO certifications."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I choose how automated an ICU bed is?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Parin offers fully motorised, semi-motorised and manual ICU beds to suit different budgets."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Where can I see Parin furniture in person?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "At our Chennai showroom, which has healthcare and institutional mock-ups."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Parin seating suitable for airports?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The Pelican and Pride beam seating systems are built for busy waiting areas."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you sell Parin to individual buyers?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Alongside bulk B2B orders, we supply retail and home-office customers."
-        }
-       }
-      ]
      }
     ]
    }
@@ -2226,51 +1408,6 @@
         "position": 3,
         "name": "Safe Lockers",
         "item": "https://www.furniconcepts.com/safe-lockers.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "How long will a fireproof safe protect my documents?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Safe Lockers fireproof models are rated for 1 hour or 2 hours."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I open a safe with my fingerprint?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Fingerprint locks are available on gun, residential and watch winder safes."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you have safes for hotel rooms?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, with digital screen and key access."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What's the largest watch winder safe you offer?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "A full-height model measuring 1700 x 700 x 600 mm, weighing 275 kg."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can you build a safe for a specific space?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The custom DZ series is made for project-specific layouts."
-        }
        }
       ]
      }
@@ -2348,51 +1485,6 @@
         "item": "https://www.furniconcepts.com/scab.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Scab Italy chairs can be used outdoors?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "DRESS CODE Glam and Smart, Lisa Outdoor, Ginevra and Isy & You are all designed for outdoor use."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Will Scab outdoor furniture fade in strong sun?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "The outdoor range uses UV-resistant resin and aluminium designed to resist fading."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Are Scab chairs stackable?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Many models, including Ginevra, stack for easy storage."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What bar stool height do I need?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Most Scab stools come in two heights: about 65 cm for kitchen counters and 75–80 cm for bar counters."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you supply matching tables?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. We can provide custom Scab dining and meeting tables to suit your space."
-        }
-       }
-      ]
      }
     ]
    }
@@ -2468,51 +1560,6 @@
         "item": "https://www.furniconcepts.com/worklyf.php"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Which Worklyffe tables suit a training room?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Barron, Delta, Hurry Up and Let's Go, plus fixed seminar room tables."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What is the Intellect Wave Desk?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "A curved student desk designed for group-based learning layouts."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Worklyffe suitable for bulk orders?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. The range is built around B2B project supply for full offices and training centres."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Worklyffe offer private seating for calls?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, the enclosed Snug Booth."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you provide support after installation?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. We offer ongoing support and maintenance."
-        }
-       }
-      ]
      }
     ]
    }
@@ -2586,51 +1633,6 @@
         "position": 3,
         "name": "Zumbooth",
         "item": "https://www.furniconcepts.com/zumbooth.php"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "How does a Zumbooth stay comfortable inside?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Sensors switch on lighting and ventilation automatically when the booth is occupied."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I charge my laptop inside the booth?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Every booth has built-in power outlets."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is there a two-person option?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes, the Zumbooth Duo."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can we move the booth if our layout changes?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Zumbooth is designed to be easy to relocate."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What warranty comes with Zumbooth?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Every booth has a 2-year warranty."
-        }
        }
       ]
      }
@@ -2734,7 +1736,7 @@
     "description": "Discover Contact Furniconcepts Dubai by Furniconcepts – modern office furniture solutions in Dubai & UAE.",
     "contactPoint": {
      "@type": "ContactPoint",
-     "telephone": "+971-XXXXXXX",
+     "telephone": "+971 4 257 9447",
      "contactType": "Customer Service",
      "areaServed": "AE",
      "availableLanguage": [
@@ -2836,32 +1838,7 @@
     "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Audia Italia",
-    "url": "https://furniconcepts.com/audiaitalia-profiles.php",
-    "image": "https://furniconcepts.com/images/audiaitalia-profiles.jpg",
-    "description": "Discover Audia Italia by Furniconcepts – premium Italian office furniture, seating solutions, and modern workspace products for corporate environments.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Audia Italia"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/audiaitalia-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/cavaletti": {
   "live": "/cavaletti-profiles.php",
@@ -2900,32 +1877,7 @@
     "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Modern Office Furniture Suppliers UAE",
-    "url": "https://furniconcepts.com/cavaletti-profiles.php",
-    "image": "https://furniconcepts.com/images/cavaletti/BANNER-INFERIOR-LEAD-MING-AURA.png",
-    "description": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai and UAE.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Furniconcepts"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/cavaletti-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/dogus": {
   "live": "/dogus-profiles.php",
@@ -3957,32 +2909,7 @@
     "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Gebbwork",
-    "url": "https://furniconcepts.com/gebbwork-profiles.php",
-    "image": "https://furniconcepts.com/images/gebbwork/6720cfa6d94af.jpg",
-    "description": "Discover Gebbwork by Furniconcepts – premium office furniture, workspace solutions, and ergonomic seating for modern workplaces.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Gebbwork"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/gebbwork-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/jwesys": {
   "live": "/jwesys-profiles.php",
@@ -4021,32 +2948,7 @@
     "content": "Discover Jwesys by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Jwesys",
-    "url": "https://furniconcepts.com/jwesys.php",
-    "image": "https://furniconcepts.com/images/jwesys/main-slider-03.png",
-    "description": "Discover Jwesys by Furniconcepts – innovative workspace, office furniture, and commercial interior solutions.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Jwesys"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/jwesys.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/leadcom": {
   "live": "/leadcom-profiles.php",
@@ -4085,32 +2987,7 @@
     "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Modern Office Furniture Suppliers UAE",
-    "url": "https://furniconcepts.com/leadcom-profiles.php",
-    "image": "https://furniconcepts.com/images/leadcom/banner-3-1.jpg",
-    "description": "Discover modern office furniture solutions by Furniconcepts, including Leadcom seating and workspace solutions for offices in Dubai, UAE, and international markets.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Leadcom"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/leadcom-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/markant": {
   "live": "/markant-profiles.php",
@@ -4149,32 +3026,7 @@
     "content": "Download Markant catalogues and brochures for acoustic pods, workstations and office furniture, supplied by Furniconcepts in Dubai, India and Singapore."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Markant",
-    "url": "https://furniconcepts.com/markant-profiles.php",
-    "image": "https://furniconcepts.com/images/Markant/IMG_4944.jpg",
-    "description": "Discover Markant by Furniconcepts – premium office furniture, workspace solutions, and ergonomic seating for modern workplaces.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Markant"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/markant-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/nitrocare": {
   "live": "/nitrocare-profiles.php",
@@ -4213,32 +3065,7 @@
     "content": "Discover Nitrocare by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Nitrocare",
-    "url": "https://furniconcepts.com/nitrocare.php",
-    "image": "https://furniconcepts.com/images/nitrocare/_lumi1669058148.jpg",
-    "description": "Discover Nitrocare by Furniconcepts – healthcare furniture, hospital furniture, medical equipment, and patient care solutions.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Nitrocare"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/nitrocare.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/parin": {
   "live": "/parin-profiles.php",
@@ -4373,32 +3200,7 @@
     "content": "Download Scab Italy catalogues for Italian designer chairs, lounge and outdoor seating, supplied by Furniconcepts in Dubai, India and Singapore."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Scab",
-    "url": "https://furniconcepts.com/scab.php",
-    "image": "https://furniconcepts.com/assets/images/product/scab/scab-news-stand-cover-835x0-c-default.webp",
-    "description": "Discover Scab by Furniconcepts – premium furniture and seating solutions from Italy.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Scab"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/scab.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/versalink": {
   "live": "/versalink-profiles.php",
@@ -4437,32 +3239,7 @@
     "content": "Discover Modern Office Furniture Suppliers UAE by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Versalink",
-    "url": "https://furniconcepts.com/versalink-profiles.php",
-    "image": "https://furniconcepts.com/images/versalink/6720cfa6d94af.jpg",
-    "description": "Discover Versalink by Furniconcepts – innovative office furniture, workspace solutions, and ergonomic seating for modern workplaces.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Versalink"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/versalink-profiles.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/download-profiles/worklyffe": {
   "live": "/worklyf-profiles.php",
@@ -4501,32 +3278,7 @@
     "content": "Discover Worklyffe by Furniconcepts – modern office furniture solutions in Dubai & UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Worklyffe",
-    "url": "https://furniconcepts.com/worklyf.php",
-    "image": "https://furniconcepts.com/images/worklyf/ZekerModularSeating_Curvilinear_Linear_Corner_Ctable_SingleSided_Display.png",
-    "description": "Discover Worklyffe by Furniconcepts – modern office furniture solutions in Dubai and UAE.",
-    "brand": {
-     "@type": "Brand",
-     "name": "Furniconcepts"
-    },
-    "offers": {
-     "@type": "Offer",
-     "url": "https://furniconcepts.com/worklyf.php",
-     "priceCurrency": "AED",
-     "price": "0",
-     "description": "Contact for pricing",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@type": "Organization",
-      "name": "Furniconcepts"
-     }
-    }
-   }
-  ]
+  "jsonld": []
  },
  "/hospital-furniture.php": {
   "live": "/hospital-furniture.php",
@@ -4594,52 +3346,6 @@
       "position": 3,
       "name": "Healthcare Furniture",
       "item": "https://www.furniconcepts.com/hospital-furniture.php"
-     }
-    ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Hospital beds, stretchers, trolleys, ICU furniture and exam chairs."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What awards has Nitrocare won?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Red Dot, German Design Award, iF Design Award, Good Design Award and more."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you have ICU beds?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, the NITRO HB 8140."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What is a Trendelenburg bed?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "A bed that tilts head-down, used during certain procedures and emergencies."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is home care furniture available?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, the NITRO HB 7240."
-      }
      }
     ]
    }
@@ -4713,52 +3419,6 @@
       "item": "https://furniconcepts.com/hotel-furniture-manufacturers.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Which brands do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "SCAB Italy and Worklyffe."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you furnish a whole hotel?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, from lobby to poolside."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you furnish outdoor and pool areas?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, including umbrella systems."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply restaurants?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, restaurants and bars are part of our hospitality work."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is hotel furniture different from cruise furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Cruise furniture needs marine-grade steel, IMO/SOLAS compliance and salt-resistant finishes. We supply both."
-      }
-     }
-    ]
    }
   ]
  },
@@ -4828,52 +3488,6 @@
       "position": 3,
       "name": "Lounge Seating",
       "item": "https://furniconcepts.com/lounge-seating.php"
-     }
-    ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Which brands do you use?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "SCAB Italy and Worklyffe."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is lounge seating just for hotels?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "No. It works just as well in offices, coworking spaces and cafés."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can lounge seating work in an office?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, especially in breakout and reception areas."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply modular sofas?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, including the Sofa Vortex."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is modular seating better?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It's easier to rearrange as your needs change."
-      }
      }
     ]
    }
@@ -5008,108 +3622,6 @@
     },
     "url": "https://www.furniconcepts.com/marine-cruise-ship-furniture.php",
     "description": "Marine furniture uses marine-grade stainless steel and salt-resistant finishes, and ship furniture must meet IMO and SOLAS safety requirements."
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What does marine grade mean for furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It means the materials and finishes are chosen to resist salt, moisture and UV. For metal frames, that usually means marine-grade stainless steel with a protective finish."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you build to IMO and SOLAS requirements?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Our ship furniture is designed to meet IMO and SOLAS safety requirements. Send your class society’s specification and we will confirm what applies."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply yachts and small boats?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your brief with drawings or photos. We will tell you clearly what we can build for your vessel."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you make custom pieces?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. The Marlin Custom Cruise Umbrella is an example of our custom engineering. Share drawings for other pieces and we will review them."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How do I choose between stainless steel and teak?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Stainless steel suits salt-exposed frames and fittings. Teak suits decks and tables where a natural finish matters and maintenance is planned. Many vessels use both."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you match furniture to existing deck fixings in a refit?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send photos and measurements of the current layout and we will review them."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can seating and umbrellas be quoted together?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We can quote seating, tables and shade for the same deck in one enquiry."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How are cushions and fabrics chosen?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "By area. Sun decks need UV-stable fabric, and wet areas need quick-drying materials. Tell us the area and we will advise."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What should I send to get an accurate quote?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Vessel type, drawings, quantities, standards, finishes, delivery port and target date."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How long does a marine order take?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It depends on the items and quantities. We confirm the timeline in your quote."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you serve Abu Dhabi as well as Dubai?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your delivery port and project location with your enquiry."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How do I request a quote?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Use the contact form, email letstalk@furniconcepts.com or call +971 50 378 2215."
-      }
-     }
-    ]
    }
   ]
  },
@@ -5195,204 +3707,6 @@
     },
     "url": "https://www.furniconcepts.com/military-defence-furniture.php",
     "description": "Defence furniture is built for continuous use, strict specifications and secure sites. Furniconcepts supplies control room workstations, ergonomic seating, briefing hall seating and secure storage in the UAE."
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Do you supply furniture for military and defence facilities?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your brief or tender, and we will confirm in writing what we can supply."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What can you supply for a control or operations room?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Desks, sit-stand desks, ergonomic chairs, and Broad Power monitor arms and cable management for multi-screen workstations. For purpose-built consoles, send drawings and we will confirm what we can supply."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Which chairs suit long shifts?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Chairs with synchro-tilt, adjustable lumbar support, armrests and seat depth adjustment suit long shifts. We will recommend options from Cavaletti, Forma5, Merryfair, Bestuhl and Jwesys for your use."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can desks change height during a shift?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Markant sit-stand desks have silent motors and programmable height presets."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How do you keep cables under control?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Broad Power cable spines route and hide cabling vertically, and they adjust with the desk height."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you supply multi-monitor setups?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Broad Power monitor arms come in single, dual and multi-monitor configurations."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What seating do you offer for briefing halls?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fixed seating from Leadcom and Audia Italia, and retractable seating where a hall needs to convert."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you supply seating for parade grounds or stands?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We supply stand seating through Jwesys and Leadcom."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply safes and vault doors?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Safe Lockers covers fireproof safes, gun safes, business safes, vault doors and custom safes."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What fire ratings do your safes have?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fireproof models are available with one-hour and two-hour fire ratings."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do your safes support fingerprint access?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fingerprint locking is available on several models, including gun safes."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you make a custom safe for our site?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. The DZ series covers custom-made safes for project-specific requirements."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you work to a government tender?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send the tender documents and we will tell you what we can quote against."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do your products meet specific military standards?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "We do not claim any military standard on this page. Send the standard you need and we will check what documentation exists for each product."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you hold ISO certification?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Furniconcepts holds ISO 9001:2015 certification covering how projects are scoped, manufactured and delivered."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you supply accommodation and mess furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your layout and quantities, and we will tell you what we can quote."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is installation included?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Tell us whether you need installation or supply only. We confirm this in your quote."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can your installers work on restricted sites?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your access and clearance requirements with the brief, and we will plan around them."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you replace or top up existing furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send photos, quantities and the current model if you know it, and we will review."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply historic campaign furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "No. Our range is for working facilities. Replica campaign furniture is a separate specialist category."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you serve Abu Dhabi, Dubai and other emirates?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send your delivery site and we will confirm."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How long does an order take?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It depends on the items and quantity. We confirm the timeline in your quote."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What documents can you provide?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Product documents vary by brand. Tell us what your file needs and we will confirm what we can provide."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How do I request a quote?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Send the brief above through the contact form, email letstalk@furniconcepts.com or call +971 50 378 2215."
-      }
-     }
-    ]
    }
   ]
  },
@@ -5464,52 +3778,6 @@
       "item": "https://furniconcepts.com/office-furniture.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Which brands do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Gebbwork, Markant, Cavaletti, Forma5, Worklyffe, Broad Power, Versalink and Safe Lockers."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What makes a chair ergonomic?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Adjustable lumbar support, armrests, headrest and seat depth. Synchro-tilt on higher-end chairs reduces spinal pressure when you recline."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you have sit-stand desks?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, Markant's Matrix and MOx."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Are sit-stand desks worth it?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "They encourage movement and posture changes through the day, which is why many hybrid and health-focused offices choose them."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can furniture be customised?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, including desk height, chair selection and add-ons like monitor arms."
-      }
-     }
-    ]
    }
   ]
  },
@@ -5522,54 +3790,7 @@
     "content": "Cantilever, centre-pole and Marlin custom umbrellas for hotels, pool decks and restaurants in Dubai and across the UAE."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Which umbrella works best in the UAE?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Choose strong UV protection and heat-ready fabrics and frames. Cantilever umbrellas are popular on pool decks and terraces because the pole sits to one side and keeps the layout clear."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply umbrellas for hotels, restaurants and hospitals?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Furniconcepts supplies umbrellas for hotels, resorts, restaurants, cafés, rooftop venues, hospitals and campuses."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can umbrellas be customized for branding?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Umbrellas can be customized in size, colour, canopy fabric, structure and branding to suit each project."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Where in the UAE do you deliver?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "We supply and install commercial umbrellas in Dubai, Abu Dhabi, Sharjah and every other emirate."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you handle installation?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Furniconcepts coordinates supply planning and installation for commercial umbrella projects."
-      }
-     }
-    ]
-   }
-  ]
+  "jsonld": []
  },
  "/projects": {
   "live": "/projects/index.php",
@@ -5692,52 +3913,6 @@
       "item": "https://www.furniconcepts.com/school-furniture.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What products do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Teachease and Educomfort Pro chairs, plus modular desk systems."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is the furniture reconfigurable?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, for both row and group layouts."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Why choose modular classroom furniture?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It lets teachers switch between rows, groups and open layouts to suit each lesson."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply training institutes?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, with space-saving, stackable seating."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply auditorium seating for schools?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes, see Auditorium Seating."
-      }
-     }
-    ]
    }
   ]
  },
@@ -5809,62 +3984,16 @@
       "item": "https://www.furniconcepts.com/stadium-seating.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What types do you supply?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fixed, bleacher, retractable and VIP seating."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How much does it cost?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "It depends on the seating type, quantity and finish. Contact us for a quotation for your venue."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What's the cheapest stadium seating?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Bleacher or bench seating, which gives the most capacity per square metre."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Which brands do you use?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Jwesys and Leadcom."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Fixed or retractable?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Fixed costs less per seat at scale. Retractable costs more but frees up the floor."
-      }
-     }
-    ]
    }
   ]
  },
  "/telescopic-cinema-seating-manufacturer-dubai.php": {
   "live": "/telescopic-cinema-seating-manufacturer-dubai.php",
-  "title": "Telescopic Cinema Seating Manufacturer in Dubai | Furniconcepts",
+  "title": "Telescopic & Retractable Seating Supplier Dubai | Furniconcepts",
   "meta": [
    {
     "name": "description",
-    "content": "Furniconcepts delivers high-quality telescopic cinema seating in Dubai and the UAE with retractable seating systems, auditorium seating, turnkey execution, and expert installation."
+    "content": "Telescopic and retractable seating for schools, sports halls and theatres in Dubai and across the UAE. Planned, supplied, installed and maintained."
    },
    {
     "name": "keywords",
@@ -5880,11 +4009,11 @@
    },
    {
     "property": "og:title",
-    "content": "Telescopic Cinema Seating Manufacturer in Dubai | Furniconcepts"
+    "content": "Telescopic & Retractable Seating Supplier Dubai | Furniconcepts"
    },
    {
     "property": "og:description",
-    "content": "Explore retractable cinema seating systems, auditorium seating, and custom telescopic platforms from Furniconcepts for Dubai and the UAE."
+    "content": "Telescopic and retractable seating for schools, sports halls and theatres in Dubai and across the UAE. Planned, supplied, installed and maintained."
    },
    {
     "property": "og:site_name",
@@ -5896,53 +4025,14 @@
    },
    {
     "name": "twitter:title",
-    "content": "Telescopic Cinema Seating Manufacturer in Dubai | Furniconcepts"
+    "content": "Telescopic & Retractable Seating Supplier Dubai | Furniconcepts"
    },
    {
     "name": "twitter:description",
-    "content": "Advanced retractable seating systems for cinemas, auditoriums, and multi-purpose venues across Dubai and the UAE."
+    "content": "Telescopic and retractable seating for schools, sports halls and theatres in Dubai and across the UAE. Planned, supplied, installed and maintained."
    }
   ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "What is telescopic seating?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Telescopic seating is a retractable seating system used to create flexible venue layouts by allowing seat rows to fold and stack when not in use."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you provide customization?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. Furniconcepts offers custom retractable seating solutions based on venue layout, finish requirements, audience capacity, and branding needs."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you offer maintenance?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. AMC and maintenance support are available to help preserve long-term performance and smooth operation."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "What is the delivery timeline in the UAE?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Typical production takes 40-45 days. UAE delivery is generally 15-18 days, depending on project scope."
-      }
-     }
-    ]
-   }
-  ]
+  "jsonld": []
  },
  "/brands/penworkers": {
   "live": "/brands/penworkers",
@@ -6021,59 +4111,6 @@
         "position": 3,
         "name": "Penworkers",
         "item": "https://www.furniconcepts.com/brands/penworkers"
-       }
-      ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Who is Penworkers?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Penworkers is a Mumbai seating company that has been making fixed public seating for four generations. Its range covers cinema, auditorium, stadium, telescopic, recliner and classroom seating."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What does Penworkers make?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Cinema chairs, recliners and sofa seating, auditorium seating, stadium seating, telescopic seating and classroom seating."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Does Penworkers make recliners for home theatres?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Penworkers lists recliners and home theatre seating among its ranges."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I get custom designs?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Penworkers says it customises chairs. Tell us what you need and we will check what can be made."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Has Penworkers supplied stadiums?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Penworkers lists several major Indian stadiums among its projects."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Where can I buy genuine Penworkers seating?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Through Furniconcepts. Send us your project details and we will respond with a plan and a quote."
-        }
        }
       ]
      }
@@ -6165,59 +4202,6 @@
         "item": "https://www.furniconcepts.com/brands/versalink"
        }
       ]
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Where is Versalink made?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Versalink is a Malaysian company based in Klang. It has designed and made system furniture since 1991."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "What does Versalink make?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "System furniture, which includes desks, workstations and storage. It also offers workspace planning."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Is Versalink a good choice for a startup?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "It is our budget-friendly option, which suits startups and offices that need to set up quickly at a sensible cost."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Can I match Versalink desks with chairs from another brand?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Many customers pair Versalink desks and storage with ergonomic chairs from Cavaletti, Bestuhl, Merryfair or Forma5."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Do you supply Versalink in Singapore and India?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Yes. Furniconcepts supplies Versalink in Dubai, India and Singapore."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Where can I buy genuine Versalink furniture?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Through Furniconcepts. Send us your project details and we will respond with a layout and a quote."
-        }
-       }
-      ]
      }
     ]
    }
@@ -6253,28 +4237,6 @@
       "item": "https://www.furniconcepts.com/cafe-furniture.php"
      }
     ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Can I use the same chairs inside and outside?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Many Scab Italy models are made for both. Tell us where the chairs will stand, and we will confirm the right model."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Do you supply one cafe or a chain?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Both. For several branches, we keep the same models and finishes on file for the next opening."
-      }
-     }
-    ]
    }
   ]
  },
@@ -6306,28 +4268,6 @@
       "position": 2,
       "name": "Carpets",
       "item": "https://www.furniconcepts.com/carpets.php"
-     }
-    ]
-   },
-   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-     {
-      "@type": "Question",
-      "name": "Do you install the carpet?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Yes. We measure, supply and install."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Can you replace a carpet in a working office?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Tell us which areas are in use. We will plan the work floor by floor or outside working hours."
-      }
      }
     ]
    }

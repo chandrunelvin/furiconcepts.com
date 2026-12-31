@@ -19,8 +19,12 @@ const REVEAL_GROUPS = [
   '.cat-intro > *',
   '.cat-head',
   '.cat-type',
+  '.cat-photo',
+  '.cat-split-media',
+  '.cat-work',
   '.cat-table-wrap, .cat-box, .cat-checklist',
   '.cat-project-copy > *, .cat-project-thumb',
+  '.cat-lead-copy, .cat-lead-photos',
   '.brand-faq-copy > *',
   '.brand-faq-item',
   '.cat-tile, .cat-badges li',
@@ -65,6 +69,7 @@ function Checklist({ items, small }) {
  *  default  – numbered cards
  *  brands   – partner cards led by a large logo
  *  media    – photo-topped cards
+ *  steps    – short numbered steps in one row
  *  region   – a photo behind the whole card, white text on a dark shade
  *  features – an icon strip, as on the brand pages
  */
@@ -119,8 +124,9 @@ function Cards({ items, style }) {
 }
 
 function Table({ columns, rows }) {
+  const prices = rows.every((r) => /^AED/.test(r[1]));
   return (
-    <div className="cat-table-wrap">
+    <div className={`cat-table-wrap ${prices ? 'is-prices' : ''}`.trim()}>
       <table className="cat-table">
         {columns.length > 0 && (
           <thead>
@@ -154,6 +160,42 @@ function Tiles({ items }) {
         <SmartLink href={l.href} className="cat-tile" key={l.href + l.label} aria-label={asLogos ? l.label : undefined}>
           {asLogos ? <img src={logos[i]} alt={`${l.label} logo`} loading="lazy" /> : <>{l.label} <Arrow size={14} /></>}
         </SmartLink>
+      ))}
+    </div>
+  );
+}
+
+/** A row of captioned photos. */
+function Photos({ items }) {
+  return (
+    <div className="cat-photos">
+      {items.map((p) => (
+        <figure className="cat-photo" key={p.image}>
+          <img src={p.image} alt={p.caption} loading="lazy" />
+          <figcaption>{p.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
+/** Finished projects, by slug: each one's first photo, and the whole card is the link. */
+function ProjectCards({ items }) {
+  return (
+    <div className="cat-works" style={{ '--n': items.length }}>
+      {items.map((p) => (
+        <Link to={`/projects/${p.slug}`} className="cat-work" key={p.slug}>
+          <span className="cat-work-media">
+            <img src={getProject(p.slug)?.media[0]} alt={`${p.title}, ${p.sub}`} loading="lazy" />
+          </span>
+          <span className="cat-work-label">
+            <span>
+              <span className="cat-work-title">{p.title}</span>
+              <span className="cat-work-sub">{p.sub}</span>
+            </span>
+            <Arrow size={14} />
+          </span>
+        </Link>
       ))}
     </div>
   );
@@ -196,6 +238,8 @@ function Block({ block: b }) {
         </ol>
       );
     case 'links': return <Tiles items={b.items} />;
+    case 'photos': return <Photos items={b.items} />;
+    case 'projects': return <ProjectCards items={b.items} />;
     case 'badges':
       return (
         <ul className="cat-badges">
@@ -372,14 +416,21 @@ function DeliveryBand({ columns, image }) {
   );
 }
 
-/** The featured project, drawn as a slide from the Projects page. */
+/**
+ * The featured project, drawn as a slide from the Projects page. On a page with
+ * only one project to show, the heading's `eyebrow` names the section and its
+ * `title` and `sub` describe the project.
+ */
 function ProjectBand({ blocks, hero }) {
   const href = blocks.find((b) => b.type === 'buttons')?.items[0]?.href ?? '/projects';
   const project = getProject(href.split('/').pop());
   const heading = blocks.find((b) => b.type === 'heading');
   const photos = blocks.find((b) => b.type === 'gallery').images;
-  const title = project?.title ?? heading.title.replace(/^Featured Project:\s*/, '');
-  const count = project?.media.length;
+  const section = heading.eyebrow;
+  const title = section ? heading.title : project?.title ?? heading.title.replace(/^Featured Project:\s*/, '');
+  const count = project?.media.length ?? 0;
+  const videos = project?.media.filter((m) => typeof m === 'object').length ?? 0;
+  const plural = (n, word) => n > 0 && `${n} ${word}${n > 1 ? 's' : ''}`;
   // skip the photo the page hero already uses
   const backdrop = [...(project?.media ?? []), ...photos].find((m) => typeof m === 'string' && m !== hero) ?? photos[0];
 
@@ -390,10 +441,11 @@ function ProjectBand({ blocks, hero }) {
       </div>
       <div className="wrap cat-project-inner">
         <div className="cat-project-copy">
-          <div className="proj-num">Featured Project</div>
-          <h2 className="proj-title"><Link to={href}>{title}</Link></h2>
+          {section
+            ? <><h2 className="proj-num">{section}</h2><h3 className="proj-title"><Link to={href}>{title}</Link></h3></>
+            : <><div className="proj-num">Featured Project</div><h2 className="proj-title"><Link to={href}>{title}</Link></h2></>}
           <div className="proj-sub">
-            {[project?.subtitle, count && `${count} Photos`].filter(Boolean).join(' · ')}
+            {[heading.sub ?? project?.subtitle, plural(count - videos, 'Photo'), plural(videos, 'Video')].filter(Boolean).join(' · ')}
           </div>
           {heading.body && <p className="cat-project-note"><Rich text={heading.body[0]} /></p>}
           <Link to={href} className="proj-view">View Project <Arrow size={14} /></Link>
@@ -544,8 +596,64 @@ function WhereToBuyBand({ w, name }) {
   );
 }
 
+/**
+ * A short section beside its photo (the heading's `image`), or beside its price
+ * list. Every other one is mirrored, so neighbours alternate sides.
+ */
+/**
+ * A project shown right under the page hero: light, with the photos beside
+ * the text, so it doesn't read as a second hero the way the band above does.
+ */
+function ProjectLead({ blocks }) {
+  const href = blocks.find((b) => b.type === 'buttons').items[0].href;
+  const project = getProject(href.split('/').pop());
+  const { eyebrow, title, sub } = blocks.find((b) => b.type === 'heading');
+  const photos = blocks.find((b) => b.type === 'gallery').images;
+  const videos = project.media.filter((m) => typeof m === 'object').length;
+  return (
+    <section className="section cat-sec is-alt cat-lead-project">
+      <div className="wrap cat-lead-grid">
+        <div className="cat-lead-copy">
+          <h2 className="eyebrow">{eyebrow}</h2>
+          {project.logo && <img className="cat-lead-logo" src={project.logo} alt={`${title} logo`} />}
+          <h3><Link to={href}>{title}</Link></h3>
+          <p>{sub}</p>
+          <p className="cat-lead-count">{project.media.length - videos} photos and {videos} videos</p>
+          <Link to={href} className="btn-primary">View Project <Arrow /></Link>
+        </div>
+        <Link to={href} className="cat-lead-photos" aria-label={`${title}, view the project`}>
+          {photos.map((src, i) => (
+            <span key={src}><img src={src} alt={`${title}, ${sub}: photo ${i + 1}`} loading="lazy" /></span>
+          ))}
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+function SplitSection({ blocks, alt }) {
+  const { image, imageFit, title } = blocks[0];
+  const table = image ? null : blocks.find((b) => b.type === 'table');
+  return (
+    <section className={`section cat-sec ${alt ? 'is-alt' : ''}`.trim()}>
+      <div className={`wrap cat-split ${alt && image ? 'is-flipped' : ''}`.trim()}>
+        <div className="cat-split-copy">
+          {blocks.filter((b) => b !== table).map((b, i) => <Block block={b} key={i} />)}
+        </div>
+        {image
+          ? <div className={`cat-split-media ${imageFit === 'contain' ? 'is-contain' : ''}`.trim()}><img src={image} alt={title} loading="lazy" /></div>
+          : <Block block={table} />}
+      </div>
+    </section>
+  );
+}
+
+const isSplit = (blocks) =>
+  blocks[0].type === 'heading' && !blocks.some((b) => b.type === 'gallery' || b.type === 'faq') &&
+  Boolean(blocks[0].image || blocks.some((b) => b.type === 'table' && b.columns.length === 0));
+
 /** Picks a layout from what a section holds; most just stack their blocks. */
-function Section({ blocks, alt, eyebrow, name, hero }) {
+function Section({ blocks, alt, lead, eyebrow, name, hero }) {
   const types = blocks.map((b) => b.type);
   const tone = alt ? 'is-alt' : '';
 
@@ -581,7 +689,9 @@ function Section({ blocks, alt, eyebrow, name, hero }) {
     );
   }
 
+  if (types.includes('gallery') && lead) return <ProjectLead blocks={blocks} />;
   if (types.includes('gallery')) return <ProjectBand blocks={blocks} hero={hero} />;
+  if (isSplit(blocks)) return <SplitSection blocks={blocks} alt={alt} />;
 
   return (
     <section className={`section cat-sec ${tone}`.trim()}>
@@ -655,7 +765,9 @@ export default function Category({ category: c }) {
         </section>
       )}
 
-      {/* the product range opens every page, right after the key numbers */}
+      {/* the product range opens every page, right after the key numbers; only a
+          page with a `lead` section shows something before it */}
+      {c.lead && <Section lead blocks={c.lead} eyebrow={c.eyebrow} name={c.name} hero={c.hero} />}
       {products && <ProductExplorer products={products} />}
       {sections.map((blocks, i) => (
         <Fragment key={i}>

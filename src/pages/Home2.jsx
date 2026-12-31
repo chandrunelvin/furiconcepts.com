@@ -328,8 +328,9 @@ export default function Home2() {
         <div className="hero-text">
           <div className="wrap hero-copy">
           <h1>
-            One Stop <span className="accent">Solutions</span><br />for Every Space
+            Commercial &amp; Office Furniture Supplier <span className="accent">in Dubai &amp; the UAE</span>
           </h1>
+          <p>One stop solutions for every space</p>
           <Link to="/categories" className="btn-primary">Explore Categories <Arrow /></Link>
           </div>
         </div>

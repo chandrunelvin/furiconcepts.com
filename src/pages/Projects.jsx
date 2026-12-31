@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Icon } from '../components/BlogParts.jsx';
-import { Arrow, SiteFooter, SiteHeader, WhatsAppFloat } from '../components/Home2Chrome.jsx';
+import { Arrow, SiteFooter, SiteHeader } from '../components/Home2Chrome.jsx';
 import ProjectIcon from '../components/ProjectIcon.jsx';
 import { PROJECTS, getProject } from '../data/projects.js';
 import { prefersReducedMotion } from '../lib/scroll.js';
@@ -16,7 +16,11 @@ const isVideo = (m) => typeof m === 'object';
 /* ======================================================================
    /projects — one full-screen project at a time, as on the old site.
    Wheel, arrow keys, swipe and the numbered rail all step one project.
+   Under the slider is a plain list of links to every project; scrolling
+   reaches it after the last slide, or straight away from "All projects".
    ====================================================================== */
+const LIST_REVEAL = ['.proj-all-head', 'footer .footer-brand, footer .footer-col, footer .footer-bottom'];
+
 function ProjectsSlider() {
   const [index, setIndex] = useState(0);
   const [seen, setSeen] = useState(() => new Set([0, 1]));
@@ -42,44 +46,62 @@ function ProjectsSlider() {
     });
   }, [count]);
 
-  // the slider owns the viewport, so the page itself never scrolls
-  useEffect(() => {
-    const html = document.documentElement;
-    const prev = html.style.overflow;
-    html.style.overflow = 'hidden';
-    return () => { html.style.overflow = prev; };
-  }, []);
+  // read by the listeners below without setting them up again on every step
+  const last = useRef(false);
+  last.current = index === count - 1;
 
+  useReveal(LIST_REVEAL);
+
+  // The slider steps while it fills the screen. Past its last project, and
+  // anywhere further down the page, the page scrolls as normal.
   useEffect(() => {
+    const atTop = () => window.scrollY < 4;
+    const leaving = (dir) => dir > 0 && last.current && !lock.current;
+    const elsewhere = (e) => !atTop() || e.target.closest?.('.menu-panel, [role="dialog"], .proj-all');
+
     const onWheel = (e) => {
-      if (e.target.closest?.('.menu-panel, .proj-rail')) return;
+      if (elsewhere(e) || e.target.closest?.('.proj-rail') || e.ctrlKey) return;
+      if (leaving(e.deltaY)) return;
       e.preventDefault();
       if (Math.abs(e.deltaY) < 8) return;
       step(e.deltaY > 0 ? 1 : -1);
     };
+    // coming back up to the slider: the rest of that scroll is not a step
+    let away = !atTop();
+    const onScroll = () => {
+      if (away && atTop()) {
+        lock.current = true;
+        setTimeout(() => { lock.current = false; }, 500);
+      }
+      away = !atTop();
+    };
     const onKey = (e) => {
+      if (elsewhere(e) || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      if (leaving(1) && ['ArrowDown', 'PageDown', ' '].includes(e.key)) return;
       if (['ArrowDown', 'PageDown', 'ArrowRight', ' '].includes(e.key)) { e.preventDefault(); step(1); }
       if (['ArrowUp', 'PageUp', 'ArrowLeft'].includes(e.key)) { e.preventDefault(); step(-1); }
-      if (e.key === 'Home') go(0);
-      if (e.key === 'End') go(count - 1);
+      if (e.key === 'Home') { e.preventDefault(); go(0); }
+      if (e.key === 'End') { e.preventDefault(); go(count - 1); }
     };
     let startY = null;
     // a drag on the bar or the rail is not a swipe to the next project
     const onTouchStart = (e) => {
-      startY = e.target.closest?.('.proj-progress, .proj-rail') ? null : e.touches[0].clientY;
+      startY = elsewhere(e) || e.target.closest?.('.proj-progress, .proj-rail') ? null : e.touches[0].clientY;
     };
     const onTouchEnd = (e) => {
       if (startY === null) return;
       const dy = startY - e.changedTouches[0].clientY;
-      if (Math.abs(dy) > 50) step(dy > 0 ? 1 : -1);
+      if (Math.abs(dy) > 50 && !(dy > 0 && last.current)) step(dy > 0 ? 1 : -1);
       startY = null;
     };
     window.addEventListener('wheel', onWheel, { passive: false });
+    window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('keydown', onKey);
     window.addEventListener('touchstart', onTouchStart, { passive: true });
     window.addEventListener('touchend', onTouchEnd, { passive: true });
     return () => {
       window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('scroll', onScroll);
       window.removeEventListener('keydown', onKey);
       window.removeEventListener('touchstart', onTouchStart);
       window.removeEventListener('touchend', onTouchEnd);
@@ -104,6 +126,7 @@ function ProjectsSlider() {
       <SiteHeader onHome={false} active="Projects" />
       <h1 className="sr-only">Completed Projects</h1>
 
+      <div className={`proj-screen ${index === count - 1 ? 'is-last' : ''}`.trim()}>
       <div className="proj-stage" aria-roledescription="carousel" aria-label="Completed projects">
         {PROJECTS.map((p, i) => (
           <section
@@ -151,6 +174,7 @@ function ProjectsSlider() {
       </nav>
 
       <div className="proj-controls">
+        <Link to="#all-projects" className="proj-all-link">All projects</Link>
         <button type="button" aria-label="Previous project" disabled={index === 0} onClick={() => step(-1)}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
         </button>
@@ -159,8 +183,32 @@ function ProjectsSlider() {
         </button>
       </div>
       <div className="proj-hint" aria-hidden="true">Scroll to explore · {current.title}</div>
-      {/* this full-screen page has no footer, so it adds the WhatsApp button itself */}
-      <WhatsAppFloat />
+      </div>
+
+      <section className="proj-all" id="all-projects">
+        <div className="wrap">
+          <div className="blog-list-head proj-all-head">
+            <div className="eyebrow">Completed Projects</div>
+            <h2>All {count} Projects</h2>
+          </div>
+          <ul className="proj-all-list">
+            {PROJECTS.map((p) => (
+              <li key={p.slug}>
+                <Link to={`${ROOT}/${p.slug}`}>
+                  <ProjectIcon project={p} className="proj-all-icon" />
+                  <span>
+                    <span className="proj-all-name">{p.title}</span>
+                    <span className="proj-all-sub">{p.subtitle}</span>
+                  </span>
+                  <Arrow size={14} />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <SiteFooter />
     </div>
   );
 }

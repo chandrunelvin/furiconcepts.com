@@ -135,6 +135,49 @@ const breadcrumbs = (trail) => ({
   itemListElement: trail.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + encodeURI(path) })),
 });
 
+/** The Dubai office as a local business, on the home and contact pages. */
+const DUBAI_OFFICE = {
+  '@context': 'https://schema.org',
+  '@type': 'FurnitureStore',
+  '@id': `${SITE}/#dubai`,
+  name: 'Furniconcepts Middle East Furniture Trading LLC',
+  url: `${SITE}/`,
+  image: LOGO,
+  telephone: '+971 4 257 9447',
+  email: 'letstalk@furniconcepts.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Studio 3A, Street 6A, Al Quoz 1, P.O. Box 10237',
+    addressLocality: 'Dubai',
+    addressCountry: 'AE',
+  },
+  geo: { '@type': 'GeoCoordinates', latitude: 25.1405129, longitude: 55.2227672 },
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '09:00',
+    closes: '18:00',
+  },
+  areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
+  parentOrganization: { '@id': ORG_ID },
+};
+
+/** Rich text (a string, or strings and {label, href} links) as plain text. */
+const plainText = (text) => (Array.isArray(text) ? text.map((t) => t.label ?? t).join('') : text);
+
+/**
+ * The questions a brand or category page shows, as FAQ schema. They are read
+ * from the page's own content, never written twice, so the schema can only say
+ * what a visitor can read on the page.
+ */
+const faqPage = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map(({ q, a }) => ({
+    '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plainText(a) },
+  })),
+});
+
 /** Extra JSON-LD for a page, skipping any type the page's own tags already carry. */
 function structured(path, existing, img) {
   const has = (type) => existing.some((d) => JSON.stringify(d).includes(`"@type":"${type}"`) || JSON.stringify(d).includes(`"@type": "${type}"`));
@@ -142,12 +185,6 @@ function structured(path, existing, img) {
   const brand = BRANDS[slugAfter(path, '/brands/')];
   if (brand?.breadcrumb) {
     out.push(breadcrumbs(brand.breadcrumb.map(({ label, href }) => [label, href ?? path])));
-    if (brand.faq) out.push({
-      '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: brand.faq.items.map(({ q, a }) => ({
-        '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a },
-      })),
-    });
     out.push({
       '@context': 'https://schema.org', '@type': 'ItemList',
       itemListElement: brand.products.items.map((product, index) => ({
@@ -160,10 +197,15 @@ function structured(path, existing, img) {
       })),
     });
   }
+  const category = getCategoryByPath(path);
+  if (category && !has('BreadcrumbList')) out.push(breadcrumbs([['Home', '/'], [category.name, path]]));
+  const faq = brand?.faq?.items ?? category?.sections.flat().find((b) => b.type === 'faq')?.items;
+  if (faq?.length && !has('FAQPage')) out.push(faqPage(faq));
   if (path === '/') {
     if (!has('Organization')) out.push(organization());
     if (!has('WebSite')) out.push(website());
   }
+  if (path === '/' || path === '/contact') out.push(DUBAI_OFFICE);
   const article = getArticleByPath(decodeURI(path));
   if (article) {
     if (!has('BlogPosting') && !has('Article')) {

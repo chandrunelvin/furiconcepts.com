@@ -5,8 +5,14 @@ import { CARPETS_LIVE } from './launch.js';
  * (furniconcepts.com/acoustic-pods.php, /office-furniture.php, ...) and served
  * at the same URLs. Category.jsx renders any entry: each page is a hero, an
  * optional row of key numbers, then `sections` — lists of content blocks
- * (heading, hook, intro, cards, table, panel, checklist, tags, links,
- * badges, gallery, buttons, faq, stats, columns, text) — and a closing call to action.
+ * (heading, hook, intro, cards, table, panel, checklist, tags, links, badges,
+ * gallery, photos, projects, buttons, faq, stats, columns, text) — and a closing
+ * call to action. An optional `lead` is one more section, shown above the products.
+ * A heading's `image` puts its section beside that photo; a short price list
+ * (a table with no columns) sits beside its text the same way.
+ *
+ * The `faq` items are the page's only copy of its questions: the FAQ schema in
+ * the page's head tags is made from them (lib/seo.js), so the two always match.
  *
  * Rich text is either a string or a list of strings and {label, href} links.
  *
@@ -24,7 +30,7 @@ export const CATEGORY_PAGES = [
     "title": "Acoustic Pods",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Acoustic Pods & Solutions",
-    "summary": "Musepod and Zumbooth acoustic pods, phone booths and panels, supplied in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies and installs acoustic pods in Dubai and across the UAE, for one person or a whole team. Musepod and Zumbooth pods are freestanding, so you get a quiet room in an open office without construction work.",
     "stats": [
       {
         "value": "Up to 30dB",
@@ -121,7 +127,77 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "Featured Project: Al Futtaim HO Phone Booth",
+          "title": "Which size do you need?"
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "One person",
+              "body": [
+                "Solo pods for calls and focused work, such as the Musepod MP Solo or the Zumbooth Solo."
+              ]
+            },
+            {
+              "title": "Two people",
+              "body": [
+                "Duo pods for one-to-one talks and interviews."
+              ]
+            },
+            {
+              "title": "Four people",
+              "body": [
+                "The Musepod Quartet for team meetings."
+              ]
+            },
+            {
+              "title": "Larger groups",
+              "body": [
+                "The Musepod Ensemble, which can include a media wall."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Pods or phone booths: how to choose",
+              "href": "/acoustic-pods-vs-phone-booths.php"
+            },
+            {
+              "label": "Office phone booths",
+              "href": "/office-pod-phone-booth-supplier-dubai-singapore-india.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to check before you order",
+          "image": "/images/blog/office-pod-phone-booth-supplier-dubai-singapore-india/hero.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Floor space, ceiling height and the width of your doors and lift",
+            "A power socket close to the pod",
+            "Where people walk, so the pod door can open freely",
+            "How many people will use it at one time"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Send us these details with a floor plan. We will suggest a size and a position."
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "eyebrow": "Projects by Furniconcepts",
+          "title": "Al Futtaim head office",
+          "sub": "Phone booths, Dubai",
           "body": [
             "Office phone booths supplied and installed by Furniconcepts."
           ]
@@ -187,32 +263,28 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Musepod or Zumbooth?",
-              "a": "Musepod leads on sustainable materials and flexible sizes. Zumbooth leads on smart sensors and certified air quality."
+              "q": "How much noise does an acoustic pod block?",
+              "a": "Musepod pods reduce noise by up to 30dB. That is enough to keep a call private in a busy open office. No pod is completely silent, so ask us for the test data of the model you choose."
             },
             {
-              "q": "How much noise do pods block?",
-              "a": "Musepod blocks up to 30dB."
+              "q": "Musepod or Zumbooth: which should I choose?",
+              "a": "Choose Musepod if you want more sizes, from solo pods to team rooms, and FSC-certified boards. Choose Zumbooth if you want GREENGUARD certified booths with sensors that switch on the light and fresh air. Zumbooth booths have a 2-year warranty."
             },
             {
-              "q": "Are they eco-certified?",
-              "a": "Yes. Zumbooth is GREENGUARD certified, and Musepod uses FSC-certified boards."
+              "q": "Do acoustic pods have ventilation?",
+              "a": "Yes. Both brands have it. Musepod uses dual air circulation, and Zumbooth starts its ventilation when someone enters."
             },
             {
-              "q": "Pod or panel?",
-              "a": "A pod gives full privacy. Panels reduce noise across the room at a lower cost."
+              "q": "Do I need construction work for a pod?",
+              "a": "No. The pods are freestanding and plug into a normal power supply. Check with your building management first, as some buildings have their own fit-out rules."
             },
             {
-              "q": "Do pods have ventilation?",
-              "a": "Zumbooth has sensor-controlled ventilation."
+              "q": "Should I buy a pod or acoustic panels?",
+              "a": "Buy a pod when people need privacy for calls and meetings. Buy panels when the whole room echoes. Many offices use both."
             },
             {
-              "q": "How many pods does an office need?",
-              "a": "It depends on headcount and how often people take calls. We'll help you size it."
-            },
-            {
-              "q": "Can pods be moved later?",
-              "a": "Musepod's modular design allows reconfiguration."
+              "q": "Can we move the pod later?",
+              "a": "Yes. Both brands are designed to be moved when your layout changes."
             }
           ]
         }
@@ -238,7 +310,7 @@ export const CATEGORY_PAGES = [
     "title": "Acoustic Panels & Sound Solutions",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Workspace Acoustics",
-    "summary": "Acoustic wall and ceiling panels, silent pods and phone booths for quieter offices, meeting rooms and auditoriums in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies and installs acoustic wall and ceiling panels in Dubai and across the UAE. Panels reduce echo, so people can hear each other clearly in offices, meeting rooms and auditoriums.",
     "stats": [
       {
         "value": "Across the UAE",
@@ -253,63 +325,130 @@ export const CATEGORY_PAGES = [
         "label": "Planning, product selection, supply, and execution support"
       }
     ],
+    "lead": [
+      {
+        "type": "heading",
+        "title": "Acoustic Wall Panels and Ceiling Systems",
+        "body": [
+          "Glass-heavy offices and open-plan floors in Dubai often echo. Wall panels reduce echo and make speech clearer. Ceiling tiles, baffles and clouds absorb sound from above. Most rooms need both."
+        ]
+      },
+      {
+        "type": "photos",
+        "items": [
+          {
+            "image": "/images/acoustic-panels/fabric-wall-and-ceiling-panels.webp",
+            "caption": "Wall and ceiling panels in an open office"
+          },
+          {
+            "image": "/images/acoustic-panels/boardroom-wall-panels.webp",
+            "caption": "Wall panels in a boardroom"
+          },
+          {
+            "image": "/images/acoustic-panels/classroom-ceiling-clouds.webp",
+            "caption": "Ceiling clouds in a classroom"
+          },
+          {
+            "image": "/images/acoustic-panels/wooden-slat-panels.webp",
+            "caption": "Wooden slat panels in a restaurant"
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "style": "features",
+        "items": [
+          {
+            "title": "Fabric panels",
+            "body": [
+              "The most common choice, with many colours."
+            ],
+            "icon": "grid"
+          },
+          {
+            "title": "PET felt panels",
+            "body": [
+              "An eco-friendly option with a modern look."
+            ],
+            "icon": "leaf"
+          },
+          {
+            "title": "Wooden panels",
+            "body": [
+              "A premium finish for lobbies, boardrooms and auditoriums."
+            ],
+            "icon": "gem"
+          },
+          {
+            "title": "Foam panels",
+            "body": [
+              "A budget choice for rooms where looks matter less."
+            ],
+            "icon": "box"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": [
+          "Looking for a private space for calls? See our ",
+          {
+            "label": "acoustic pods",
+            "href": "/acoustic-pods.php"
+          },
+          " and ",
+          {
+            "label": "office phone booths",
+            "href": "/office-pod-phone-booth-supplier-dubai-singapore-india.php"
+          },
+          "."
+        ]
+      }
+    ],
     "sections": [
       [
         {
           "type": "heading",
-          "title": "Acoustic Wall Panels and Ceiling Systems",
-          "body": [
-            "Glass-heavy offices and open-plan floors in Dubai often echo. Wall panels reduce echo and make speech clearer. Ceiling tiles, baffles and clouds absorb sound from above. Most rooms need both."
-          ]
+          "title": "Where should the panels go?"
         },
         {
           "type": "cards",
-          "style": "features",
           "items": [
             {
-              "title": "Fabric panels",
+              "title": "Meeting rooms",
               "body": [
-                "The most common choice, with many colours."
-              ],
-              "icon": "grid"
+                "Start with the wall facing the speaker, then the ceiling above the table."
+              ]
             },
             {
-              "title": "PET felt panels",
+              "title": "Open offices",
               "body": [
-                "An eco-friendly option with a modern look."
-              ],
-              "icon": "leaf"
+                "Use ceiling baffles or clouds above the desks, and panels on the longest bare wall."
+              ]
             },
             {
-              "title": "Wooden panels",
+              "title": "Auditoriums",
               "body": [
-                "A premium finish for lobbies, boardrooms and auditoriums."
-              ],
-              "icon": "gem"
-            },
-            {
-              "title": "Foam panels",
-              "body": [
-                "A budget choice for rooms where looks matter less."
-              ],
-              "icon": "box"
+                "Treat the back wall and side walls, where sound bounces back to the stage."
+              ]
             }
           ]
         },
         {
           "type": "text",
-          "text": [
-            "Looking for a private space for calls? See our ",
+          "text": "Send us the room size, the ceiling height, photos and the wall and floor materials. We will suggest the type and the area to cover."
+        },
+        {
+          "type": "buttons",
+          "items": [
             {
-              "label": "acoustic pods",
+              "label": "How to soundproof an office",
+              "href": "/how-to-soundproof-office.php"
+            },
+            {
+              "label": "Acoustic pods",
               "href": "/acoustic-pods.php"
-            },
-            " and ",
-            {
-              "label": "office phone booths",
-              "href": "/office-pod-phone-booth-supplier-dubai-singapore-india.php"
-            },
-            "."
+            }
           ]
         }
       ],
@@ -367,24 +506,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "What is an acoustic pod?",
-              "a": "An acoustic pod is a sound-insulated enclosure used for focused work, calls, or meetings inside larger shared spaces."
+              "q": "Do acoustic panels make a room soundproof?",
+              "a": "No. Panels reduce echo inside the room and make speech clearer. They do not stop sound passing through a wall. For private calls, use an acoustic pod or a phone booth."
             },
             {
-              "q": "Are office phone booths soundproof?",
-              "a": "Office phone booths reduce external noise significantly and improve privacy, though performance depends on the booth design and acoustic specification."
+              "q": "Which acoustic panel is best for an office?",
+              "a": "Fabric panels are the most common choice and come in many colours. PET felt is lighter and has a modern look. Wooden panels suit lobbies and boardrooms."
             },
             {
-              "q": "What is the cost of acoustic pods in Dubai?",
-              "a": "Pricing depends on the pod's size, finish and features. Contact us for a quotation for your project."
+              "q": "Do I need wall panels or ceiling panels?",
+              "a": "Most rooms need both. Wall panels stop sound bouncing between hard walls. Ceiling tiles, baffles and clouds absorb sound from above, which helps most in open offices."
             },
             {
-              "q": "Do acoustic panels reduce noise?",
-              "a": "Yes, acoustic panels reduce echo and improve sound quality, but they do not provide the same enclosed privacy as pods or booths."
+              "q": "Can panels match our brand colours?",
+              "a": "Fabric and felt panels come in many colours. Send us your colour references, and we will confirm the closest match before you order."
             },
             {
-              "q": "Which is better: pods or panels?",
-              "a": "Pods are better for privacy and enclosed work, while panels are better for broader ambient noise control and speech clarity."
+              "q": "Do you install the panels?",
+              "a": "Yes. We plan, supply and install acoustic panels in Dubai, Abu Dhabi, Sharjah and the other emirates."
             }
           ]
         }
@@ -415,7 +554,7 @@ export const CATEGORY_PAGES = [
     "title": "Airport Seating Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Airport Seating",
-    "summary": "Beam seating, lounge seating and recliners for airports, metro stations and waiting areas in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies airport and terminal seating in Dubai, Abu Dhabi and across the UAE. Our range covers beam seating for gates, lounge seating and recliners for VIP areas, from Leadcom and Parin.",
     "sections": [
       [
         {
@@ -560,8 +699,69 @@ export const CATEGORY_PAGES = [
         {
           "type": "heading",
           "title": "Terminal Furniture for Airports, Metro and Bus Stations",
+          "image": "/images/blog/airport-transport-furniture/hero.webp",
           "body": [
             "We supply terminal furniture for departure gates, arrivals halls, metro stations and bus stations: beam seating, lounge seating and recliners. Send us the terminal layout and the number of seats, and we will reply with options and a quote."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What does airport seating cost?",
+          "body": [
+            "These are typical ranges per seat from our cost guide. Quantity, upholstery and power sockets change the price."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Basic beam seating",
+              "AED 300 to AED 900"
+            ],
+            [
+              "Mid-range waiting chairs",
+              "AED 900 to AED 2,000"
+            ],
+            [
+              "Premium lounge seating",
+              "AED 2,000 to AED 6,000 and above"
+            ],
+            [
+              "Recliners and VIP seating",
+              "AED 4,000 to AED 12,000 and above"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Airport seating cost guide",
+              "href": "/airport-seating-cost-dubai.php"
+            },
+            {
+              "label": "Waiting area seating",
+              "href": "/waiting-area-furniture-guide.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to tell us for a quote",
+          "image": "/images/categories/airport-seating-card.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "The terminal or station layout, or the size of the waiting area",
+            "The number of seats, and how many need armrests or tables",
+            "Metal, PU or upholstered seats",
+            "Your delivery date and site access rules"
           ]
         }
       ],
@@ -574,24 +774,28 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "What types of airport seating do you supply?",
-              "a": "Beam seating, lounge seating and recliners."
+              "q": "What is beam seating?",
+              "a": "Beam seating is a row of seats fixed to one steel beam. It keeps rows straight, leaves the floor clear for cleaning, and lets you replace one seat without changing the row."
             },
             {
-              "q": "Where in an airport is seating used?",
-              "a": "In departure lounges, boarding gates, baggage halls, transit areas and VIP lounges."
+              "q": "Which airport seating models do you supply?",
+              "a": "Leadcom models include ACE Signature, TAB, Apex, Ferma, Infinite, Lucca and Carter. Parin models include Pelican, Platinnum and Pride."
             },
             {
-              "q": "What is airport seating made from?",
-              "a": "Mostly metal frames with hard-wearing seats that are easy to clean. The exact materials depend on the model."
+              "q": "Metal or PU seats: which is better for an airport?",
+              "a": "Metal seats are very strong and easy to wipe clean. PU seats are softer, so they suit gates with longer waits. Many terminals use both."
             },
             {
-              "q": "Can airport seating be customised?",
-              "a": "Yes. We plan the seat type, number of seats and layout around your terminal."
+              "q": "Can airport seating have power sockets?",
+              "a": "Some models can. Tell us how many sockets you need, because the power supply must be planned with the floor layout."
+            },
+            {
+              "q": "Is airport seating used in other places?",
+              "a": "Yes. The same seating is used in metro and bus stations, ferry terminals, hospitals and government service centres."
             },
             {
               "q": "Do you have airport seating in stock in Dubai?",
-              "a": "Yes, we have Leadcom seating that ships from Dubai stock. Contact us to check the model and quantity you need."
+              "a": "Some Leadcom seating ships from our Dubai stock. Tell us the model and quantity, and we will check for you."
             }
           ]
         }
@@ -606,7 +810,7 @@ export const CATEGORY_PAGES = [
     "title": "Auditorium Seating Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Auditorium Seating",
-    "summary": "Fixed, retractable and VIP auditorium seating from Leadcom and Audia Italia, with layout planning and installation in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies and installs auditorium seating in Dubai, Abu Dhabi and across the UAE. Choose fixed, retractable or VIP seats from Leadcom and Audia Italia, for schools, universities, company halls and theatres.",
     "stats": [
       {
         "value": "7 Days",
@@ -695,9 +899,49 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What does auditorium seating cost in Dubai?",
+          "image": "/images/categories/auditorium-seating-card.webp",
+          "body": [
+            "Our cost guide puts auditorium seating at about AED 250 to AED 3,500 and above per seat. The seat type, fabric, writing tablet and quantity change the price. Retractable systems cost more than fixed seats."
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Auditorium seating cost guide",
+              "href": "/auditorium-seating-cost-dubai-2026-guide.php"
+            },
+            {
+              "label": "Retractable or fixed auditorium seating",
+              "href": "/retractable-vs-fixed-auditorium-seating.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to tell us for a quote",
+          "image": "/images/blog/cinema-seating-manufacturers-india-complete-buying-guide-2026/hero.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Room length, width and ceiling height, or a drawing",
+            "Flat, sloped or stepped floor",
+            "The number of seats, including wheelchair places",
+            "Writing tablets, power or cup holders, if you need them",
+            "Your opening date"
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: Etisalat HQ Auditorium",
           "body": [
-            "VIP auditorium seating from Audia Italia, supplied and installed by Furniconcepts in Dubai."
+            "VIP auditorium seating from Audia Italia, supplied and installed by Furniconcepts in Abu Dhabi."
           ]
         },
         {
@@ -714,6 +958,32 @@ export const CATEGORY_PAGES = [
             {
               "label": "View the project",
               "href": "/projects/etisalat-hq-auditorium"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "Etisalat HQ",
+              "sub": "VIP auditorium seating from Audia Italia, Abu Dhabi",
+              "slug": "etisalat-hq-auditorium"
+            },
+            {
+              "title": "Star Cinemas",
+              "sub": "Mussafah, Abu Dhabi",
+              "slug": "star-cinemas"
+            },
+            {
+              "title": "Amity School auditorium",
+              "sub": "Muscat, Oman",
+              "slug": "amity"
             }
           ]
         }
@@ -761,36 +1031,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Fixed or retractable, which do I need?",
-              "a": "Fixed seating gives you maximum capacity and durability. Retractable seating lets one room do many jobs, with a more involved installation."
+              "q": "Should I choose fixed or retractable auditorium seating?",
+              "a": "Choose fixed seating if the hall is always used with seats. It costs less and needs little maintenance. Choose retractable seating if the hall is also used for sports, exams or events."
             },
             {
-              "q": "What is telescopic seating?",
-              "a": "Seating mounted on platforms that fold and stack against a wall, turning a seated hall into open floor space."
+              "q": "How much space does each auditorium seat need?",
+              "a": "We usually plan 22 inches (about 56 cm) from the centre of one seat to the centre of the next. The space between rows depends on the seat model and the local safety rules for exits."
             },
             {
-              "q": "What seat pitch do you use?",
-              "a": "22 inches centre to centre, to get the most seats within legal spacing."
+              "q": "Do you have auditorium chairs with writing tablets?",
+              "a": "Yes. Leadcom models with tablets include Arcadia Elite Wood, Metropolis Plus and Hampton. They suit lecture halls and training rooms."
             },
             {
-              "q": "How long does it take?",
-              "a": "Retractable systems take 40–45 days, or 15–18 days for premium UAE projects."
+              "q": "How long does delivery take?",
+              "a": "Seats in our Dubai stock can arrive in as little as 7 days. Seats made to order take longer, and we confirm the date in your quote."
             },
             {
-              "q": "Can you supply seating for an opening date?",
-              "a": "Yes. Dubai warehouse stock supports 7-day delivery."
-            },
-            {
-              "q": "Is installation included?",
-              "a": "Yes. We handle 3D planning, manufacturing, delivery and on-site installation."
-            },
-            {
-              "q": "Can seating be customised?",
-              "a": "Yes. Audia Italia is fully tailored per venue, and Leadcom offers tablet arms, continental layouts and reinforced backs."
-            },
-            {
-              "q": "Do you work outside the UAE?",
-              "a": "Yes. Our India and Singapore teams handle projects there, and this page covers seating for the UAE."
+              "q": "Do you plan the seating layout?",
+              "a": "Yes. We draw the layout, check the number of seats and the walkways, and install the seats on site."
             }
           ]
         }
@@ -816,7 +1074,7 @@ export const CATEGORY_PAGES = [
     "title": "Hotel & Hospitality Furniture Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Hospitality Furniture",
-    "summary": "Hotel, restaurant and café furniture from SCAB Italy and Worklyffe, plus outdoor umbrellas, in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies hotel furniture in Dubai, Abu Dhabi and across the UAE, from the lobby to the pool. We work with hotels, resorts, restaurants and cafés, with furniture from Scab Italy, Libero Italy and Worklyffe.",
     "stats": [
       {
         "value": "Lobby to Poolside",
@@ -913,6 +1171,65 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What we supply for each area"
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Lobby and lounge",
+              "Sofas, armchairs and coffee tables"
+            ],
+            [
+              "Restaurant and bar",
+              "Dining chairs, bar stools, tables and bases"
+            ],
+            [
+              "Pool and terrace",
+              "Outdoor chairs, sunbeds and umbrellas"
+            ],
+            [
+              "Guest rooms",
+              "Armchairs, benches and in-room safes"
+            ],
+            [
+              "Back office and meeting rooms",
+              "Desks, chairs and conference tables"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Benefits of custom hotel furniture",
+              "href": "/custom-hotel-furniture-benefits.php"
+            },
+            {
+              "label": "Cafe furniture",
+              "href": "/cafe-furniture.php"
+            },
+            {
+              "label": "Outdoor umbrellas",
+              "href": "/outdoor-indoor-umbrella-supplier.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Working in an open hotel",
+          "image": "/images/blog/sofa-desk-executive-chair-dubai-singapore-india/hero.webp",
+          "body": [
+            "If guests are staying while the furniture is changed, tell us about quiet hours, lift access and which floors are closed. We plan delivery floor by floor or area by area."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: Le Royal Méridien",
           "body": [
             "Hospitality furniture supplied and installed by Furniconcepts."
@@ -932,6 +1249,37 @@ export const CATEGORY_PAGES = [
             {
               "label": "View the project",
               "href": "/projects/le-royal-meridian"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "Le Royal Meridien",
+              "sub": "Dubai",
+              "slug": "le-royal-meridian"
+            },
+            {
+              "title": "Ritz Carlton",
+              "sub": "Dubai",
+              "slug": "ritz-carlton"
+            },
+            {
+              "title": "Grosvenor House",
+              "sub": "Dubai",
+              "slug": "grosvenor"
+            },
+            {
+              "title": "Sheraton SRG",
+              "sub": "Dubai",
+              "slug": "srg"
             }
           ]
         }
@@ -979,24 +1327,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Which brands do you supply?",
-              "a": "SCAB Italy and Worklyffe."
+              "q": "Which hotel furniture brands do you supply?",
+              "a": "Scab Italy for indoor and outdoor chairs, stools and sunbeds, Libero Italy for armchairs and sofas, Worklyffe for lounge and meeting furniture, and Safe Lockers for hotel room safes."
             },
             {
-              "q": "Can you furnish a whole hotel?",
-              "a": "Yes, from lobby to poolside."
+              "q": "Can you make furniture to our design?",
+              "a": "Yes, for many items. Send drawings, sizes and finishes. We will confirm what can be made, the minimum quantity and the time it needs."
             },
             {
-              "q": "Do you furnish outdoor and pool areas?",
-              "a": "Yes, including umbrella systems."
+              "q": "Can indoor and outdoor furniture match?",
+              "a": "Yes. Several Scab Italy chairs come in matching indoor and outdoor versions, so the restaurant and the terrace can look the same."
             },
             {
-              "q": "Do you supply restaurants?",
-              "a": "Yes, restaurants and bars are part of our hospitality work."
+              "q": "Do you supply restaurants and cafés outside hotels?",
+              "a": "Yes. We supply chairs, bar stools and tables to single restaurants and to chains."
             },
             {
-              "q": "Is hotel furniture different from cruise furniture?",
-              "a": "Yes. Cruise furniture needs marine-grade steel, IMO/SOLAS compliance and salt-resistant finishes. We supply both."
+              "q": "Do you supply furniture for the pool area?",
+              "a": "Yes. We supply outdoor chairs, sunbeds and umbrellas. Tell us if the area is near the sea, because salt air affects which metal and fabric to choose."
             }
           ]
         }
@@ -1076,6 +1424,7 @@ export const CATEGORY_PAGES = [
         {
           "type": "heading",
           "title": "Cafes in the UAE work inside and out",
+          "image": "/images/blog/scab-furniture-dubai/hero.webp",
           "body": [
             "Outdoor seats must stand up to sun and humidity, and indoor seats must be quick to clean between guests. Send us your floor plan and number of covers. Our Dubai team will suggest a mix of tables for two, tables for four and bar seating.",
             [
@@ -1125,6 +1474,18 @@ export const CATEGORY_PAGES = [
             {
               "q": "Do you supply one cafe or a chain?",
               "a": "Both. For several branches, we keep the same models and finishes on file for the next opening."
+            },
+            {
+              "q": "How many tables fit in my cafe?",
+              "a": "It depends on the table size and the walkways. Send us your floor plan and the number of guests you want to seat. We will suggest a mix of tables for two, tables for four and bar seats."
+            },
+            {
+              "q": "What is the right height for a cafe bar stool?",
+              "a": "About 65 cm for a kitchen-height counter, and 75 to 80 cm for a bar counter. Most Scab Italy stools come in both."
+            },
+            {
+              "q": "Do cafe chairs stack?",
+              "a": "Many Scab Italy models do. Stacking helps when you clean or close the terrace at night."
             }
           ]
         }
@@ -1139,7 +1500,7 @@ export const CATEGORY_PAGES = [
     "title": "Hospital & Healthcare Furniture Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Healthcare Furniture",
-    "summary": "Award-winning Nitrocare hospital beds, ICU beds, stretchers and exam chairs, supplied in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies hospital and clinic furniture in Dubai, Abu Dhabi and across the UAE. Our range includes Nitrocare and Parin hospital beds, ICU beds, stretchers, examination chairs, carts and waiting room seating.",
     "stats": [
       {
         "value": "60,000m²",
@@ -1286,6 +1647,70 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What does hospital furniture cost in Dubai?",
+          "body": [
+            "These are typical ranges from our cost guide."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Manual hospital beds",
+              "AED 1,500 to AED 3,500"
+            ],
+            [
+              "Semi-electric beds",
+              "AED 3,500 to AED 7,000"
+            ],
+            [
+              "ICU beds",
+              "AED 10,000 to AED 30,000"
+            ],
+            [
+              "Examination tables",
+              "AED 1,000 to AED 4,000"
+            ],
+            [
+              "Waiting chairs",
+              "AED 300 to AED 1,500"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Hospital furniture cost guide",
+              "href": "/hospital-furniture-cost-dubai-2026-guide.php"
+            },
+            {
+              "label": "ICU bed or electric hospital bed",
+              "href": "/icu-bed-vs-electric-hospital-bed.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to send us",
+          "image": "/images/blog/hospital-furniture-cost-dubai-2026-guide/hero.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "A room list, with the number of beds and consultation rooms",
+            "The type of care in each room",
+            "The documents that your authority or tender asks for",
+            "Your opening date"
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: HealthHub",
           "body": [
             "Healthcare furniture supplied and installed by Furniconcepts."
@@ -1305,6 +1730,32 @@ export const CATEGORY_PAGES = [
             {
               "label": "View the project",
               "href": "/projects/healthhub"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "HealthHub clinic",
+              "sub": "Dubai",
+              "slug": "healthhub"
+            },
+            {
+              "title": "Fakeeh Health",
+              "sub": "Jumeirah, 1st Avenue Mall, Dubai",
+              "slug": "fakeeh-jumeirah"
+            },
+            {
+              "title": "Le Royal Meridien Beach Resort clinic",
+              "sub": "Dubai",
+              "slug": "lemerdian"
             }
           ]
         }
@@ -1397,32 +1848,28 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "What do you supply?",
-              "a": "Hospital beds, stretchers, trolleys, ICU furniture and exam chairs."
+              "q": "What hospital furniture do you supply?",
+              "a": "Hospital and ICU beds, stretchers, examination chairs, bedside cabinets, overbed tables, medicine carts, and seating for waiting areas. We also furnish nurse stations and offices."
+            },
+            {
+              "q": "What is the difference between an ICU bed and an electric hospital bed?",
+              "a": "An ICU bed has more positions and controls for patients who need constant care. An electric hospital bed is for general wards, where patients need comfort and simple height and back adjustment."
+            },
+            {
+              "q": "Which ICU bed do you supply?",
+              "a": "The NITRO HB 8140 from Nitrocare. We also supply Parin ICU beds in fully motorised, semi-motorised and manual versions."
+            },
+            {
+              "q": "What is a Trendelenburg position?",
+              "a": "The whole bed tilts so that the head is lower than the feet. Staff use it in some procedures and emergencies."
+            },
+            {
+              "q": "Do you supply beds for care at home?",
+              "a": "Yes. The NITRO HB 7240 is made for home care."
             },
             {
               "q": "What awards has Nitrocare won?",
-              "a": "Red Dot, German Design Award, iF Design Award, Good Design Award and more."
-            },
-            {
-              "q": "Do you have ICU beds?",
-              "a": "Yes, the NITRO HB 8140."
-            },
-            {
-              "q": "What is a Trendelenburg bed?",
-              "a": "A bed that tilts head-down, used during certain procedures and emergencies."
-            },
-            {
-              "q": "Is home care furniture available?",
-              "a": "Yes, the NITRO HB 7240."
-            },
-            {
-              "q": "Can you furnish a clinic, not just a hospital?",
-              "a": "Yes, including exam chairs and lighter-acuity furniture."
-            },
-            {
-              "q": "Do you supply lab furniture?",
-              "a": "Yes."
+              "a": "Nitrocare lists design awards that include Red Dot, German Design Award, iF Design Award and Good Design."
             }
           ]
         }
@@ -1449,7 +1896,7 @@ export const CATEGORY_PAGES = [
     "title": "Lounge Seating Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Lounge Seating",
-    "summary": "Lounge chairs, modular sofas and collaborative seating from SCAB Italy and Worklyffe, in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies lounge seating in Dubai and across the UAE for office receptions, hotel lobbies, cafés and clinics. Choose lounge chairs, armchairs and modular sofas from Scab Italy, Worklyffe, Libero Italy and Cavaletti.",
     "stats": [
       {
         "value": "SCAB Italy",
@@ -1628,6 +2075,56 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "How to plan a lounge area",
+          "image": "/images/blog/how-to-choose-lounge-furniture/hero.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Decide how long people will sit. Short waits need firmer, upright seats. Longer stays need deeper seats.",
+            "Mix sofas with single chairs. Guests who come alone often prefer a chair.",
+            "Leave clear walkways, including space for wheelchairs and luggage.",
+            "Choose fabric by use. A busy lobby needs a fabric that is easy to clean."
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "How to choose lounge furniture",
+              "href": "/how-to-choose-lounge-furniture.php"
+            },
+            {
+              "label": "Waiting area seating",
+              "href": "/waiting-area-furniture-guide.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "Le Royal Meridien",
+              "sub": "Dubai",
+              "slug": "le-royal-meridian"
+            },
+            {
+              "title": "Grosvenor House",
+              "sub": "Dubai",
+              "slug": "grosvenor"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Where to Buy Lounge Seating in the UAE",
           "body": [
             [
@@ -1668,24 +2165,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Which brands do you use?",
-              "a": "SCAB Italy and Worklyffe."
+              "q": "Which lounge seating brands do you supply?",
+              "a": "Scab Italy for designer chairs and sofas, Worklyffe for modular and collaborative seating, Libero Italy for armchairs and sofas, and Cavaletti for lounge chairs that match its office range."
             },
             {
-              "q": "Is lounge seating just for hotels?",
-              "a": "No. It works just as well in offices, coworking spaces and cafés."
-            },
-            {
-              "q": "Can lounge seating work in an office?",
-              "a": "Yes, especially in breakout and reception areas."
+              "q": "What is the best lounge seating for an office reception?",
+              "a": "Two or three armchairs and one modular sofa suit most receptions. Choose a strong frame, firm cushions and a fabric that cleans easily."
             },
             {
               "q": "Do you supply modular sofas?",
-              "a": "Yes, including the Sofa Vortex."
+              "a": "Yes. Modular sofas such as the Vortex come in sections, so you can build a curve, a corner or a straight row, and change it later."
             },
             {
-              "q": "Is modular seating better?",
-              "a": "It's easier to rearrange as your needs change."
+              "q": "Can lounge furniture be used outdoors?",
+              "a": "Only models made for outdoor use. Scab Italy has outdoor ranges in UV-resistant resin and aluminium. Tell us where the furniture will stand, and we will confirm the model."
+            },
+            {
+              "q": "Can we choose the fabric and colour?",
+              "a": "Yes. Most models come in several fabrics and colours. We can match them to your interior or brand."
             }
           ]
         }
@@ -1973,7 +2470,8 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "Common Marine Furniture Mistakes"
+          "title": "Common Marine Furniture Mistakes",
+          "image": "/images/blog/cruise-ship-custom-made-furniture-supplier-dubai-india-singapore/hero.webp"
         },
         {
           "type": "checklist",
@@ -2551,7 +3049,8 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "Common Mistakes in Defence Furniture Procurement"
+          "title": "Common Mistakes in Defence Furniture Procurement",
+          "image": "/images/blog/control-room-monitoring-furniture/hero.webp"
         },
         {
           "type": "checklist",
@@ -2705,7 +3204,7 @@ export const CATEGORY_PAGES = [
     "title": "Office Furniture Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Office & Workplace Furniture",
-    "summary": "Desks, ergonomic chairs, meeting furniture and storage from Gebbwork, Cavaletti, Forma5 and more, planned and installed across the UAE.",
+    "summary": "Furniconcepts supplies and installs office furniture in Dubai, Abu Dhabi, Sharjah and across the UAE. You can furnish a whole office from one supplier: desks and workstations, ergonomic chairs, meeting tables, reception furniture and storage, from brands such as Markant, Gebbwork, Cavaletti and Forma5.",
     "stats": [
       {
         "value": "10+ Brands",
@@ -2818,18 +3317,36 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "Modular Storage and Workstation Power",
-          "body": [
-            [
-              "Explore ",
-              { "label": "Konektra SYSTEM 01 modular furniture", "href": "/brands/konektra" },
-              " for low cabinets, open shelves and dividers that can move with your team."
-            ],
-            [
-              "Plan sockets and cable routes around each desk with ",
-              { "label": "CMS Electracom workstation power", "href": "/brands/cms-electracom" },
-              "."
-            ]
+          "title": "Modular Storage and Workstation Power"
+        },
+        {
+          "type": "cards",
+          "style": "media",
+          "items": [
+            {
+              "title": "Konektra",
+              "image": "/images/brands/konektra.webp",
+              "body": [
+                [
+                  "Explore ",
+                  { "label": "Konektra SYSTEM 01 modular furniture", "href": "/brands/konektra" },
+                  " for low cabinets, open shelves and dividers that can move with your team."
+                ]
+              ],
+              "link": { "label": "Explore Konektra", "href": "/brands/konektra" }
+            },
+            {
+              "title": "CMS Electracom",
+              "image": "/images/brands/cms-electracom.webp",
+              "body": [
+                [
+                  "Plan sockets and cable routes around each desk with ",
+                  { "label": "CMS Electracom workstation power", "href": "/brands/cms-electracom" },
+                  "."
+                ]
+              ],
+              "link": { "label": "Explore CMS Electracom", "href": "/brands/cms-electracom" }
+            }
           ]
         }
       ],
@@ -2879,6 +3396,78 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What does office furniture cost in Dubai?",
+          "body": [
+            "These are typical starting ranges from our cost guide. Your quote depends on the brand, finish and quantity."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Office chairs",
+              "AED 250 to AED 2,500 and above"
+            ],
+            [
+              "Desks",
+              "AED 500 to AED 4,000 and above"
+            ],
+            [
+              "Workstations",
+              "AED 1,200 to AED 6,000 and above per unit"
+            ],
+            [
+              "Storage cabinets",
+              "AED 300 to AED 2,500 and above"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Office furniture cost guide",
+              "href": "/office-furniture-cost-dubai.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "How an office project works"
+        },
+        {
+          "type": "cards",
+          "style": "steps",
+          "items": [
+            {
+              "body": [
+                "Send your floor plan, the number of staff and your move-in date."
+              ]
+            },
+            {
+              "body": [
+                "We suggest a layout with products from more than one brand and price level."
+              ]
+            },
+            {
+              "body": [
+                "You approve the products, finishes and quote."
+              ]
+            },
+            {
+              "body": [
+                "Our team delivers and installs."
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Featured Project: Open Text",
           "body": [
             "Office furniture supplied and installed by Furniconcepts."
@@ -2898,6 +3487,42 @@ export const CATEGORY_PAGES = [
             {
               "label": "View the project",
               "href": "/projects/open-text"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "Al Ansari Exchange",
+              "sub": "Admin office, Dubai",
+              "slug": "al-ansari"
+            },
+            {
+              "title": "Tristar",
+              "sub": "Shipping headquarters, Dubai",
+              "slug": "tristar"
+            },
+            {
+              "title": "Etisalat HQ",
+              "sub": "Management office, Abu Dhabi",
+              "slug": "etisalat-hq"
+            },
+            {
+              "title": "AW Rostamani",
+              "sub": "Head office, Dubai",
+              "slug": "aw-rostamani"
+            },
+            {
+              "title": "Open Text",
+              "sub": "Dubai",
+              "slug": "open-text"
             }
           ]
         }
@@ -2990,32 +3615,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Which brands do you supply?",
-              "a": "Gebbwork, Markant, Cavaletti, Forma5, Worklyffe, Broad Power, Versalink and Safe Lockers."
+              "q": "Which office furniture brands do you supply?",
+              "a": "Desks and workstations come from Markant, Gebbwork and Versalink. Chairs come from Cavaletti and Forma5. We also supply Worklyffe meeting and training furniture, Broad Power monitor arms and cable management, and Safe Lockers safes."
             },
             {
-              "q": "What makes a chair ergonomic?",
-              "a": "Adjustable lumbar support, armrests, headrest and seat depth. Synchro-tilt on higher-end chairs reduces spinal pressure when you recline."
+              "q": "How much does it cost to furnish an office in Dubai?",
+              "a": "Our cost guide puts it at about AED 1,500 to AED 3,500 per employee for a basic setup, AED 3,500 to AED 8,000 for a mid-range one, and AED 8,000 to AED 20,000 and above for a premium one. Send us your headcount and floor plan for an exact quote."
+            },
+            {
+              "q": "What makes an office chair ergonomic?",
+              "a": "It adjusts to the person. Look for adjustable lumbar support, armrests, headrest and seat depth. A synchro-tilt mechanism moves the back and seat together, which reduces pressure on the spine when you recline."
             },
             {
               "q": "Do you have sit-stand desks?",
-              "a": "Yes, Markant's Matrix and MOx."
+              "a": "Yes. Markant Matrix and MOx desks have silent motors and programmable height presets. The Matrix PRO comes in widths from 120 to 200 cm, with corner and two-person versions."
             },
             {
-              "q": "Are sit-stand desks worth it?",
-              "a": "They encourage movement and posture changes through the day, which is why many hybrid and health-focused offices choose them."
-            },
-            {
-              "q": "Can furniture be customised?",
-              "a": "Yes, including desk height, chair selection and add-ons like monitor arms."
-            },
-            {
-              "q": "Do you work with startups?",
-              "a": "Yes, from budget lines like Versalink to premium Forma5 and Markant."
-            },
-            {
-              "q": "Can you furnish a whole floor at once?",
-              "a": "Yes, from workstations to meeting rooms and storage."
+              "q": "Can the furniture be customised?",
+              "a": "Yes. You can choose desk sizes, finishes, chair models and add-ons such as monitor arms. Tell us your brand colours when you ask for a quote."
             }
           ]
         }
@@ -3040,7 +3657,7 @@ export const CATEGORY_PAGES = [
     "hero": "/images/blog/outdoor-umbrellas/hero.webp",
     "title": "Outdoor & Indoor Umbrella Supplier",
     "eyebrow": "Outdoor & Indoor Umbrellas",
-    "summary": "Cantilever, centre-pole and Marlin custom umbrellas for hotels, pool decks, restaurants and hospitals, supplied and installed in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies and installs outdoor and indoor umbrellas in Dubai and across the UAE. Choose cantilever, centre-pole, wall-mounted and large commercial umbrellas for hotels, pools, restaurants and cafés.",
     "sections": [
       [
         {
@@ -3148,6 +3765,67 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What does a commercial umbrella cost?",
+          "body": [
+            "These are typical ranges from our pricing guide."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Basic",
+              "AED 500 to AED 1,500"
+            ],
+            [
+              "Commercial",
+              "AED 1,500 to AED 4,000"
+            ],
+            [
+              "Premium",
+              "AED 4,000 to AED 12,000 and above"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Commercial umbrella pricing guide",
+              "href": "/commercial-umbrella-pricing-guide.php"
+            },
+            {
+              "label": "Cantilever or centre-pole umbrella",
+              "href": "/cantilever-vs-center-pole-umbrellas.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Wind matters as much as sun",
+          "image": "/images/blog/cantilever-vs-center-pole-umbrellas/hero.webp",
+          "body": [
+            "Before you choose, tell us if the umbrella will stand on a rooftop, a beach or a sheltered courtyard. Open places need a stronger frame and a heavier base or a fixed floor anchor. Every umbrella should be closed in strong wind."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Indoor umbrellas",
+          "image": "/images/umbrellas/lux-telescopic.webp",
+          "imageFit": "contain",
+          "body": [
+            "Hotels, malls and cafés use indoor umbrellas to make a large hall feel smaller and to mark a seating area. They do not need UV fabric, so you can choose the fabric for its look."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Where to Buy Outdoor umbrellas in the UAE",
           "body": [
             [
@@ -3191,24 +3869,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "Which umbrella works best in the UAE?",
-              "a": "Choose strong UV protection and heat-ready fabrics and frames. Cantilever umbrellas are popular on pool decks and terraces because the pole sits to one side and keeps the layout clear."
+              "q": "What is a cantilever umbrella?",
+              "a": "The pole stands at the side, not in the middle. Nothing blocks the table or the sunbeds, so it is popular by pools and over lounge seating."
             },
             {
-              "q": "Do you supply umbrellas for hotels, restaurants and hospitals?",
-              "a": "Yes. Furniconcepts supplies umbrellas for hotels, resorts, restaurants, cafés, rooftop venues, hospitals and campuses."
+              "q": "Which umbrella is best for a restaurant terrace?",
+              "a": "Centre-pole umbrellas suit single tables and cost less. Cantilever umbrellas suit sofas and larger groups. Wall-mounted umbrellas save space on narrow terraces."
             },
             {
-              "q": "Can umbrellas be customized for branding?",
-              "a": "Yes. Umbrellas can be customized in size, colour, canopy fabric, structure and branding to suit each project."
+              "q": "Can we print our logo on the umbrella?",
+              "a": "Yes. You can choose the size, fabric colour, frame finish and branding."
             },
             {
-              "q": "Where in the UAE do you deliver?",
-              "a": "We supply and install commercial umbrellas in Dubai, Abu Dhabi, Sharjah and every other emirate."
+              "q": "Do you install the umbrellas?",
+              "a": "Yes. We check the position and the fixing, then supply and install in all seven emirates."
             },
             {
-              "q": "Do you handle installation?",
-              "a": "Yes. Furniconcepts coordinates supply planning and installation for commercial umbrella projects."
+              "q": "How do I care for a commercial umbrella?",
+              "a": "Close it in strong wind and at night. Brush off dust, and wash the fabric with mild soap and water. Let it dry fully before you close it."
             }
           ]
         }
@@ -3250,7 +3928,7 @@ export const CATEGORY_PAGES = [
     "title": "Stadium Seating Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Stadium Seating",
-    "summary": "Fixed, bleacher, retractable and VIP stadium seating from Jwesys and Leadcom, for sports venues in Dubai and across the UAE.",
+    "summary": "Furniconcepts supplies stadium seating in Dubai and across the UAE for sports grounds, arenas and school fields. We supply fixed seats, benches, retractable stands and VIP seats from Jwesys and Leadcom.",
     "stats": [
       {
         "value": "4 Seating Types",
@@ -3429,6 +4107,60 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "What does stadium seating cost in Dubai?",
+          "body": [
+            "These are typical ranges per seat from our cost guide."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [],
+          "rows": [
+            [
+              "Basic stadium chairs",
+              "AED 120 to AED 400"
+            ],
+            [
+              "Mid-range seating",
+              "AED 400 to AED 1,000"
+            ],
+            [
+              "Premium VIP seating",
+              "AED 1,000 to AED 3,000 and above"
+            ],
+            [
+              "Retractable systems",
+              "AED 1,500 to AED 4,500 and above"
+            ]
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Stadium seating cost guide",
+              "href": "/stadium-seating-cost-dubai-2026-guide.php"
+            },
+            {
+              "label": "Retractable or fixed stadium seating",
+              "href": "/retractable-vs-fixed-stadium-seating.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Outdoor stadiums in the UAE",
+          "image": "/images/categories/stadium-seating-card.webp",
+          "body": [
+            "Sun and heat are the hardest test for a stadium seat here. Ask for UV-stable plastic, rust-protected metal parts and a light seat colour, which stays cooler. Near the sea, ask about extra protection against salt. We confirm the material details for the model you choose."
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Where to Buy Stadium Seating in the UAE",
           "body": [
             [
@@ -3469,32 +4201,24 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "What types do you supply?",
-              "a": "Fixed, bleacher, retractable and VIP seating."
+              "q": "How much does stadium seating cost per seat?",
+              "a": "Our cost guide gives about AED 120 to AED 4,500 and above per seat. Simple plastic chairs are at the low end. VIP and retractable seats are at the high end."
             },
             {
-              "q": "How much does it cost?",
-              "a": "It depends on the seating type, quantity and finish. Contact us for a quotation for your venue."
+              "q": "What is the cheapest type of stadium seating?",
+              "a": "Bench seating, also called bleachers. It fits the most people in each row and has few parts to maintain."
             },
             {
-              "q": "What's the cheapest stadium seating?",
-              "a": "Bleacher or bench seating, which gives the most capacity per square metre."
+              "q": "Are your seats suitable for outdoor use in the UAE?",
+              "a": "It depends on the model. Tell us if the stand is open, shaded or indoors, and we will quote only seats with the right UV and rust protection."
             },
             {
-              "q": "Which brands do you use?",
-              "a": "Jwesys and Leadcom."
+              "q": "Can the seats be in our team colours?",
+              "a": "Yes. You can choose seat colours to match your team or venue, and many venues use colours to form a pattern or a name."
             },
             {
-              "q": "Fixed or retractable?",
-              "a": "Fixed costs less per seat at scale. Retractable costs more but frees up the floor."
-            },
-            {
-              "q": "Can one venue mix seating types?",
-              "a": "Yes. Many venues combine fixed stands with a VIP section."
-            },
-            {
-              "q": "Which cities do you serve?",
-              "a": "Dubai, Abu Dhabi, Sharjah and every other emirate."
+              "q": "Fixed or retractable stadium seating?",
+              "a": "Fixed seats cost less per seat and suit a permanent stand. Retractable stands cost more, but they clear the floor for training, exams or events."
             }
           ]
         }
@@ -3521,7 +4245,7 @@ export const CATEGORY_PAGES = [
     "title": "School & Classroom Furniture Supplier",
     "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Education & School Furniture",
-    "summary": "Classroom chairs, modular desks and training seating for schools and colleges in Dubai, Abu Dhabi, Sharjah and across the UAE.",
+    "summary": "Furniconcepts supplies school furniture in Dubai, Abu Dhabi, Sharjah and across the UAE. We furnish classrooms, lecture halls and training rooms with chairs, desks and seating from Leadcom, Worklyffe and Phoenix.",
     "stats": [
       {
         "value": "Rows to Groups",
@@ -3620,12 +4344,46 @@ export const CATEGORY_PAGES = [
         {
           "type": "heading",
           "title": "Planning a Smart Classroom?",
+          "image": "/images/brands/teachmint.webp",
           "body": [
             [
               "Match the display to the distance from the board to the back row. Explore ",
               { "label": "Teachmint X interactive flat panels", "href": "/brands/teachmint" },
               " alongside your seating plan."
             ]
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Choose the right size for each age",
+          "image": "/images/blog/classroom-chair-guide/hero.webp",
+          "body": [
+            "A chair that is too high or too low makes it hard for a child to sit still. Seat height, seat depth and desk height should match the age group. Send us the number of students in each grade, and we will suggest sizes for each classroom."
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Classroom chair guide",
+              "href": "/classroom-chair-guide.php"
+            },
+            {
+              "label": "School furniture guide",
+              "href": "/school-furniture-dubai-guide.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "Plan the work around the school year",
+          "image": "/images/categories/school-furniture-card.webp",
+          "body": [
+            "Most schools want new furniture installed in the holidays. Orders for the summer need time for samples, production and delivery, so please contact us early. We can also work room by room during term."
           ]
         }
       ],
@@ -3658,7 +4416,34 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
+          "title": "Projects by Furniconcepts"
+        },
+        {
+          "type": "projects",
+          "items": [
+            {
+              "title": "Amity School Qusais",
+              "sub": "Dubai",
+              "slug": "amity-school"
+            },
+            {
+              "title": "Arcadia School",
+              "sub": "Al Furjan, Dubai",
+              "slug": "arcadia"
+            },
+            {
+              "title": "Raha International School",
+              "sub": "Telescopic seating, Abu Dhabi",
+              "slug": "telescopic"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
           "title": "Furniture for Educational Institutions",
+          "image": "/images/projects/amity/01.webp",
           "body": [
             "We supply educational institution furniture for schools, colleges, universities and training institutes across the UAE: classroom chairs, student desks, lecture seating and training tables. Tell us the number of rooms and students, and we will plan the layout with you."
           ]
@@ -3707,28 +4492,28 @@ export const CATEGORY_PAGES = [
           "type": "faq",
           "items": [
             {
-              "q": "What products do you supply?",
-              "a": "Teachease and Educomfort Pro chairs, plus modular desk systems."
+              "q": "What school furniture do you supply?",
+              "a": "Classroom chairs, student desks, training tables, lecture seating and auditorium seating. We also supply Teachmint interactive flat panels for smart classrooms."
             },
             {
-              "q": "Is the furniture reconfigurable?",
-              "a": "Yes, for both row and group layouts."
+              "q": "Can the desks be moved from rows to groups?",
+              "a": "Yes. Modular desks can stand in rows for exams and in groups for project work. Teachers can move them in a few minutes."
             },
             {
-              "q": "Why choose modular classroom furniture?",
-              "a": "It lets teachers switch between rows, groups and open layouts to suit each lesson."
+              "q": "Do the chairs stack?",
+              "a": "Several models do, including Educomfort Pro. Stacking makes cleaning easier and frees the room for other activities."
             },
             {
-              "q": "Do you supply training institutes?",
-              "a": "Yes, with space-saving, stackable seating."
+              "q": "Do you supply furniture for nurseries?",
+              "a": "Yes. Phoenix makes polypropylene kids chairs and tables that are light and washable."
             },
             {
-              "q": "Do you supply auditorium seating for schools?",
-              "a": "Yes, see Auditorium Seating."
+              "q": "Can you furnish the school hall too?",
+              "a": "Yes. We supply fixed and telescopic seating for halls. We supplied telescopic seating to Raha International School in Abu Dhabi."
             },
             {
-              "q": "Do you supply sports ground seating?",
-              "a": "Yes, see Stadium Seating."
+              "q": "Can we see a sample before we order?",
+              "a": "Ask our Dubai team. Tell us the model and the number of classrooms, and we will tell you what we can show you."
             }
           ]
         }
@@ -3751,10 +4536,10 @@ export const CATEGORY_PAGES = [
     "path": "/telescopic-cinema-seating-manufacturer-dubai.php",
     "name": "Telescopic Seating",
     "hero": "/images/projects/telescopic/banner.webp",
-    "title": "Telescopic Cinema Seating Manufacturer",
-    "titleAccent": "in Dubai",
+    "title": "Telescopic Seating Supplier",
+    "titleAccent": "in Dubai & the UAE",
     "eyebrow": "Telescopic",
-    "summary": "Retractable seating for cinemas, auditoriums and multi-purpose venues, supplied and installed across the UAE.",
+    "summary": "Furniconcepts supplies and installs telescopic seating in Dubai, Abu Dhabi and across the UAE. The rows of seats fold back against a wall, so one hall can be a theatre in the morning and a sports hall or exam room in the afternoon.",
     "stats": [
       {
         "value": "30+",
@@ -3767,6 +4552,31 @@ export const CATEGORY_PAGES = [
       {
         "value": "40-45",
         "label": "Days manufacturing timeline for custom systems"
+      }
+    ],
+    "lead": [
+      {
+        "type": "heading",
+        "eyebrow": "Projects by Furniconcepts",
+        "title": "Raha International School",
+        "sub": "Telescopic seating, Abu Dhabi"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/images/projects/telescopic/02.webp",
+          "/images/projects/telescopic/04.webp",
+          "/images/projects/telescopic/01.webp"
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "View the project",
+            "href": "/projects/telescopic"
+          }
+        ]
       }
     ],
     "sections": [
@@ -3950,7 +4760,37 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "What to Tell Us for a Quote"
+          "title": "Is your hall right for telescopic seating?",
+          "image": "/images/projects/telescopic/03.webp"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "There is a flat, strong floor. We check the load with your contractor.",
+            "There is free wall space or a recess where the closed unit can stand.",
+            "The ceiling is high enough for the people sitting in the last row.",
+            "Power is available, if you want a motor."
+          ]
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Auditorium seating",
+              "href": "/auditorium-seating.php"
+            },
+            {
+              "label": "Retractable or fixed stadium seating",
+              "href": "/retractable-vs-fixed-stadium-seating.php"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "title": "What to Tell Us for a Quote",
+          "image": "/images/blog/telescopic-cinema-seating-manufacturer-dubai-india/hero.webp"
         },
         {
           "type": "checklist",
@@ -3977,19 +4817,27 @@ export const CATEGORY_PAGES = [
           "items": [
             {
               "q": "What is telescopic seating?",
-              "a": "Telescopic seating is a retractable seating system used to create flexible venue layouts by allowing seat rows to fold and stack when not in use."
+              "a": "Telescopic seating is a set of seat rows on steel platforms that slide under each other. When it is closed, it stands against the wall and the floor is free. It is also called retractable seating."
             },
             {
-              "q": "Do you provide customization?",
-              "a": "Yes. Furniconcepts offers custom retractable seating solutions based on venue layout, finish requirements, audience capacity, and branding needs."
+              "q": "Manual or motorised: which should I choose?",
+              "a": "A motorised system suits large units and halls that change often. A manual system costs less and suits small units that are moved now and then."
             },
             {
-              "q": "Do you offer maintenance?",
-              "a": "Yes. AMC and maintenance support are available to help preserve long-term performance and smooth operation."
+              "q": "Where is telescopic seating used?",
+              "a": "In school halls, sports halls, universities, theatres, community halls and event venues. We supplied it to Raha International School in Abu Dhabi."
             },
             {
-              "q": "What is the delivery timeline in the UAE?",
-              "a": "Typical production takes 40-45 days. UAE delivery is generally 15-18 days, depending on project scope."
+              "q": "Which brands do you supply?",
+              "a": "Jwesys and Leadcom. Jwesys systems have steel frames and quiet mechanisms made for daily use."
+            },
+            {
+              "q": "How long does a telescopic seating project take?",
+              "a": "Production usually takes 40 to 45 days. Delivery and installation come after that, and we confirm the full timeline in your quote."
+            },
+            {
+              "q": "Do you maintain the seating?",
+              "a": "Yes. We offer maintenance, including yearly contracts (AMC), to keep the system moving smoothly."
             }
           ]
         }
@@ -4025,7 +4873,8 @@ export const CATEGORY_PAGES = [
       [
         {
           "type": "heading",
-          "title": "What we supply"
+          "title": "What we supply",
+          "image": "/images/blog/technology-enabled-office-furniture/hero.webp"
         },
         {
           "type": "checklist",
@@ -4041,6 +4890,7 @@ export const CATEGORY_PAGES = [
         {
           "type": "heading",
           "title": "One team for floor and furniture",
+          "image": "/images/projects/cushman/banner.webp",
           "body": [
             "When the carpet and the furniture come from one supplier, the colours match and the work follows one schedule. Send us your floor area, the use of the room and your move-in date. Our Dubai team will visit, measure and quote.",
             [
