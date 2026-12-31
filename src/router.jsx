@@ -75,7 +75,7 @@ const USER_SCROLL = ['wheel', 'touchstart', 'keydown', 'mousedown'];
  * moment the section is held in place as the page grows — until the reader
  * scrolls for themselves.
  */
-function scrollToHash(hash) {
+export function scrollToHash(hash) {
   const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)));
   // 'instant', not the stylesheet's smooth scrolling: a smooth scroll from
   // deep in a page is cut short by the page change and strands the reader

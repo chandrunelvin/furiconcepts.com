@@ -39,7 +39,6 @@ export const HREFLANG = {
   '/brands/worklyffe': { 'en-IN': `${IN}/worklyf.php`, 'en-SG': `${SG}/brands/worklyffe` },
   '/brands/zumbooth': { 'en-IN': `${IN}/zumbooth.php`, 'en-SG': `${SG}/brands/zumbooth` },
   '/career.php': { 'en-IN': `${IN}/career.php` },
-  '/certificates.php': { 'en-IN': `${IN}/certificates.php` },
   '/commercial-umbrella-pricing-guide.php': { 'en-IN': `${IN}/commercial-umbrella-pricing-guide.php` },
   '/contact': { 'en-IN': `${IN}/contact.php`, 'en-SG': `${SG}/contact` },
   '/download-profiles': { 'en-IN': `${IN}/download-profile.php` },

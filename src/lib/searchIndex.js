@@ -35,7 +35,7 @@ export const SEARCH_SUGGESTIONS = [
 const PAGES = [
   { title: 'Home', sub: 'Furniconcepts — furniture for Dubai, India & Singapore', href: '/', text: 'home start' },
   { title: 'About Us', sub: 'Our story, team and clients', href: '/about', text: 'company story vision mission team clients testimonials iso' },
-  { title: 'Certificates', sub: 'ISO, trademark, ICV and HSE documents', href: '/certificates.php', text: 'iso 9001 14001 45001 certificate trademark icv hse compliance quality' },
+  { title: 'Certificates', sub: 'ISO, trademark, ICV and HSE documents', href: '/about#certificates', text: 'iso 9001 14001 45001 certificate trademark icv hse compliance quality' },
   { title: 'Contact Us', sub: 'Offices in UAE, India & Singapore', href: '/contact', text: 'contact phone email whatsapp address office location map quote enquiry' },
   { title: 'Careers', sub: "We're hiring — send us your CV", href: '/career.php', text: 'career careers job jobs hiring vacancy cv resume work' },
   { title: 'Projects', sub: 'Completed projects across the region', href: '/projects', text: 'projects portfolio case studies clients work' },
@@ -110,7 +110,7 @@ export function searchIndex() {
     add('document', { title: n.title, sub: n.story, href: '/newsletter.php', image: n.cover, text: `newsletter vol ${n.vol}` });
   }
   for (const c of CERTIFICATES) {
-    add('document', { title: c.title, sub: c.meta, href: '/certificates.php', image: c.cover, text: `${c.text} certificate` });
+    add('document', { title: c.title, sub: c.meta, href: '/about#certificates', image: c.cover, text: `${c.text} certificate` });
   }
 
   cache = docs;

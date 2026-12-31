@@ -4189,3 +4189,6 @@
 .home2 .privacy-body{ max-width:820px;margin:0 auto; }
 .home2 .footer-bottom .footer-legal{ color:inherit;text-decoration:underline;text-underline-offset:3px; }
 .home2 .footer-bottom .footer-legal:hover{ color:var(--green); }
+
+/* linked to directly (/about#certificates): keep its heading clear of the fixed header */
+.about-page #certificates { scroll-margin-top: 72px; }

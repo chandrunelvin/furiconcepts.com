@@ -27,6 +27,7 @@ export const REDIRECTS = [
   ['/cms-electrocom.php', '/brands/cms-electracom'],
   ['/brands/cms-electrocom', '/brands/cms-electracom'],
   ['/chevrolet-project.php', '/projects/chevrolet-project'],
+  ['/certificates.php', '/about#certificates'],
   ['/clients.php', '/about'],
   ['/contact.php', '/contact'],
   ['/dogus-profiles.php', '/download-profiles/dogus'],

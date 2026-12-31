@@ -153,7 +153,9 @@ app.use((req, res, next) => {
   if (!to) return next();
   const at = req.originalUrl.indexOf('?');
   const query = at < 0 ? '' : req.originalUrl.slice(at);
-  res.redirect(301, (to.startsWith('/') && isBare(req) ? CANONICAL : '') + to + query);
+  // the query goes before a section name: /about?utm=x#certificates
+  const [page, section] = to.split('#');
+  res.redirect(301, (to.startsWith('/') && isBare(req) ? CANONICAL : '') + page + query + (section ? `#${section}` : ''));
 });
 
 // furniconcepts.com → https://www.furniconcepts.com, same path and query.

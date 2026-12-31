@@ -40,7 +40,6 @@ export function pageImage(path) {
     '/contact': CONTACT_HERO.image,
     '/career.php': '/images/projects/furniconcept-lab-showroom/07.webp',
     '/newsletter.php': '/images/projects/star-cinemas/banner.webp',
-    '/certificates.php': '/images/certificates/iso-9001-singapore.webp',
     '/blogs.php': BLOG_HERO.image,
     '/projects': PROJECTS[0]?.media[0],
     '/categories': '/images/projects/al-futtaim-ho-phone-booth/banner.webp',

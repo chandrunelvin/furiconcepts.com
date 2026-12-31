@@ -10,7 +10,7 @@ import { useMarquee } from '../lib/marquee.js';
 import { useReveal } from '../lib/reveal.js';
 import { useStepRail } from '../lib/stepRail.js';
 import { prefersReducedMotion } from '../lib/scroll.js';
-import { Link } from '../router.jsx';
+import { Link, scrollToHash } from '../router.jsx';
 import { PdfViewer } from './ProfileLibrary.jsx';
 import '../styles/home2.css';
 
@@ -33,17 +33,13 @@ const REVEAL_GROUPS = [
 ];
 
 /** Company page, built to the About Us comp: story, numbers, vision, team, brands. */
-export default function About({ section }) {
+export default function About() {
   useReveal(REVEAL_GROUPS);
-  // opened at a section's old URL (e.g. /certificates.php): jump straight to it,
-  // and again once images above it have loaded and pushed it down
+  // opened straight at a section (/about#certificates, where the old
+  // certificates page redirects): the browser looks for it before it exists
   useEffect(() => {
-    if (!section) return undefined;
-    const go = () => document.getElementById(section)?.scrollIntoView({ block: 'start', behavior: 'instant' });
-    go();
-    window.addEventListener('load', go, { once: true });
-    return () => window.removeEventListener('load', go);
-  }, [section]);
+    if (window.location.hash) scrollToHash(window.location.hash);
+  }, []);
   const clientRail = useMarquee({ speed: 46 });
 
   return (

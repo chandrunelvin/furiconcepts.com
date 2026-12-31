@@ -2686,54 +2686,6 @@
    }
   ]
  },
- "/certificates.php": {
-  "live": "/certificates.php",
-  "title": "Furniconcepts Certificates | Furniconcepts",
-  "meta": [
-   {
-    "name": "description",
-    "content": "Discover Furniconcepts Certificates by Furniconcepts – modern office furniture solutions in Dubai & UAE."
-   },
-   {
-    "name": "keywords",
-    "content": "Furniconcepts Certificates, modern office furniture dubai, ergonomic office chair dubai, office furniture UAE"
-   },
-   {
-    "property": "og:type",
-    "content": "website"
-   },
-   {
-    "property": "og:title",
-    "content": "Furniconcepts Certificates | Furniconcepts"
-   },
-   {
-    "property": "og:description",
-    "content": "Discover Furniconcepts Certificates by Furniconcepts – modern office furniture solutions in Dubai & UAE."
-   },
-   {
-    "name": "twitter:card",
-    "content": "summary_large_image"
-   },
-   {
-    "name": "twitter:title",
-    "content": "Furniconcepts Certificates | Furniconcepts"
-   },
-   {
-    "name": "twitter:description",
-    "content": "Discover Furniconcepts Certificates by Furniconcepts – modern office furniture solutions in Dubai & UAE."
-   }
-  ],
-  "jsonld": [
-   {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Furniconcepts Certificates",
-    "url": "https://furniconcepts.com/certificates.php",
-    "image": "https://furniconcepts.com/images/ISO%20Badge%20web.png",
-    "description": "Discover Furniconcepts Certificates by Furniconcepts – modern office furniture solutions in Dubai & UAE."
-   }
-  ]
- },
  "/contact": {
   "live": "/contact.php",
   "title": "Contact Furniconcepts – Offices in UAE, India & Singapore",

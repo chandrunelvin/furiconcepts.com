@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect } from 'react';
 import About from './pages/About.jsx';
 import Blog from './pages/Blog.jsx';
 import BlogPost from './pages/BlogPost.jsx';
@@ -58,21 +58,21 @@ const MOVED = Object.fromEntries(REDIRECTS);
 
 export default function App() {
   const requested = usePath();
-  const path = MOVED[requested] ?? requested;
-  useEffect(() => {
+  // a new address may name a section of its page, e.g. /about#certificates
+  const [path, section] = (MOVED[requested] ?? requested).split('#');
+  // before the page's own effects, so it finds the section in the address
+  useLayoutEffect(() => {
     const to = MOVED[requested];
     if (!to) return;
     // the India and Singapore pages live on their own sites
     if (/^https?:/.test(to)) window.location.replace(to);
-    else window.history.replaceState({}, '', to + window.location.search + window.location.hash);
+    else window.history.replaceState({}, '', path + window.location.search + (section ? `#${section}` : window.location.hash));
   }, [requested]);
   useRouteSeo(path);
   if (/^https?:/.test(path)) return null;
   if (path === '/') return <Home2 />;
   if (path === '/home-old') return <Home />;
   if (path === '/about') return <About />;
-  // the old certificates page is now a section of About
-  if (path === '/certificates.php') return <About section="certificates" />;
   if (path === '/contact') return <Contact />;
   if (path === '/thank-you') return <ThankYou />;
   if (path === '/privacy-policy') return <PrivacyPolicy />;
